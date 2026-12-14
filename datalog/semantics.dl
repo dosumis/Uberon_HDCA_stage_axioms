@@ -34,6 +34,19 @@
 .decl is_withheld(why: symbol)
 is_withheld(W) :- withheld(W, _, _, _).
 
+// Display notes keyed by fact (curator, etc.): not part of the key, so editing
+// them never breaks a withholding (roadmap 1.2).
+.decl fact_note(why: symbol, note: symbol)
+.input fact_note(IO=file, filename="fact_note.csv", delimiter=",", headers=true, rfc4180=true)
+
+// Every key a fact can have in this run, whether withheld or not: input facts,
+// and the copies inheritance would make. A withheld entry matching none of
+// them is stale, and is reported (report.dl: withheld_unmatched).
+.decl fact_key(why: symbol)
+fact_key(W) :- bound_in(_, _, _, W).
+fact_key(W) :- edge_in(_, _, _, W).
+fact_key(W) :- stage_rel_in(_, _, _, W).
+
 .decl bound(x: symbol, pred: symbol, stage: symbol, why: symbol)
 bound(X, P, S, W) :- bound_in(X, P, S, W), !is_withheld(W).
 
@@ -82,6 +95,9 @@ anc(M, H) :- anc(M, G), edge(G, "rdfs:subClassOf", H, _).
 bound_on(X, P, S, W) :- bound(X, P, S, W), node(X).
 bound_on(M, P, S, W2) :- anc(M, G), bound(G, P, S, W),
     W2 = cat(W, " | inherited by ", M), !is_withheld(W2).
+
+fact_key(cat(W, " | inherited by ", M)) :- anc(M, G), bound(G, _, _, W).
+fact_key(cat(W, " | inherited by ", M)) :- anc(M, G), edge(G, R, _, W), struct_rel(R).
 
 .decl holds(x: symbol, rel: symbol, y: symbol, why: symbol)
 holds(X, R, Y, W) :- node(X), edge(X, R, Y, W), struct_rel(R).

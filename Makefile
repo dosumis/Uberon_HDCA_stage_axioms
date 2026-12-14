@@ -96,6 +96,9 @@ $(BUILD)/hsapdv.owl:
 $(FACTS)/bound.csv: $(BUILD)/axioms.ofn sparql/timing/bound.rq
 	@mkdir -p $(FACTS)
 	$(ROBOT) query --input $< --query sparql/timing/bound.rq $@
+$(FACTS)/fact_note.csv: $(BUILD)/axioms.ofn sparql/timing/bound_note.rq
+	@mkdir -p $(FACTS)
+	$(ROBOT) query --input $< --query sparql/timing/bound_note.rq $@
 $(FACTS)/seed.csv: $(BUILD)/scoped.ofn sparql/timing/seed.rq
 	@mkdir -p $(FACTS)
 	$(ROBOT) query --input $< --query sparql/timing/seed.rq $@
@@ -114,7 +117,7 @@ $(FACTS)/%.tsv: src/timing/%.tsv
 	@mkdir -p $(FACTS)
 	cp $< $@
 
-TIMING_FACTS := $(addprefix $(FACTS)/,bound.csv seed.csv edge.csv stage_rel.csv label.csv \
+TIMING_FACTS := $(addprefix $(FACTS)/,bound.csv fact_note.csv seed.csv edge.csv stage_rel.csv label.csv \
                   individuate.tsv withheld.tsv)
 facts: $(TIMING_FACTS)         ## export timing facts from the artefacts
 

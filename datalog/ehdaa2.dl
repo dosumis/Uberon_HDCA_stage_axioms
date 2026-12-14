@@ -56,5 +56,9 @@ bound(U, P2, S, W) :- ehdaa2_bound(E, P, S), imported_pred(P), one_to_one(U, E),
     W = cat("EHDAA2: ", E, " ", P, " ", S, " (as ", U, ")"), !is_withheld(W).
 
 .decl ehdaa2_imported(uberon: symbol, ehdaa2: symbol)
+// The keys these imports would have, for the stale-withholding check.
+fact_key(cat("EHDAA2: ", E, " ", P, " ", S, " (as ", U, ")")) :- ehdaa2_bound(E, P, S), imported_pred(P),
+    one_to_one(U, E), hdca_relevant(U).
+
 ehdaa2_imported(U, E) :- one_to_one(U, E), hdca_relevant(U), ehdaa2_bound(E, _, _).
 .output ehdaa2_imported(IO=file, filename="ehdaa2_imported.csv", delimiter=",", headers=true)
