@@ -70,12 +70,21 @@ fspath(A, C) :- fpath(A, B), f_lt(B, C).
 // Contradictions inside the stage frame alone (roadmap step 1.9). The rest of
 // this file assumes the frame is consistent; a stage ontology can be wrong on
 // its own (HsapDv CS05a, FBdv embryonic cycle 3), and no structure need be
-// involved for it to show. Support: the stage relations on strict loops.
+// involved for it to show. Support: the stage relations on strict loops --
+// an edge A <= B is on one iff B < A is entailed, an edge A < B iff B <= A.
 .decl fbad(p: Pt)
 fbad(P) :- fspath(P, P).
 .decl frame_cycle_edge(a: Pt, b: Pt, op: symbol, why: symbol)
-frame_cycle_edge(A, B, "<=", W) :- le(A, B, W), stpt(A), stpt(B), fbad(A), fbad(B), fpath(B, A).
-frame_cycle_edge(A, B, "<", W)  :- lt(A, B, W), stpt(A), stpt(B), fbad(A), fbad(B), fpath(B, A).
+frame_cycle_edge(A, B, "<=", W) :- le(A, B, W), stpt(A), stpt(B), fspath(B, A).
+frame_cycle_edge(A, B, "<", W)  :- lt(A, B, W), stpt(A), stpt(B), fpath(B, A).
+
+// While the frame is contradictory, every structure anchored across the loop
+// would look conflicted, and the pass loop would withhold its bounds for the
+// frame's fault. So excursions are sought only in a consistent frame; a broken
+// one is reported alone, its stage relations withheld, and the next pass
+// looks for excursions in what remains.
+.decl frame_broken()
+frame_broken() :- fbad(_).
 
 // structural closure
 .decl s_le(a: Pt, b: Pt, why: symbol)
@@ -117,7 +126,7 @@ frame(A, B, 1) :- fspath(A, B).
 .decl excursion(x: Pt, y: Pt, lo_why: symbol, hi_why: symbol)
 excursion(X, Y, W1, W2) :-
     anchor_lo(X, Q1, W1, S1), reach(X, Y, S), anchor_hi(Y, Q2, W2, S2),
-    frame(Q2, Q1, F), S1 + S + S2 + F > 0.
+    frame(Q2, Q1, F), S1 + S + S2 + F > 0, !frame_broken().
 
 // Its support: structural constraints on some path from X to Y.
 .decl excursion_edge(lo_why: symbol, hi_why: symbol, a: Pt, b: Pt, op: symbol, why: symbol)
@@ -148,6 +157,7 @@ explained(P) :- xbad(P).
 .decl any_explanation()
 any_explanation() :- excursion(_, _, _, _).
 any_explanation() :- xbad(_).
+any_explanation() :- fbad(_).
 .decl unexplained(p: Pt)
 unexplained(P) :- bad(P), spt0(P), !any_explanation().
 
@@ -159,6 +169,7 @@ culprit(W) :- excursion(_, _, W, _).
 culprit(W) :- excursion(_, _, _, W).
 culprit(W) :- excursion_edge(_, _, _, _, _, W).
 culprit(W) :- cycle_edge(_, _, _, W).
+culprit(W) :- frame_cycle_edge(_, _, _, W).
 
 .decl generated(why: symbol)
 generated(W) :- culprit(W), substr(W, 0, 7) = "exists ".

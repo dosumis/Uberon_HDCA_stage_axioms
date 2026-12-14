@@ -141,6 +141,8 @@ def test_matches_oracle(n, seed, tmp_path):
     explanations = rows(out / "conflict.csv") | rows(out / "cycle.csv")
     # The frame here is totally ordered, so every conflict must be explained.
     assert not rows(out / "unexplained.csv"), "conflict left unexplained"
+    # T1 < T2 < T3 is consistent; the frame alone must never be blamed.
+    assert not rows(out / "frame_conflict.csv"), "spurious frame contradiction"
 
     if expected is None:
         assert conflicted and explanations, \

@@ -1,0 +1,28 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      # The timing fixtures and oracle run Soufflé; without it they skip, so
+      # install it rather than let CI pass on the Python tests alone.
+      - name: Install Soufflé
+        run: |
+          curl -sSL -o souffle.deb \
+            https://github.com/souffle-lang/souffle/releases/download/2.5/x86_64-ubuntu-2404-souffle-2.5-Linux.deb
+          sudo apt-get update
+          sudo apt-get install -y ./souffle.deb
+          souffle --version
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run tests
+        run: make test
