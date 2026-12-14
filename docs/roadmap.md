@@ -30,7 +30,7 @@ method, a publication pipeline, and a reasoner.
           reasoner  <-- contract -->  curation framework
                                        ^            ^
                                        |            |
-                            human atlas            fly atlas
+                             human atlas   Drosophila atlas
 ```
 
 ### Reasoner
@@ -64,7 +64,7 @@ What every species atlas shares:
   - the EHDAA2 comparison;
   - stage partonomies.
 
-### Fly atlas
+### Drosophila atlas
 
 - **Scope:** the same for Drosophila, with FBbt and FBdv. To involve Clare Pilgrim, the FBbt
   and FBdv editor.
@@ -174,9 +174,9 @@ Results change in this phase, each for a stated reason.
 | 5.1 | Freeze contract v1, semantics v1 and schema v1 |
 | 5.2 | Extract `reasoner/` and `framework/` into their own repositories, with history |
 | 5.3 | Rename this repository as the human atlas; it consumes both as pinned dependencies |
-| 5.4 | Move the fly atlas onto the released framework and reasoner |
+| 5.4 | Move the Drosophila atlas onto the released framework and reasoner |
 
-- **Why not earlier:** phases 1–4 change what the sides exchange. The fly atlas, started in
+- **Why not earlier:** phases 1–4 change what the sides exchange. The Drosophila atlas, started in
   parallel, shows what the framework must hold before it is frozen.
 - **Why not later:** phase 6 is a rewrite and should happen against a frozen contract.
 
@@ -206,7 +206,7 @@ ones, and the mapping changes when it does.
 | R3 | Issue and pull request: loosen directly develops from; add the precursor-ceasing subproperties |
 | R4 | Pull request: order relations between structures (exists after, directly after, immediately after) |
 
-### Fly atlas
+### Drosophila atlas
 
 | step | what |
 |---|---|
@@ -249,20 +249,26 @@ model for it, and review the statements, not only the fact that they compile.
 1. Merge the PoC line into `main`; split later with history.
 2. part_of between structures defaults to temporal coexistence, which is not RO's `overlaps`.
    Containment violations are warnings. Edges can be tagged as containment in future.
-3. Four repositories: reasoner, curation framework, human atlas, fly atlas.
+3. Four repositories: reasoner, curation framework, human atlas, Drosophila atlas.
 4. Persistence and order relations: local identifiers now, RO pull requests as soon as
    possible.
-5. A fly atlas starts now, in its own repository, with Clare Pilgrim. It is not blocking.
+5. A Drosophila atlas starts now, in its own repository, with Clare Pilgrim. It is not blocking.
 6. Evidence standard: quotes checked against a corpus by hooks. The schema is to be
    standardised in the framework.
 7. directly develops from: loosen the definition, and request subproperties for the case
    where the precursor ceases.
 8. Lean track as in §5.
+9. Names:
+   - the reasoner is **Chronogeny**;
+   - the curation framework is **canonical-ontogeny-development-kit** (CODK), named after the
+     Ontology Development Kit;
+   - the human and Drosophila atlases are **canonical-ontogeny-human** and
+     **canonical-ontogeny-drosophila**. "Canonical" means idealised, as in the Foundational Model of
+     Anatomy (FMA).
 
 ### Open
 
 | decision | needed by |
 |---|---|
-| Names of the reasoner, framework and human atlas repositories | phase 5 |
 | GitHub default branch: switch from `evidence-pipeline` to `main` | now |
 | First fly case | F1 |
