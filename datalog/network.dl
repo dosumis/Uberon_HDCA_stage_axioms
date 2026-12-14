@@ -67,6 +67,16 @@ fspath(A, C) :- fspath(A, B), f_le(B, C).
 fspath(A, C) :- fspath(A, B), f_lt(B, C).
 fspath(A, C) :- fpath(A, B), f_lt(B, C).
 
+// Contradictions inside the stage frame alone (roadmap step 1.9). The rest of
+// this file assumes the frame is consistent; a stage ontology can be wrong on
+// its own (HsapDv CS05a, FBdv embryonic cycle 3), and no structure need be
+// involved for it to show. Support: the stage relations on strict loops.
+.decl fbad(p: Pt)
+fbad(P) :- fspath(P, P).
+.decl frame_cycle_edge(a: Pt, b: Pt, op: symbol, why: symbol)
+frame_cycle_edge(A, B, "<=", W) :- le(A, B, W), stpt(A), stpt(B), fbad(A), fbad(B), fpath(B, A).
+frame_cycle_edge(A, B, "<", W)  :- lt(A, B, W), stpt(A), stpt(B), fbad(A), fbad(B), fpath(B, A).
+
 // structural closure
 .decl s_le(a: Pt, b: Pt, why: symbol)
 s_le(A, B, W) :- le(A, B, W), spt0(A), spt0(B).
