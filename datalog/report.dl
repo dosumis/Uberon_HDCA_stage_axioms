@@ -117,8 +117,8 @@ cycle(SA, Op, SB, W) :- cycle_edge(A, B, Op, W), show(A, SA), show(B, SB).
 
 // Contradictions inside the stage frame alone: each constraint on a strict loop
 // among stage points, and the stage relations behind them -- the asserted ones
-// only; "stage S" (start < end) is on the loop but no one wrote it. While the
-// frame is broken no excursion is sought (network.dl). Expected empty.
+// only; "stage S" (start < end) is on the loop but no one wrote it. Bound
+// conflicts are sought only off the loop (network.dl). Expected empty.
 .decl frame_conflict(a: symbol, op: symbol, b: symbol, why: symbol)
 frame_conflict(SA, Op, SB, W) :- frame_cycle_edge(A, B, Op, W), show(A, SA), show(B, SB).
 .output frame_conflict(IO=file, filename="frame_conflict.csv", delimiter=",", headers=true, rfc4180=true)

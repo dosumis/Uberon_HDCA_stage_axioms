@@ -1,7 +1,8 @@
 # What to do when the stage ontology contradicts itself
 
 **Repository:** this one (internal design ticket, not for Uberon)
-**Status:** open. An interim behaviour is in place (option A below)
+**Status:** open. F is decided and built. Where to cut the loop is still
+open; until that is decided, option A runs as a stopgap
 **Related:** roadmap step 1.9; review of commit `c77315a`; FBdv issue #114
 
 ## In one paragraph
@@ -98,10 +99,11 @@ never touched the actual error. Fixture `U13_frame_contradiction_spares_bounds`
 reproduces this with one structure ("X exists during C2"). The old rules
 withheld `X during C2` and nothing else.
 
-**Fix (in place):** while the frame has any strict loop, `network.dl` does not
-look for excursions at all (`frame_broken()`). The frame's own loop is reported
-on its own, and its asserted stage relations go into `culprit`, so the next
-pass withholds them. Excursions are looked for in the pass after.
+**Fix (in place):** excursions are looked for only against the part of the
+frame off the loop (option F, below), so a broken frame can no longer make
+a structure look conflicted. The frame's own loop is reported on its own, and
+its asserted stage relations go into `culprit`, so the next pass withholds
+them.
 
 ### 2. "On a loop" is not the same as "at fault"
 
@@ -145,11 +147,11 @@ developmental biology, not about logic.
 
 ### 3. Withholding all of them costs results
 
-Comparing two full HsapDv runs with the current rules:
+Comparing two full HsapDv runs with the current rules (option F built):
 
 | | manual: withhold only CS05a ipb CS05 | automatic: withhold all 14 |
 |---|---|---|
-| passes | 2 | 3 |
+| passes | 2 | 2 |
 | bound conflicts found | 33 | **32** |
 | new lower bounds | 395 | 396 |
 | new upper bounds | 351 | 344 |
@@ -241,7 +243,8 @@ with D.
 
 ### F. Gate locally, not globally
 
-Today a frame loop anywhere suppresses every excursion. An alternative is to
+The first fix let a frame loop anywhere suppress every excursion. The
+alternative is to
 ignore only excursions whose frame step touches the loop's cluster, and keep
 looking for conflicts elsewhere in the same pass.
 
@@ -251,6 +254,42 @@ looking for conflicts elsewhere in the same pass.
   pass through the cluster without starting or ending in it), and the pass
   loop still needs one of A–E for the loop itself. It is independent of the
   A–E choice.
+
+**Decided and built (2026-12-14): F.** Finding independent problems in the same
+pass is better than uncovering them one after another. The subtlety above
+goes away if "away from the loop" is defined on the frame itself, not by
+examining each path:
+
+1. Take the points on the frame's strict loops (`fbad`).
+2. Build a *clean frame* from only the frame constraints whose two ends are
+   both off the loop, and close it. It cannot contain a strict loop, since
+   any such loop would pass through a dropped point.
+3. Look for excursions against the clean frame (`cstpt`, `cfpath`,
+   `cfspath` in `network.dl`). This replaced a global gate that suppressed
+   every excursion while the frame was broken.
+
+- *Sound:* every conflict found uses only constraints off the loop, so it is
+  real however the stage ontology gets fixed. The frame's fault is never
+  blamed on a structure.
+- *Complete for independent conflicts:* any conflict that does not need the
+  broken stages is found in the same pass as the frame contradiction.
+- *Interdependent conflicts depend on the cut.* Where the only ordering
+  between two stages runs through the loop, that ordering is unavailable
+  until the loop is cut. If the cut keeps it, the conflict appears in the
+  next pass. The amnion conflict in problem 3 is one of these: it needs CS05
+  ordered before CS08. Under option A it is **lost, not delayed**, because
+  A withholds the correct relations that would have shown it. F does not fix
+  problem 3. Only a better cut (B–E) does.
+- Fewer passes: the frame's relations and the structure culprits are
+  withheld together.
+
+Results on HsapDv (CS05a withholding removed): pass 1 reports the 14 frame
+relations *and* 32 bound conflicts, exactly the manual run's 33 minus the
+amnion one, and the run is clean at pass 2 instead of pass 3.
+
+Test: U13 has a second structure, Z, anchored on stages D and E away from the
+loop. Its conflict appears in pass 1 next to the frame contradiction, and X,
+anchored on the loop, is still not blamed.
 
 ## Suggested direction
 
@@ -270,8 +309,7 @@ output should say when the frame was pruned automatically.
 3. For FBdv (pilot in `canonical-ontogeny-drosophila`), what does option A
    remove for the embryonic cycle 3 error, and does that hide anything there
    too? Not yet run.
-4. Is it worth doing F now, or only once frame contradictions turn out to be
-   common?
+4. ~~Is it worth doing F now?~~ Done; see F.
 
 ## Other review points recorded here
 

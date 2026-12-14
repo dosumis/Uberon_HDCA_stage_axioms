@@ -1,4 +1,6 @@
 why	reason	curator	date
+Z starts D	in a conflict found by the previous pass	timing	-
+Z ends E	in a conflict found by the previous pass	timing	-
 B ipb A	in a conflict found by the previous pass	timing	-
 C2 part_of B	in a conflict found by the previous pass	timing	-
 C3 ipb C2	in a conflict found by the previous pass	timing	-
