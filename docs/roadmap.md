@@ -11,6 +11,75 @@
 
 ---
 
+## Two models, and why the plan exists
+
+The work rests on two models with different assumptions. Most of the plan is about moving
+reasoning cleanly from the first to the second, while keeping the first for publication.
+
+### Model 1: class-level axioms (the curation phase)
+
+- **What exists:** classes, such as "pharyngeal arch artery 3" or "epithelium".
+- **Statements:** quantified restrictions. *Example:* `arch artery 3 SubClassOf part_of some
+  pharyngeal arch 3`: every arch artery 3 is part of some arch 3.
+- **Timing:** taxon-scoped GCIs. *Example:* in humans, every arch artery 3 starts existing
+  during CS12.
+- **Reasoning:** OWL, materialised by relation-graph. Subclasses inherit restrictions,
+  because that is what SubClassOf means.
+- **Good for:** publishing into Uberon, where every species shares one class hierarchy.
+
+### Model 2: the idealised atlas (Chronogeny)
+
+- **What exists:** individuals in one idealised organism.
+  - Each countable class becomes one individual (`arch-artery-3-human`), or a closed group
+    (`arch-arteries-human`).
+  - Open-ended classes, such as "epithelium", have no individual.
+- **Statements:** plain facts between individuals, with no quantifiers. *Example:*
+  `arch-artery-3 part_of arch-3`.
+- **Timing:** each individual has a start and an end. Facts are comparisons between those
+  points.
+- **Reasoning:** the point-order closure, sound and complete. There is no inheritance:
+  individuals have no subclasses.
+
+### The translation between them
+
+Templating does this translation, curation side.
+
+| model 1 (classes) | model 2 (individuals) |
+|---|---|
+| C SubClassOf R some D, both one per organism | c R d |
+| C SubClassOf R some D, D a closed group | c R d-group: some member |
+| an axiom on a group class C | holds of every member of C |
+| C SubClassOf D, both countable, D a group | c member_of d-group |
+| an open class ("epithelium") | no individual; its axioms carry down to its countable subclasses |
+| a human-scoped GCI | a fact in the human run only |
+
+**Promotion** runs the other way: a bound derived in model 2 becomes a candidate GCI in
+model 1, for review.
+
+### Where the proof of concept sits: halfway
+
+The PoC was built during the move. Its semantics are model 2: windows, points, closure. Its
+inputs are model 1, and it does the translation implicitly, inside its rules:
+
+- **Every class becomes a window, countable or not.** It reads Uberon classes, 19,478
+  subclass edges, and restrictions as edges. From 310 seed terms it builds 778 nodes, so
+  "epithelium" gets a window.
+- **Inheritance runs inside the reasoner.** Bounds are copied down subclass edges; 213
+  classes receive inherited bounds. That is model 1 behaviour in a model 2 engine.
+- **Countability is never applied.** `src/timing/individuate.tsv` is empty. So rules that
+  depend on an individual being one per organism, such as the exact reading of
+  transformations, never fire in real runs.
+
+The known failures come from this halfway state:
+- the inheritance trap ("floor plate starts during CS10" copied to the midbrain floor plate);
+- windows for open types;
+- withholding by matching descriptive strings that the translation itself generates.
+
+Phase 1 finishes the move. The reasoner becomes pure model 2, and the translation becomes an
+explicit step that can be tested.
+
+---
+
 ## 1. Where the project has got to
 
 The repo grew in stages, each building on the last:
@@ -108,14 +177,15 @@ C-numbers refer to the critique's plan.
 
 ### Phase 1 — Draw the boundaries (in this repo)
 
-Nothing about results should change in this phase.
+This phase finishes the move from model 1 to model 2 in the reasoning path (see "Two models"
+above). Results should not change, except in 1.4, which changes them by design.
 
 | step | what | source |
 |---|---|---|
 | 1.1 | Contract v0.1 and semantics v0.1 | done (drafts) |
-| 1.2 | Give every exported fact a stable identifier. Keep a provenance table on the curation side; report withheld entries that match nothing | C6 |
-| 1.3 | Move class-to-interval expansion out of the rules and into `framework/templates/to_facts` | new |
-| 1.4 | Stop creating intervals for open-ended types; export only countable terms | C4 |
+| 1.2 | **Keys that survive the translation.** Facts are generated from sources, so each is identified by its content, not a minted identifier: source, subject, relation, object (e.g. `Uberon\|UBERON:0000080\|BFO:0000050\|UBERON:0000163`). An expanded copy's key is the base fact's key plus the individual it was copied to. Display text, including curator, moves to a separate column, so editing it no longer breaks a withholding. A corrected curated row gets a new key, so an old withholding lapses and is reported as unmatched. No `id` column in `src/axioms.tsv` | C6 |
+| 1.3 | **Move the translation out of the reasoner.** Inheritance and a node per class move from the rules into `framework/templates/to_facts`. In this step it reproduces exactly what the rules do now, so every output matches row for row. This step is about *where* the translation happens | new |
+| 1.4 | **Make the translation faithful.** Only countable classes become individuals; groups are groups, with `member_of`; one-per-organism terms are marked. This step is about *what* the translation does, and it changes results. Needs a countability table keyed by Uberon term for the network's 778 nodes; the existing assessment covers EHDAA2 terms. Deliver a change report: each conflict and bound that appears or disappears, with its cause | C4 |
 | 1.5 | Export curated bounds from the table directly, ontology relations from the ontology. Remove the dependency on `merged-full.owl` at reasoning time | new |
 | 1.6 | Map through `mapping/ro.tsv`, still with containment for part_of so results don't move | new |
 | 1.7 | Move HDCA and EHDAA2 rules out of the reasoner into `atlas/applications/` | new |
@@ -123,7 +193,9 @@ Nothing about results should change in this phase.
 | 1.9 | Report contradictions inside the stage frame. Today they are computed but not reported; FBdv's was found only with a separate query | new |
 
 - **Done when:**
-  - the ten known conflicts and the predicted bounds reproduce from contract-form inputs;
+  - apart from 1.4, the ten known conflicts and the predicted bounds reproduce from
+    contract-form inputs;
+  - 1.4's change report explains every difference;
   - every fixture passes.
 
 ### Phase 2 — Fix the semantics
