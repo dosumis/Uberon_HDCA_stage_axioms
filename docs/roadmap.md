@@ -120,6 +120,7 @@ Nothing about results should change in this phase.
 | 1.6 | Map through `mapping/ro.tsv`, still with containment for part_of so results don't move | new |
 | 1.7 | Move HDCA and EHDAA2 rules out of the reasoner into `atlas/applications/` | new |
 | 1.8 | Reorganise directories as in §3. Reasoner tests run with no ontology present; framework code mentions no human-specific term | new |
+| 1.9 | Report contradictions inside the stage frame. Today they are computed but not reported; FBdv's was found only with a separate query | new |
 
 - **Done when:**
   - the ten known conflicts and the predicted bounds reproduce from contract-form inputs;
@@ -201,16 +202,17 @@ ones, and the mapping changes when it does.
 
 | step | what |
 |---|---|
-| R1 | Check RO's release and tracker for each proposed relation |
-| R2 | Pull request: existence relations (starts during or before, ends during or after, exists throughout) |
-| R3 | Issue and pull request: loosen directly develops from; add the precursor-ceasing subproperties |
-| R4 | Pull request: order relations between structures (exists after, directly after, immediately after) |
+| R1 | Check RO's release and tracker for each proposed relation (done 2026-12-14) |
+| R2 | Filed as RO #912; pull request to follow: existence relations (starts during or before, ends during or after, exists throughout) |
+| R3 | Filed as RO #913; pull request to follow: loosen directly develops from; add the precursor-ceasing subproperties |
+| R4 | Filed as RO #914; pull request to follow: order relations between structures (exists after, directly after, immediately after) |
 
 ### Drosophila atlas
 
 | step | what |
 |---|---|
-| F1 | New repository; agree a first case with Clare Pilgrim. Candidates: imaginal disc to adult structure (small; tests transformation across metamorphosis), embryonic neuroblast lineages (tests groups) |
+| F0 | **Started 2026-12-14**, local repository `canonical-ontogeny-drosophila`. Mushroom body lineage pilot. Found: one contradiction in FBdv's frame; FBbt carries stage only through part_of to organism-at-stage classes, and reading those as containment conflicts with metamorphosis |
+| F1 | Agree scope with Clare Pilgrim. Aim: lineages with every intermediate cell type: neuroblast, each GMC, each neuron and its sibling, and the structures they develop in. NB7-1 first (FBbt names all six GMCs); mushroom body as a group-level comparison |
 | F2 | Hand-written fixture in contract form; run it on the reasoner as it stands |
 | F3 | Curation using copies of the human tooling. Note every human-specific assumption; these define what moves into the framework |
 
@@ -266,9 +268,12 @@ model for it, and review the statements, not only the fact that they compile.
      **canonical-ontogeny-drosophila**. "Canonical" means idealised, as in the Foundational Model of
      Anatomy (FMA).
 
+10. The Drosophila repository is hosted on the Cellular-Semantics organisation for now; it
+    can move if Clare Pilgrim prefers.
+
 ### Open
 
 | decision | needed by |
 |---|---|
 | GitHub default branch: switch from `evidence-pipeline` to `main` | now |
-| First fly case | F1 |
+| First Drosophila case: NB7-1 proposed, to confirm with Clare Pilgrim | F1 |

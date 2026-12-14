@@ -35,8 +35,8 @@ For a fact `x relation y`:
 | `coexists_with` | s(y) < e(x), s(x) < e(y) | part_of between continuants (default) |
 | `starts_after_start_of` | s(y) < s(x) | develops_from; proposed exists_after |
 | `starts_within` | s(y) < s(x) ≤ e(y) | directly_develops_from; proposed exists_directly_after |
-| `starts_after_end_of` | e(y) ≤ s(x) | transformation_of; preceded_by; proposed precursor-ceasing subproperty of directly_develops_from |
-| `starts_at_end_of` | e(y) = s(x) | immediate_transformation_of; immediately_preceded_by; proposed exists_immediately_after |
+| `starts_after_end_of` | e(y) ≤ s(x) | transformation_of; preceded_by |
+| `starts_at_end_of` | e(y) = s(x) | immediate_transformation_of; immediately_preceded_by; proposed exists_immediately_after; proposed directly develops from and replaces |
 | `member_of` | as `contained_in`; y must be a group | caller's expansion of subclass edges among countable terms |
 
 **`coexists_with` is temporal overlap only.** The two exist together at some time. It is not
@@ -109,3 +109,11 @@ stay outside unless a case justifies the cost.
 
 1. Whether a group may be a member of a group (cervical vertebrae within vertebrae).
 2. Names: `starts_within` in particular.
+3. **Member-wise relations between groups.** "Adult gamma Kenyon cells are immediate
+   transformations of larval gamma Kenyon cells" is cell by cell. It is neither "some member"
+   nor "every member" of §3. At the hull it gives only s(y) < s(x) and e(y) ≤ e(x), not
+   e(y) = s(x), unless all members transform at once. This arose in the Drosophila mushroom
+   body pilot.
+4. **Stage carried by parthood.** FBbt expresses stage as part_of to organism-at-stage
+   classes ("part of adult"). Such classes may need their own mapping: overlap by default,
+   with an explicit window per class.
