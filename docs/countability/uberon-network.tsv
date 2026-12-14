@@ -1,0 +1,779 @@
+uberon_id	label	category	n	variable	confidence	source	note
+UBERON:0000001	gross anatomical part	TYPE		N	H	latent	
+UBERON:0000004	nose	ONE	1	N	H	EHDAA2 xref EHDAA2:0001274	
+UBERON:0000020	sense organ	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0001824 not used: scope mismatch)	EHDAA2 xref is the whole sensory system; Uberon term is the generic organ class
+UBERON:0000025	tube	TYPE		N	H	latent	
+UBERON:0000033	head	ONE	1	N	H	latent (EHDAA2 xref EHDAA2:0003106 unclassified)	
+UBERON:0000055	vessel	TYPE		N	H	latent	
+UBERON:0000058	duct	TYPE		N	H	latent	
+UBERON:0000060	anatomical wall	TYPE		N	H	latent	
+UBERON:0000061	anatomical structure	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003003 unclassified)	
+UBERON:0000062	organ	TYPE		N	H	latent	
+UBERON:0000063	organ subunit	TYPE		N	H	latent	
+UBERON:0000064	organ part	TYPE		N	H	latent	
+UBERON:0000073	regional part of nervous system	TYPE		N	H	latent	
+UBERON:0000075	subdivision of skeletal system	TYPE		N	H	latent	
+UBERON:0000076	external ectoderm	ONE	1	N	H	EHDAA2 xref EHDAA2:0001968	EHDAA2 label 'surface ectoderm'
+UBERON:0000080	mesonephros	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001130	
+UBERON:0000081	metanephros	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001137	
+UBERON:0000083	mesonephric tubule	MANY		N	H	EHDAA2 xref EHDAA2:0001134	EHDAA2 label 'mesonephros tubule'
+UBERON:0000084	ureteric bud	FIXED	2	N	H	EHDAA2 xref EHDAA2:0002140	
+UBERON:0000085	morula	ONE	1	N	H	EHDAA2 xref EHDAA2:0000005	EHDAA2 label 'morula (2-16 cells)'
+UBERON:0000087	inner cell mass	ONE	1	N	H	EHDAA2 xref EHDAA2:0000830	
+UBERON:0000095	cardiac neural crest	MANY		N	M	latent	migratory crest cell population; as sibling crest terms
+UBERON:0000101	lobe of lung	GROUP	5	N	H	latent	three right lobes and two left
+UBERON:0000116	lung saccule	MANY		N	H	latent	
+UBERON:0000118	lung bud	ONE	1	N	M	EHDAA2 xref EHDAA2:0004089	median respiratory diverticulum; bilateral if read as left/right buds
+UBERON:0000119	cell layer	TYPE		N	H	latent	
+UBERON:0000153	anterior region of body	ONE	1	N	M	latent	cranial half of body; abstract region
+UBERON:0000154	posterior region of body	ONE	1	N	M	latent	caudal half of body; abstract region
+UBERON:0000158	membranous layer	TYPE		N	H	latent	
+UBERON:0000161	orifice	TYPE		N	H	latent	
+UBERON:0000162	cloaca	ONE	1	N	M	latent	generic cloaca; in human only the embryonic cloaca
+UBERON:0000163	embryonic cloaca	ONE	1	N	H	EHDAA2 xref EHDAA2:0000256	EHDAA2 label 'cloaca'
+UBERON:0000164	primitive urogenital sinus	ONE	1	N	H	EHDAA2 xref EHDAA2:0004060	EHDAA2 label 'urogenital sinus'
+UBERON:0000165	mouth	ONE	1	N	H	EHDAA2 xref EHDAA2:0001326	EHDAA2 oral region is embryonic; Uberon persists; count unchanged
+UBERON:0000166	oral opening	ONE	1	N	H	latent	
+UBERON:0000171	respiration organ	TYPE		N	M	latent	organ class; in human instances are the two lungs
+UBERON:0000203	pallium	FIXED	2	N	M	latent	dorsal telencephalon of each hemisphere
+UBERON:0000301	amniotic cavity	ONE	1	N	H	EHDAA2 xref EHDAA2:0000119	
+UBERON:0000305	amnion	ONE	1	N	H	EHDAA2 xref EHDAA2:0000116	
+UBERON:0000307	blastula	ONE	1	N	H	latent	whole organism at blastula stage
+UBERON:0000323	late embryo	ONE	1	N	H	latent	whole organism at late embryo stage
+UBERON:0000353	parenchyma	TYPE		N	H	latent	
+UBERON:0000358	blastocyst	ONE	1	N	H	latent	
+UBERON:0000383	musculature of body	ONE	1	N	H	latent	
+UBERON:0000456	secretion of exocrine gland	TYPE		N	H	latent	
+UBERON:0000463	organism substance	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003004 unclassified)	
+UBERON:0000464	anatomical space	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003005 unclassified)	
+UBERON:0000465	material anatomical entity	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003006 unclassified)	
+UBERON:0000466	immaterial anatomical entity	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003007 unclassified)	
+UBERON:0000467	anatomical system	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003011 unclassified)	
+UBERON:0000468	multicellular organism	ONE	1	N	M	latent (EHDAA2 xref EHDAA2:0003103,EHDAA2:0003191 ambiguous)	the idealised organism itself
+UBERON:0000474	female reproductive system	ONE	1	N	H	EHDAA2 xref EHDAA2:0000506	
+UBERON:0000475	organism subdivision	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003032 unclassified)	
+UBERON:0000477	anatomical cluster	TYPE		N	H	latent	
+UBERON:0000478	extraembryonic structure	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003042 unclassified)	
+UBERON:0000479	tissue	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003043 unclassified)	
+UBERON:0000481	multi-tissue structure	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003055 unclassified)	
+UBERON:0000483	epithelium	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003066 unclassified)	
+UBERON:0000485	simple columnar epithelium	TYPE		N	H	latent	
+UBERON:0000487	simple squamous epithelium	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003070 unclassified)	
+UBERON:0000489	cavitated compound organ	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003072 unclassified)	
+UBERON:0000490	unilaminar epithelium	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003073 unclassified)	
+UBERON:0000915	thoracic segment of trunk	ONE	1	N	H	latent	
+UBERON:0000916	abdomen	ONE	1	N	H	latent	
+UBERON:0000922	embryo	ONE	1	N	H	EHDAA2 xref EHDAA2:0000002	EHDAA2 label 'human embryo'
+UBERON:0000923	germ layer	GROUP	3	N	H	latent	ectoderm, mesoderm, endoderm
+UBERON:0000924	ectoderm	ONE	1	N	H	EHDAA2 xref EHDAA2:0000428	
+UBERON:0000925	endoderm	ONE	1	N	H	EHDAA2 xref EHDAA2:0000436	
+UBERON:0000926	mesoderm	ONE	1	N	H	EHDAA2 xref EHDAA2:0001128	
+UBERON:0000930	stomodeum	ONE	1	N	H	EHDAA2 xref EHDAA2:0001929	EHDAA2 label 'stomatodaeum'
+UBERON:0000931	proctodeum	ONE	1	N	H	EHDAA2 xref EHDAA2:0000121	EHDAA2 label 'anal pit'
+UBERON:0000948	heart	ONE	1	N	H	EHDAA2 xref EHDAA2:0000738	
+UBERON:0000949	endocrine system	ONE	1	N	M	EHDAA2 xref EHDAA2:0002224	system-level aggregate of many glands; EHDAA2 label 'endocrine glandular system'
+UBERON:0000955	brain	ONE	1	N	H	EHDAA2 xref EHDAA2:0000183	
+UBERON:0000956	cerebral cortex	FIXED	2	N	M	EHDAA2 xref EHDAA2:0000234	EHDAA2 term is future cortex; Uberon persists to adult; count unchanged
+UBERON:0000957	lamina	TYPE		N	H	latent	
+UBERON:0000974	neck	ONE	1	N	H	latent (EHDAA2 xref EHDAA2:0003108 unclassified)	
+UBERON:0000990	reproductive system	ONE	1	N	H	EHDAA2 xref EHDAA2:0001603	
+UBERON:0000991	gonad	FIXED	2	N	H	latent	
+UBERON:0000995	uterus	ONE	1	N	M	latent	female only; one per female organism
+UBERON:0001004	respiratory system	ONE	1	N	H	EHDAA2 xref EHDAA2:0001604	
+UBERON:0001007	digestive system	ONE	1	N	H	latent	
+UBERON:0001008	renal system	ONE	1	N	H	EHDAA2 xref EHDAA2:0001601	EHDAA2 label 'urinary system'
+UBERON:0001009	circulatory system	ONE	1	N	H	latent	
+UBERON:0001013	adipose tissue	MANY		N	M	latent (EHDAA2 xref EHDAA2:0003120 unclassified)	tissue spread through many depots
+UBERON:0001015	musculature	TYPE		N	M	latent	generic musculature; subclasses by region
+UBERON:0001016	nervous system	ONE	1	N	H	EHDAA2 xref EHDAA2:0001246	
+UBERON:0001017	central nervous system	ONE	1	N	H	EHDAA2 xref EHDAA2:0000225	
+UBERON:0001032	sensory system	ONE	1	N	H	latent (EHDAA2 xref EHDAA2:0003094 unclassified)	
+UBERON:0001041	foregut	ONE	1	N	H	EHDAA2 xref EHDAA2:0000557	EHDAA2 label 'foregut region'
+UBERON:0001042	chordate pharynx	ONE	1	N	H	EHDAA2 xref EHDAA2:0001458	EHDAA2 label 'pharynx'
+UBERON:0001045	midgut	ONE	1	N	H	EHDAA2 xref EHDAA2:0001185	EHDAA2 label 'midgut region'
+UBERON:0001046	hindgut	ONE	1	N	H	EHDAA2 xref EHDAA2:0000779	EHDAA2 label 'hindgut region'
+UBERON:0001048	primordium	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003171 unclassified)	
+UBERON:0001049	neural tube	ONE	1	N	H	EHDAA2 xref EHDAA2:0001254	EHDAA2 term ends CS12, Uberon persists; count unchanged
+UBERON:0001062	anatomical entity	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0002229 unclassified)	
+UBERON:0001092	vertebral bone 1	MEMBER	1	N	H	latent	atlas (C1)
+UBERON:0001093	vertebral bone 2	MEMBER	1	N	H	latent	axis (C2)
+UBERON:0001094	sacral vertebra	GROUP	5	N	H	latent	S1-S5, fuse into sacrum
+UBERON:0001095	caudal vertebra	GROUP	var	Y	M	latent	coccygeal vertebrae, 3-5 in human
+UBERON:0001130	vertebral column	ONE	1	N	H	latent	
+UBERON:0001133	cardiac muscle tissue	ONE	1	N	M	latent (EHDAA2 xref EHDAA2:0003142 unclassified)	one tissue of a single heart
+UBERON:0001137	dorsum	ONE	1	N	H	latent	
+UBERON:0001225	cortex of kidney	FIXED	2	N	H	latent	one per kidney
+UBERON:0001348	brown adipose tissue	MANY		N	M	latent	several depots; diffuse tissue
+UBERON:0001353	anal region	ONE	1	N	H	EHDAA2 xref EHDAA2:0000122	
+UBERON:0001434	skeletal system	ONE	1	N	H	latent (EHDAA2 xref EHDAA2:0003168 unclassified)	
+UBERON:0001444	subdivision of head	TYPE		N	H	latent	
+UBERON:0001456	face	ONE	1	N	H	latent	
+UBERON:0001474	bone element	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003082 unclassified)	
+UBERON:0001555	digestive tract	ONE	1	N	H	latent (EHDAA2 xref EHDAA2:0000726 not used: scope mismatch)	whole alimentary tube; EHDAA2 xref is the generic gut-region group
+UBERON:0001637	artery	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003253 unclassified)	
+UBERON:0001638	vein	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003254 unclassified)	
+UBERON:0001690	ear	FIXED	2	N	H	EHDAA2 xref EHDAA2:0000423	
+UBERON:0001851	cortex	TYPE		N	H	latent	
+UBERON:0001869	cerebral hemisphere	FIXED	2	N	H	latent	
+UBERON:0001890	forebrain	ONE	1	N	H	EHDAA2 xref EHDAA2:0000556	
+UBERON:0001891	midbrain	ONE	1	N	H	EHDAA2 xref EHDAA2:0001162	
+UBERON:0001892	rhombomere	GROUP	8	N	M	latent	r1-r8; seven or eight by scheme
+UBERON:0001893	telencephalon	ONE	1	N	H	EHDAA2 xref EHDAA2:0001982	
+UBERON:0001894	diencephalon	ONE	1	N	H	EHDAA2 xref EHDAA2:0000385	
+UBERON:0001895	metencephalon	ONE	1	N	H	EHDAA2 xref EHDAA2:0001149	
+UBERON:0001896	medulla oblongata	ONE	1	N	H	EHDAA2 xref EHDAA2:0001088	
+UBERON:0001897	dorsal plus ventral thalamus	FIXED	2	N	H	latent	
+UBERON:0001899	epithalamus	ONE	1	N	M	EHDAA2 xref EHDAA2:0000448	dorsal diencephalic region spanning midline
+UBERON:0001948	regional part of spinal cord	TYPE		N	H	latent	
+UBERON:0001981	blood vessel	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003252 unclassified)	
+UBERON:0001987	placenta	ONE	1	N	H	latent	
+UBERON:0002020	gray matter	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003136 unclassified)	
+UBERON:0002028	hindbrain	ONE	1	N	H	EHDAA2 xref EHDAA2:0000746	
+UBERON:0002036	striated muscle tissue	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003140 unclassified)	
+UBERON:0002037	cerebellum	ONE	1	N	H	EHDAA2 xref EHDAA2:0000232	
+UBERON:0002048	lung	FIXED	2	N	H	latent (EHDAA2 xref EHDAA2:0001042 not used: scope mismatch)	one lung, left/right subclasses; EHDAA2 xref is the two-lung system
+UBERON:0002049	vasculature	TYPE		N	H	latent	
+UBERON:0002050	embryonic structure	TYPE		N	H	latent	
+UBERON:0002061	truncus arteriosus	ONE	1	N	H	EHDAA2 xref EHDAA2:0004143	
+UBERON:0002062	endocardial cushion	GROUP	~8	N	M	latent (EHDAA2 xref EHDAA2:0000434,EHDAA2:0004028 ambiguous)	4 AV plus ~4 outflow-tract cushions; two EHDAA2 xrefs
+UBERON:0002063	sinus venosus	ONE	1	N	H	EHDAA2 xref EHDAA2:0001839	
+UBERON:0002066	umbilical vein	FIXED	2	N	H	latent	left and right; right regresses early
+UBERON:0002075	viscus	TYPE		N	H	latent	
+UBERON:0002083	ductus venosus	ONE	1	N	H	EHDAA2 xref EHDAA2:0000422	
+UBERON:0002085	interatrial septum	ONE	1	N	H	EHDAA2 xref EHDAA2:0000838	
+UBERON:0002087	atrioventricular canal	ONE	1	N	H	latent	
+UBERON:0002090	postcranial axial skeleton	ONE	1	N	H	EHDAA2 xref EHDAA2:0000161	EHDAA2 axial skeleton may include skull; count unchanged
+UBERON:0002099	cardiac septum	GROUP	~4	N	L	latent	atrial, ventricular, AV and outflow septa; or TYPE
+UBERON:0002100	trunk	ONE	1	N	H	latent	
+UBERON:0002105	vestibulo-auditory system	ONE	1	N	M	latent	one system spanning both ears
+UBERON:0002113	kidney	GROUP	6	N	L	latent	pro-, meso-, metanephros x2 are its subclasses; adult kidney FIXED 2; earlier Uberon pass said FIXED 2
+UBERON:0002120	pronephros	FIXED	2	N	M	EHDAA2 xref EHDAA2:0001570	Vestigial in human; bilateral
+UBERON:0002165	endocardium	ONE	1	N	H	EHDAA2 xref EHDAA2:0004153	
+UBERON:0002167	right lung	MEMBER	1	N	H	latent (EHDAA2 xref EHDAA2:0001730 re-judged)	one named member of the lung pair (EHDAA2 said ONE)
+UBERON:0002168	left lung	MEMBER	1	N	H	EHDAA2 xref EHDAA2:0000943	
+UBERON:0002199	integument	ONE	1	N	H	latent	
+UBERON:0002201	vasculature of trunk	ONE	1	N	M	latent	vasculature of a region as one cluster
+UBERON:0002204	musculoskeletal system	ONE	1	N	H	latent	
+UBERON:0002240	spinal cord	ONE	1	N	H	EHDAA2 xref EHDAA2:0001255	
+UBERON:0002241	chondrocranium	ONE	1	N	H	EHDAA2 xref EHDAA2:0000243	
+UBERON:0002268	olfactory organ	ONE	1	N	M	latent	in human the nose; one per organism
+UBERON:0002298	brainstem	ONE	1	N	H	latent	
+UBERON:0002299	alveolus of lung	MANY		N	H	latent	
+UBERON:0002328	notochord	ONE	1	N	H	EHDAA2 xref EHDAA2:0001277	
+UBERON:0002329	somite	GROUP	~84	Y	M	latent (EHDAA2 xref EHDAA2:0003436 unclassified)	42-44 pairs, both sides counted
+UBERON:0002342	neural crest	MANY		N	M	EHDAA2 xref EHDAA2:0004419	neural crest as a cell population
+UBERON:0002346	neuroectoderm	ONE	1	N	H	EHDAA2 xref EHDAA2:0001248	EHDAA2 label 'neural ectoderm'
+UBERON:0002347	thoracic vertebra	GROUP	12	N	H	latent	
+UBERON:0002349	myocardium	ONE	1	N	H	EHDAA2 xref EHDAA2:0004150	EHDAA2 label 'heart muscle'
+UBERON:0002350	conducting system of heart	ONE	1	N	H	EHDAA2 xref EHDAA2:0004185	EHDAA2 label 'heart muscle conducting system'
+UBERON:0002355	pelvic region of trunk	ONE	1	N	H	latent	
+UBERON:0002384	connective tissue	TYPE		N	H	latent	
+UBERON:0002385	muscle tissue	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003122 unclassified)	
+UBERON:0002405	immune system	ONE	1	N	M	latent	non-connected system, one per organism
+UBERON:0002412	vertebra	GROUP	~33	Y	M	latent	coccygeal number varies
+UBERON:0002413	cervical vertebra	GROUP	7	N	H	latent	
+UBERON:0002414	lumbar vertebra	GROUP	5	N	H	latent	
+UBERON:0002416	integumental system	ONE	1	N	H	EHDAA2 xref EHDAA2:0000836	
+UBERON:0002417	abdominal segment of trunk	ONE	1	N	H	latent	
+UBERON:0002513	endochondral bone	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003083 unclassified)	
+UBERON:0002523	tunica intima	TYPE		N	M	latent	layer of every vessel; endocardium is a subclass
+UBERON:0002530	gland	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003096 unclassified)	
+UBERON:0002532	epiblast (generic)	ONE	1	N	H	latent	
+UBERON:0002539	pharyngeal arch	GROUP	~10	N	M	latent	arches 1,2,3,4,6 bilaterally; 5 rudimentary
+UBERON:0002546	cranial placode	GROUP	~15	N	M	latent	olfactory, lens, otic, trigeminal, epibranchial pairs, adenohypophyseal
+UBERON:0002553	anatomical cavity	TYPE		N	H	latent	
+UBERON:0002616	regional part of brain	TYPE		N	H	latent	
+UBERON:0003037	septum	TYPE		N	H	latent	
+UBERON:0003050	olfactory placode	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001232	EHDAA2 label 'nasal placode'
+UBERON:0003054	roof plate	ONE	1	N	H	EHDAA2 xref EHDAA2:0001270	EHDAA2 xref is spinal cord roof plate only; Uberon whole tube; count unchanged
+UBERON:0003055	periderm	ONE	1	N	H	EHDAA2 xref EHDAA2:0001846	EHDAA2 label 'skin periderm'
+UBERON:0003056	pre-chordal neural plate	ONE	1	N	H	latent	
+UBERON:0003057	chordal neural plate	ONE	1	N	H	latent	
+UBERON:0003059	presomitic mesoderm	FIXED	2	N	M	latent	bilateral unsegmented paraxial strips
+UBERON:0003060	pronephric duct	FIXED	2	N	H	latent	
+UBERON:0003064	intermediate mesoderm	FIXED	2	N	H	latent	
+UBERON:0003066	pharyngeal arch 2	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000050	EHDAA2 label '2nd arch'
+UBERON:0003067	dorsolateral placode	FIXED	2	N	M	latent	in human only the otic placodes (no lateral line)
+UBERON:0003068	axial mesoderm	ONE	1	N	H	latent	
+UBERON:0003069	otic placode	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001339	
+UBERON:0003071	eye primordium	FIXED	2	N	H	EHDAA2 xref EHDAA2:0004431	EHDAA2 label 'optic primordium'
+UBERON:0003072	optic cup	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001303	
+UBERON:0003073	lens placode	FIXED	2	N	H	EHDAA2 xref EHDAA2:0000982	
+UBERON:0003074	mesonephric duct	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001243	EHDAA2 label 'nephric duct'
+UBERON:0003075	neural plate	ONE	1	N	H	latent	
+UBERON:0003076	posterior neural tube	ONE	1	N	H	latent	
+UBERON:0003077	paraxial mesoderm	FIXED	2	N	H	latent	
+UBERON:0003079	floor plate	ONE	1	N	H	latent	
+UBERON:0003080	anterior neural tube	ONE	1	N	H	latent	
+UBERON:0003081	lateral plate mesoderm	FIXED	2	N	M	EHDAA2 xref EHDAA2:0000919	bilateral sheets, joined cranially at cardiogenic area
+UBERON:0003084	heart primordium	ONE	1	N	M	latent	bilateral fields fuse into one crescent
+UBERON:0003089	sclerotome	GROUP	~84	Y	M	latent (EHDAA2 xref EHDAA2:0003439 unclassified)	one per somite per side
+UBERON:0003091	thyroid primordium	ONE	1	N	H	EHDAA2 xref EHDAA2:0002033	
+UBERON:0003099	cranial neural crest	MANY		N	M	EHDAA2 xref EHDAA2:0004420	Neural crest cell population in several streams; EHDAA2 label 'head neural crest'
+UBERON:0003100	female organism	ONE	1	N	M	latent	the idealised organism if female
+UBERON:0003102	surface structure	TYPE		N	H	latent	
+UBERON:0003103	compound organ	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003024 unclassified)	
+UBERON:0003104	mesenchyme	MANY		N	H	latent (EHDAA2 xref EHDAA2:0003145 unclassified)	
+UBERON:0003114	pharyngeal arch 3	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000069	EHDAA2 label '3rd arch'
+UBERON:0003115	pharyngeal arch 4	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000086	EHDAA2 label '4th arch'
+UBERON:0003116	pharyngeal arch 5	MEMBER	2	N	L	latent	transient or absent in human
+UBERON:0003117	pharyngeal arch 6	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0004075	EHDAA2 label '6th arch'
+UBERON:0003118	pharyngeal arch artery 1	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000007	EHDAA2 label '1st arch artery'
+UBERON:0003119	pharyngeal arch artery 2	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000051	EHDAA2 label '2nd arch artery'
+UBERON:0003120	pharyngeal arch artery 3	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000070	EHDAA2 label '3rd arch artery'
+UBERON:0003121	pharyngeal arch artery 4	MEMBER	2	N	H	latent (EHDAA2 xref EHDAA2:0000087 not used: scope mismatch)	Uberon term is bilateral; EHDAA2 xref is the left artery only
+UBERON:0003122	pharyngeal arch artery 5	MEMBER	2	N	L	latent	rudimentary or absent in human
+UBERON:0003123	pharyngeal arch artery 6	MEMBER	2	N	M	latent (EHDAA2 xref EHDAA2:0000102 not used: scope mismatch)	Uberon term is bilateral; EHDAA2 xref is the left artery only
+UBERON:0003124	chorion membrane	ONE	1	N	H	EHDAA2 xref EHDAA2:0000245	EHDAA2 label 'chorion'
+UBERON:0003133	reproductive organ	TYPE		N	H	latent	
+UBERON:0003215	alveolus	TYPE		N	M	latent	lung, dental and glandular alveoli
+UBERON:0003220	metanephric mesenchyme	FIXED	2	N	H	EHDAA2 xref EHDAA2:0004062	
+UBERON:0003258	endoderm of foregut	ONE	1	N	H	EHDAA2 xref EHDAA2:0004568	EHDAA2 xref is early foregut endoderm; count unchanged
+UBERON:0003295	pharyngeal gland	MANY		N	M	EHDAA2 xref EHDAA2:0001461	Numerous small pharyngeal mucous glands; EHDAA2 label 'pharynx gland'
+UBERON:0003306	floor plate of neural tube	ONE	1	N	H	EHDAA2 xref EHDAA2:0001256	EHDAA2 xref is spinal cord floor plate only; Uberon whole tube; count unchanged
+UBERON:0003307	floor plate of midbrain	ONE	1	N	H	EHDAA2 xref EHDAA2:0001164	EHDAA2 label 'midbrain floor plate'
+UBERON:0003308	floor plate of telencephalon	ONE	1	N	H	EHDAA2 xref EHDAA2:0001983	EHDAA2 label 'telencephalon floor plate'
+UBERON:0003309	floor plate of diencephalon	ONE	1	N	H	EHDAA2 xref EHDAA2:0000388	EHDAA2 label 'diencephalon floor plate'
+UBERON:0003310	floor plate of metencephalon	ONE	1	N	H	EHDAA2 xref EHDAA2:0001158	EHDAA2 label 'pons floor plate'
+UBERON:0003311	floor plate of medulla oblongata	ONE	1	N	H	EHDAA2 xref EHDAA2:0001097	EHDAA2 label 'medulla oblongata floor plate'
+UBERON:0003351	pharyngeal epithelium	ONE	1	N	H	latent	
+UBERON:0003371	pelvic appendage bud ectoderm	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0001034	EHDAA2 label 'lower limb bud ectoderm'
+UBERON:0003372	pectoral appendage bud ectoderm	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0002134	EHDAA2 label 'upper limb bud ectoderm'
+UBERON:0003373	ectoderm of footplate	MEMBER	2	N	M	latent	ectoderm of the hindlimb autopod plate, each side
+UBERON:0003408	gland of digestive tract	TYPE		N	H	latent	
+UBERON:0003412	pelvic appendage bud mesenchyme	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0001035	EHDAA2 label 'lower limb bud mesenchyme'
+UBERON:0003413	pectoral appendage bud mesenchyme	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0002135	EHDAA2 label 'upper limb bud mesenchyme'
+UBERON:0003458	neck bone	TYPE		N	M	latent	cervical vertebrae, hyoid and others
+UBERON:0003463	trunk bone	TYPE		N	H	latent	
+UBERON:0003469	respiratory system artery	TYPE		N	H	latent	
+UBERON:0003498	heart blood vessel	TYPE		N	H	latent	
+UBERON:0003504	respiratory system blood vessel	TYPE		N	H	latent	
+UBERON:0003509	arterial blood vessel	TYPE		N	H	latent	
+UBERON:0003513	trunk blood vessel	TYPE		N	H	latent	
+UBERON:0003528	brain gray matter	TYPE		N	M	latent	class of brain grey matter regions
+UBERON:0003601	neck cartilage	TYPE		N	H	latent	
+UBERON:0003643	respiratory system arterial blood vessel	TYPE		N	H	latent	
+UBERON:0003827	thoracic segment bone	TYPE		N	H	latent	
+UBERON:0003828	abdominal segment bone	TYPE		N	H	latent	
+UBERON:0003834	thoracic segment blood vessel	TYPE		N	H	latent	
+UBERON:0003849	mesencephalic neural crest	MANY		N	M	EHDAA2 xref EHDAA2:0001101	Migratory neural crest cell population, bilateral streams
+UBERON:0003850	telencephalon neural crest	MANY		N	L	latent	forebrain crest population; existence in human debated
+UBERON:0003851	diencephalon neural crest	MANY		N	M	latent (EHDAA2 xref EHDAA2:0000603 re-judged)	crest cell population, as sibling crest terms (EHDAA2 said FIXED 2)
+UBERON:0003852	rhombencephalon neural crest	MANY		N	H	EHDAA2 xref EHDAA2:0001628	EHDAA2 label 'rhombencephalic neural crest'
+UBERON:0003853	spinal cord neural crest	MANY		N	M	latent	trunk crest cell population
+UBERON:0003854	spinal cord neural plate	ONE	1	N	H	latent	
+UBERON:0003890	Mullerian duct	FIXED	2	N	H	EHDAA2 xref EHDAA2:0004048	EHDAA2 label 'early paramesonephric duct'
+UBERON:0003894	liver primordium	ONE	1	N	H	EHDAA2 xref EHDAA2:0000744	EHDAA2 label 'hepatic plate'
+UBERON:0003907	left atrioventricular canal	ONE	1	N	H	EHDAA2 xref EHDAA2:0000935	
+UBERON:0003908	right atrioventricular canal	ONE	1	N	H	EHDAA2 xref EHDAA2:0001719	
+UBERON:0003914	epithelial tube	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003114 unclassified)	
+UBERON:0003918	kidney mesenchyme	TYPE		N	M	latent	generic over pro-, meso-, metanephric mesenchyme; earlier Uberon pass said FIXED 2
+UBERON:0003920	venous blood vessel	TYPE		N	H	latent	
+UBERON:0003921	pancreas primordium	GROUP	2	N	L	latent (EHDAA2 xref EHDAA2:0001382 re-judged)	dorsal and ventral primordia are its subclasses in the network
+UBERON:0003929	digestive tract epithelium	ONE	1	N	H	EHDAA2 xref EHDAA2:0004567	EHDAA2 label 'gut epithelium'
+UBERON:0004008	cerebellar plate	FIXED	2	N	L	latent (EHDAA2 xref EHDAA2:0004401 not used: scope mismatch)	paired alar plates of r1; EHDAA2 xref is the cerebellum roof plate
+UBERON:0004022	germinal neuroepithelium	ONE	1	N	M	latent	proliferative layer of the neural tube
+UBERON:0004023	ganglionic eminence	FIXED	2	N	M	latent	per hemisphere; MGE/LGE/CGE would give 6
+UBERON:0004027	chorionic plate	ONE	1	N	H	latent	
+UBERON:0004035	cortical subplate	FIXED	2	N	M	latent	one per hemisphere
+UBERON:0004040	cortical intermediate zone	FIXED	2	N	M	latent	one per hemisphere
+UBERON:0004060	neural tube ventricular layer	ONE	1	N	H	latent	
+UBERON:0004061	neural tube mantle layer	ONE	1	N	H	latent	
+UBERON:0004062	neural tube marginal layer	ONE	1	N	H	latent	
+UBERON:0004066	frontonasal prominence	ONE	1	N	H	EHDAA2 xref EHDAA2:0000578	EHDAA2 label 'frontonasal process'
+UBERON:0004111	anatomical conduit	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003080 unclassified)	
+UBERON:0004117	pharyngeal pouch	GROUP	~8	N	M	latent	pouches 1-4 bilaterally; 5 rudimentary
+UBERON:0004119	endoderm-derived structure	TYPE		N	H	latent	
+UBERON:0004120	mesoderm-derived structure	TYPE		N	H	latent	
+UBERON:0004121	ectoderm-derived structure	TYPE		N	H	latent	
+UBERON:0004122	genitourinary system	ONE	1	N	H	latent	
+UBERON:0004128	optic vesicle	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001320	
+UBERON:0004139	cardiogenic plate	ONE	1	N	M	EHDAA2 xref EHDAA2:0000215	cardiac crescent continuous across midline; EHDAA2 label 'myocardial plate'
+UBERON:0004140	primary heart field	ONE	1	N	M	latent	cardiac crescent continuous across midline
+UBERON:0004141	heart tube	ONE	1	N	H	latent	
+UBERON:0004145	outflow tract	ONE	1	N	H	EHDAA2 xref EHDAA2:0001351	EHDAA2 label 'heart outflow'
+UBERON:0004151	cardiac chamber	GROUP	~4	N	M	latent	four definitive; embryonic chambers also count
+UBERON:0004154	atrial septum primum	ONE	1	N	H	EHDAA2 xref EHDAA2:0001825	EHDAA2 label 'interatrial septum primum'
+UBERON:0004155	atrial septum secundum	ONE	1	N	H	EHDAA2 xref EHDAA2:0001827	EHDAA2 label 'interatrial septum secundum'
+UBERON:0004161	septum transversum	ONE	1	N	H	EHDAA2 xref EHDAA2:0001829	
+UBERON:0004175	internal genitalia	ONE	1	N	M	latent	collection of internal organs
+UBERON:0004176	external genitalia	ONE	1	N	M	latent	collection of external genital organs as one
+UBERON:0004185	endodermal part of digestive tract	TYPE		N	M	latent	class of endodermal gut subdivisions
+UBERON:0004247	bone of dorsum	TYPE		N	H	latent	
+UBERON:0004288	skeleton	ONE	1	N	H	EHDAA2 xref EHDAA2:0001843	
+UBERON:0004291	heart rudiment	ONE	1	N	H	latent	
+UBERON:0004340	allantois	ONE	1	N	H	EHDAA2 xref EHDAA2:0001504	EHDAA2 label 'allantoic diverticulum'
+UBERON:0004341	primitive streak	ONE	1	N	H	EHDAA2 xref EHDAA2:0001525	
+UBERON:0004347	limb bud	GROUP	4	N	H	latent	
+UBERON:0004356	apical ectodermal ridge	GROUP	4	N	H	latent	one per limb bud
+UBERON:0004357	paired limb/fin bud	GROUP	4	N	H	latent	
+UBERON:0004362	pharyngeal arch 1	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000006	EHDAA2 label '1st arch'
+UBERON:0004363	pharyngeal arch artery	GROUP	10	N	M	EHDAA2 xref EHDAA2:0000186	five pairs of arch arteries; not all coexist; EHDAA2 label 'aortic arch arteries'
+UBERON:0004451	trunk or cervical vertebra	GROUP	24	N	H	latent	7 cervical, 12 thoracic, 5 lumbar
+UBERON:0004456	entire sense organ system	ONE	1	N	H	latent	
+UBERON:0004493	cardiac muscle tissue of myocardium	ONE	1	N	H	latent	
+UBERON:0004535	cardiovascular system	ONE	1	N	H	latent	
+UBERON:0004537	blood vasculature	ONE	1	N	H	latent	
+UBERON:0004571	systemic arterial system	ONE	1	N	H	latent	
+UBERON:0004572	arterial system	ONE	1	N	H	EHDAA2 xref EHDAA2:0000143	
+UBERON:0004573	systemic artery	TYPE		N	H	latent	
+UBERON:0004582	venous system	ONE	1	N	H	EHDAA2 xref EHDAA2:0002171	
+UBERON:0004612	mammalian cervical vertebra 3	MEMBER	1	N	H	latent	
+UBERON:0004613	mammalian cervical vertebra 4	MEMBER	1	N	H	latent	
+UBERON:0004614	mammalian cervical vertebra 5	MEMBER	1	N	H	latent	
+UBERON:0004615	mammalian cervical vertebra 6	MEMBER	1	N	H	latent	
+UBERON:0004616	mammalian cervical vertebra 7	MEMBER	1	N	H	latent	
+UBERON:0004617	lumbar vertebra 1	MEMBER	1	N	H	latent	
+UBERON:0004618	lumbar vertebra 2	MEMBER	1	N	H	latent	
+UBERON:0004619	lumbar vertebra 3	MEMBER	1	N	H	latent	
+UBERON:0004620	lumbar vertebra 4	MEMBER	1	N	H	latent	
+UBERON:0004621	lumbar vertebra 5	MEMBER	1	N	H	latent	
+UBERON:0004622	sacral vertebra 1	MEMBER	1	N	H	latent	
+UBERON:0004623	sacral vertebra 2	MEMBER	1	N	H	latent	
+UBERON:0004624	sacral vertebra 3	MEMBER	1	N	H	latent	
+UBERON:0004625	sacral vertebra 4	MEMBER	1	N	H	latent	
+UBERON:0004626	thoracic vertebra 1	MEMBER	1	N	H	latent	
+UBERON:0004627	thoracic vertebra 2	MEMBER	1	N	H	latent	
+UBERON:0004628	thoracic vertebra 3	MEMBER	1	N	H	latent	
+UBERON:0004629	thoracic vertebra 4	MEMBER	1	N	H	latent	
+UBERON:0004630	thoracic vertebra 5	MEMBER	1	N	H	latent	
+UBERON:0004631	thoracic vertebra 6	MEMBER	1	N	H	latent	
+UBERON:0004632	thoracic vertebra 7	MEMBER	1	N	H	latent	
+UBERON:0004633	thoracic vertebra 9	MEMBER	1	N	H	latent	
+UBERON:0004634	thoracic vertebra 10	MEMBER	1	N	H	latent	
+UBERON:0004635	thoracic vertebra 11	MEMBER	1	N	H	latent	
+UBERON:0004636	thoracic vertebra 12	MEMBER	1	N	H	latent	
+UBERON:0004706	bulbus cordis	ONE	1	N	H	latent (EHDAA2 xref EHDAA2:0000197 not used: scope mismatch)	whole bulbus cordis; EHDAA2 xref is only its endocardium
+UBERON:0004716	conceptus	ONE	1	N	H	latent (EHDAA2 xref EHDAA2:0000001,EHDAA2:0003235 ambiguous)	embryo plus extraembryonic parts
+UBERON:0004731	neuromere	GROUP	~16	N	L	latent	count depends on prosomere/rhombomere scheme
+UBERON:0004732	segmental subdivision of nervous system	TYPE		N	M	latent	generic over neuromeres and brain segments
+UBERON:0004733	segmental subdivision of hindbrain	TYPE		N	L	latent	heterogeneous: met-/myelencephalon and rhombomeres
+UBERON:0004734	gastrula	ONE	1	N	H	latent	whole organism at gastrula stage
+UBERON:0004754	foramen ovale of heart	ONE	1	N	H	EHDAA2 xref EHDAA2:0004142	
+UBERON:0004765	skeletal element	TYPE		N	H	latent	
+UBERON:0004807	respiratory system epithelium	ONE	1	N	M	latent	continuous lining of respiratory tract
+UBERON:0004819	kidney epithelium	TYPE		N	M	latent	class of epithelia of the several kidneys; earlier Uberon pass said FIXED 2
+UBERON:0004861	right lung alveolus	MANY		N	H	latent	
+UBERON:0004862	left lung alveolus	MANY		N	H	latent	
+UBERON:0004872	splanchnic layer of lateral plate mesoderm	FIXED	2	N	M	latent	as lateral plate mesoderm, bilateral
+UBERON:0004874	somatopleure	FIXED	2	N	M	EHDAA2 xref EHDAA2:0001847	left and right somatopleure; joined ventrally later
+UBERON:0004875	nephrogenic cord	FIXED	2	N	H	latent	
+UBERON:0004876	urogenital fold	FIXED	2	N	H	EHDAA2 xref EHDAA2:0004022	
+UBERON:0004880	chordamesoderm	ONE	1	N	H	latent	
+UBERON:0004921	subdivision of digestive tract	TYPE		N	H	latent	
+UBERON:0004923	organ component layer	TYPE		N	H	latent	
+UBERON:0005061	neural groove	ONE	1	N	H	latent	
+UBERON:0005062	neural fold	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001249	
+UBERON:0005068	neural rod	ONE	1	N	L	latent	teleost structure; not formed in human
+UBERON:0005080	metanephric ureteric bud	FIXED	2	N	H	latent	
+UBERON:0005081	ureter ureteric bud	FIXED	2	N	M	latent	ureteric bud stalk of each side
+UBERON:0005085	ectodermal placode	TYPE		N	M	latent	cranial, mammary, hair and tooth placodes
+UBERON:0005095	kidney rudiment	GROUP	6	N	L	latent	as kidney: developing pro-, meso-, metanephros x2; earlier Uberon pass said FIXED 2
+UBERON:0005103	mesonephric epithelium	FIXED	2	N	H	latent	one per mesonephros
+UBERON:0005107	metanephric cap	MANY		N	M	latent	one cap per ureteric tip; many
+UBERON:0005153	epithelial bud	TYPE		N	H	latent	
+UBERON:0005156	reproductive structure	TYPE		N	H	latent	
+UBERON:0005157	epithelial fold	TYPE		N	H	latent	
+UBERON:0005162	multi cell part structure	TYPE		N	H	latent	
+UBERON:0005172	abdomen element	TYPE		N	H	latent	
+UBERON:0005173	abdominal segment element	TYPE		N	H	latent	
+UBERON:0005174	dorsal region element	TYPE		N	H	latent	
+UBERON:0005177	trunk region element	TYPE		N	H	latent	
+UBERON:0005178	thoracic cavity element	TYPE		N	H	latent	
+UBERON:0005179	pelvic region element	TYPE		N	H	latent	
+UBERON:0005181	thoracic segment organ	TYPE		N	H	latent	
+UBERON:0005253	head mesenchyme	ONE	1	N	M	EHDAA2 xref EHDAA2:0000732	diffuse but one located mass
+UBERON:0005256	trunk mesenchyme	ONE	1	N	M	EHDAA2 xref EHDAA2:0002092	regional mesenchyme as one located mass; EHDAA2 label 'trunk and cervical mesenchyme'
+UBERON:0005290	myelencephalon	ONE	1	N	H	EHDAA2 xref EHDAA2:0001207	
+UBERON:0005291	embryonic tissue	TYPE		N	H	latent	
+UBERON:0005292	extraembryonic tissue	TYPE		N	H	latent	
+UBERON:0005294	gonadal ridge	FIXED	2	N	H	EHDAA2 xref EHDAA2:0004044	
+UBERON:0005311	mammary placode	FIXED	2	Y	M	latent	one pair persists; extra pairs sometimes form
+UBERON:0005312	primary ureteric bud	FIXED	2	N	H	latent	
+UBERON:0005343	cortical plate	FIXED	2	N	M	latent	one per hemisphere
+UBERON:0005401	cerebral hemisphere gray matter	TYPE		N	M	latent	heterogeneous grey matter of each hemisphere
+UBERON:0005417	forelimb bud	MEMBER	2	N	H	latent	
+UBERON:0005418	hindlimb bud	MEMBER	2	N	H	latent	
+UBERON:0005419	pectoral appendage bud	MEMBER	2	N	H	latent	
+UBERON:0005420	pelvic appendage bud	MEMBER	2	N	H	latent	
+UBERON:0005421	pectoral appendage apical ectodermal ridge	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000138	EHDAA2 label 'upper limb bud apical ectodermal ridge'
+UBERON:0005422	pelvic appendage apical ectodermal ridge	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0003194	EHDAA2 label 'lower lmb bud apical ectodermal ridge'
+UBERON:0005423	developing anatomical structure	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003125 unclassified)	
+UBERON:0005426	lens vesicle	FIXED	2	N	H	EHDAA2 xref EHDAA2:0000983	EHDAA2 xref is lens (broader in time); count unchanged
+UBERON:0005432	aortic sac	ONE	1	N	H	EHDAA2 xref EHDAA2:0004145	
+UBERON:0005434	cervical region	ONE	1	N	H	latent	
+UBERON:0005440	ductus arteriosus	ONE	1	N	H	EHDAA2 xref EHDAA2:0000420	
+UBERON:0005459	left umbilical vein	MEMBER	1	N	H	latent (EHDAA2 xref EHDAA2:0000967 re-judged)	one named member of the umbilical vein pair (EHDAA2 said ONE)
+UBERON:0005471	right umbilical vein	MEMBER	1	N	H	EHDAA2 xref EHDAA2:0001761	EHDAA2 label 'umbilical vein right'
+UBERON:0005496	neural tube lateral wall	FIXED	2	N	M	EHDAA2 xref EHDAA2:0001257	EHDAA2 xref is spinal cord lateral wall only; count unchanged
+UBERON:0005497	non-neural ectoderm	ONE	1	N	H	latent	
+UBERON:0005498	primitive heart tube	ONE	1	N	H	EHDAA2 xref EHDAA2:0001512	
+UBERON:0005499	rhombomere 1	MEMBER	1	N	H	EHDAA2 xref EHDAA2:0001637	EHDAA2 label 'rhombomere 01'
+UBERON:0005502	rhombomere roof plate	GROUP	~8	N	M	latent	one per rhombomere; continuous roof
+UBERON:0005562	thymus primordium	FIXED	2	N	H	EHDAA2 xref EHDAA2:0002023	
+UBERON:0005564	gonad primordium	FIXED	2	N	H	latent	
+UBERON:0005568	rhombomere 1 roof plate	MEMBER	1	N	H	EHDAA2 xref EHDAA2:0001645	EHDAA2 label 'rhombomere 01 roof plate'
+UBERON:0005594	head somite	GROUP	8	N	M	EHDAA2 xref EHDAA2:0003437	four occipital somites each side
+UBERON:0005597	lung primordium	FIXED	2	N	L	latent	bilateral lung primordia; cf lung bud ONE
+UBERON:0005598	trunk somite	GROUP	~76	Y	M	EHDAA2 xref EHDAA2:0003438	about 38 pairs excluding occipital; coccygeal number varies
+UBERON:0005631	extraembryonic membrane	GROUP	4	N	M	EHDAA2 xref EHDAA2:0004714	amnion, chorion, yolk sac, allantois; EHDAA2 label 'extraembryonic membranes'
+UBERON:0005719	footplate apical ectodermal ridge	MEMBER	2	N	H	latent (EHDAA2 xref EHDAA2:0000547 re-judged)	AER of a named limb plate, as limb-bud AERs (EHDAA2 said FIXED 2)
+UBERON:0005721	pronephric mesoderm	FIXED	2	N	M	latent	bilateral, cranial intermediate mesoderm
+UBERON:0005723	floor plate spinal cord region	ONE	1	N	H	latent	
+UBERON:0005729	pectoral appendage field	MEMBER	2	N	H	latent	
+UBERON:0005730	pelvic appendage field	MEMBER	2	N	H	latent	
+UBERON:0005732	paired limb/fin field	GROUP	4	N	H	latent	
+UBERON:0005733	limb field	GROUP	4	N	H	latent	
+UBERON:0005753	caudal part of nephrogenic cord	FIXED	2	N	M	latent	part of each nephrogenic cord
+UBERON:0005754	rostral part of nephrogenic cord	FIXED	2	N	M	latent	part of each nephrogenic cord
+UBERON:0005792	nephric ridge	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001242	EHDAA2 label 'nephric cord'
+UBERON:0005795	embryonic uterus	ONE	1	N	M	latent	female only
+UBERON:0005856	developing mesenchymal condensation	TYPE		N	M	latent	class of condensations throughout body
+UBERON:0005863	cartilaginous condensation	TYPE		N	M	latent	class of condensations throughout body
+UBERON:0005866	pre-cartilage condensation	TYPE		N	M	latent (EHDAA2 xref EHDAA2:0003150 unclassified)	class of condensations throughout body
+UBERON:0005867	mandibular prominence	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001061	EHDAA2 label 'mandibular process'
+UBERON:0005868	maxillary prominence	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001070	EHDAA2 label 'maxillary process'
+UBERON:0005870	olfactory pit	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001295	
+UBERON:0005883	neural tube lateral wall mantle layer	FIXED	2	N	M	EHDAA2 xref EHDAA2:0001261	EHDAA2 xref is spinal cord only; count unchanged
+UBERON:0005911	endo-epithelium	TYPE		N	H	latent	
+UBERON:0005913	zone of bone organ	TYPE		N	H	latent	
+UBERON:0005944	axial skeleton plus cranial skeleton	ONE	1	N	H	latent	
+UBERON:0005971	amniotic fold	ONE	1	N	L	latent	human amnion forms by cavitation; no folds
+UBERON:0005983	heart layer	GROUP	~3	N	M	latent	endocardium, myocardium, epicardium
+UBERON:0005985	coronary vessel	TYPE		N	M	latent	class of heart vessels
+UBERON:0006072	cervical region of vertebral column	ONE	1	N	H	EHDAA2 xref EHDAA2:0000238	EHDAA2 label 'cervical skeleton'
+UBERON:0006073	thoracic region of vertebral column	ONE	1	N	H	latent	
+UBERON:0006074	lumbar region of vertebral column	ONE	1	N	H	EHDAA2 xref EHDAA2:0001037	EHDAA2 label 'lumbar skeleton'
+UBERON:0006075	sacral region of vertebral column	ONE	1	N	M	EHDAA2 xref EHDAA2:0001772	Cluster of sacral elements treated as one region; EHDAA2 label 'sacral skeleton'
+UBERON:0006076	caudal region of vertebral column	ONE	1	N	H	latent	coccyx
+UBERON:0006077	subdivision of vertebral column	GROUP	5	N	M	latent	cervical to caudal regions; trunk region overlaps
+UBERON:0006215	rhombic lip	FIXED	2	N	L	EHDAA2 xref EHDAA2:0000231	paired cerebellar plates, joined across the roof; EHDAA2 label 'cerebellum primordium'
+UBERON:0006217	cloacal membrane	ONE	1	N	H	EHDAA2 xref EHDAA2:0000257	
+UBERON:0006222	future diencephalon	ONE	1	N	H	EHDAA2 xref EHDAA2:0000600	
+UBERON:0006235	foregut-midgut junction	ONE	1	N	H	EHDAA2 xref EHDAA2:0000569	EHDAA2 label 'foregut-midgut junction region'
+UBERON:0006238	future brain	ONE	1	N	H	latent	
+UBERON:0006240	future forebrain	ONE	1	N	H	EHDAA2 xref EHDAA2:0000661	EHDAA2 label 'prosencephalon'
+UBERON:0006241	future spinal cord	ONE	1	N	H	EHDAA2 xref EHDAA2:0000674	
+UBERON:0006267	notochordal plate	ONE	1	N	H	EHDAA2 xref EHDAA2:0001278	
+UBERON:0006268	notochordal process	ONE	1	N	H	EHDAA2 xref EHDAA2:0001279	
+UBERON:0006273	otic pit	FIXED	2	N	H	EHDAA2 xref EHDAA2:0001336	
+UBERON:0006524	alveolar system	FIXED	2	N	M	latent	one per lung
+UBERON:0006525	left lung alveolar system	MEMBER	1	N	M	latent	one specific member of the pair
+UBERON:0006526	right lung alveolar system	MEMBER	1	N	M	latent	one specific member of the pair
+UBERON:0006553	renal duct	TYPE		N	H	latent	
+UBERON:0006555	excretory tube	TYPE		N	H	latent	
+UBERON:0006562	pharynx	ONE	1	N	H	latent	
+UBERON:0006595	presumptive endoderm	ONE	1	N	H	latent	
+UBERON:0006598	presumptive structure	TYPE		N	H	latent	
+UBERON:0006601	presumptive ectoderm	ONE	1	N	H	latent	
+UBERON:0006603	presumptive mesoderm	ONE	1	N	H	latent	
+UBERON:0006871	embryonic footplate	MEMBER	2	N	H	latent	hindlimb autopod plate
+UBERON:0006872	handplate apical ectodermal ridge	MEMBER	2	N	H	latent (EHDAA2 xref EHDAA2:0000729 re-judged)	AER of a named limb plate, as limb-bud AERs (EHDAA2 said FIXED 2)
+UBERON:0006875	embryonic handplate	MEMBER	2	N	H	latent	forelimb autopod plate
+UBERON:0006876	vasculature of organ	TYPE		N	H	latent	
+UBERON:0006914	squamous epithelium	TYPE		N	H	latent	
+UBERON:0006965	vascular cord	MANY		N	M	latent	many angioblastic cords
+UBERON:0007005	cardiogenic splanchnic mesoderm	ONE	1	N	M	EHDAA2 xref EHDAA2:0000214	cardiogenic field continuous across midline; EHDAA2 label 'cardiogenic splanchnopleure'
+UBERON:0007010	cleaving embryo	ONE	1	N	H	latent	whole organism at cleavage stage
+UBERON:0007026	presumptive gut	ONE	1	N	H	latent	
+UBERON:0007100	primary circulatory organ	ONE	1	N	M	latent	class, but in human only the heart
+UBERON:0007106	chorionic villus	MANY		N	H	EHDAA2 xref EHDAA2:0004717	
+UBERON:0007108	vernix caseosa	MANY		N	M	latent	diffuse substance
+UBERON:0007122	pharyngeal pouch 1	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000016	EHDAA2 label '1st arch pouch endoderm'
+UBERON:0007123	pharyngeal pouch 2	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000058	EHDAA2 label '2nd arch pouch endoderm'
+UBERON:0007124	pharyngeal pouch 3	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000077	EHDAA2 label '3rd arch pouch endoderm'
+UBERON:0007125	pharyngeal pouch 4	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000091	EHDAA2 label '4th arch pharyngeal pouch endoderm'
+UBERON:0007126	pharyngeal pouch 5	MEMBER	2	N	L	latent	rudimentary or absent in human
+UBERON:0007127	pharyngeal pouch 6	MEMBER	2	N	L	latent	absent in human
+UBERON:0007135	neural keel	ONE	1	N	L	latent	teleost structure; not formed in human
+UBERON:0007237	1st arch mandibular component	MEMBER	2	N	M	EHDAA2 xref EHDAA2:0000031	component of first arch, bilateral
+UBERON:0007238	1st arch maxillary component	MEMBER	2	N	H	EHDAA2 xref EHDAA2:0000038	
+UBERON:0007277	presumptive hindbrain	ONE	1	N	H	EHDAA2 xref EHDAA2:0001630	EHDAA2 label 'rhombencephalon'
+UBERON:0007278	presumptive sinus venosus	ONE	1	N	H	latent	
+UBERON:0007279	presumptive atrioventricular canal	ONE	1	N	H	latent	
+UBERON:0007280	presumptive endocardium	ONE	1	N	H	latent	
+UBERON:0007282	presumptive segmental plate	FIXED	2	N	M	latent	bilateral presomitic strips
+UBERON:0007284	presumptive neural plate	ONE	1	N	H	latent	
+UBERON:0007285	presumptive paraxial mesoderm	FIXED	2	N	L	latent	fate-map region; may be one field
+UBERON:0007286	presumptive floor plate	ONE	1	N	H	latent	
+UBERON:0007289	presumptive rhombomere 1	MEMBER	1	N	M	latent	presumptive member r1; may be bilateral
+UBERON:0007297	presumptive pronephric mesoderm	FIXED	2	N	L	latent	fate-map region
+UBERON:0007303	pharyngeal vasculature	ONE	1	N	M	latent	vessels of the pharynx as one cluster
+UBERON:0007376	outer epithelium	TYPE		N	H	latent	
+UBERON:0007383	enveloping layer of ectoderm	ONE	1	N	L	latent	teleost EVL; human analogue is periderm
+UBERON:0007499	epithelial sac	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003115 unclassified)	
+UBERON:0007503	epithelial vesicle	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003119 unclassified)	
+UBERON:0007524	dense mesenchyme tissue	TYPE		N	M	latent (EHDAA2 xref EHDAA2:0003146 unclassified)	generic tissue kind
+UBERON:0007530	migrating mesenchyme population	TYPE		N	M	latent (EHDAA2 xref EHDAA2:0003152 unclassified)	generic tissue kind
+UBERON:0007651	anatomical junction	TYPE		N	H	latent	
+UBERON:0007687	kidney field	FIXED	2	N	L	latent	one per side; vague early field
+UBERON:0007688	anlage	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003170 unclassified)	
+UBERON:0007690	early pharyngeal endoderm	ONE	1	N	M	EHDAA2 xref EHDAA2:0001457	Continuous endodermal lining of all arches; EHDAA2 label 'early pharyngeal arch endoderm'
+UBERON:0007798	vascular system	ONE	1	N	H	EHDAA2 xref EHDAA2:0004520	
+UBERON:0007800	proatlas	MEMBER	1	N	L	latent	vestigial in human; fused to occiput
+UBERON:0007811	craniocervical region	ONE	1	N	H	latent	
+UBERON:0007844	cartilage element	TYPE		N	H	latent	
+UBERON:0008001	irregular bone	TYPE		N	H	latent	
+UBERON:0008231	dorsal thoracic segment of trunk	ONE	1	N	H	latent	
+UBERON:0008425	mammary ridge	FIXED	2	N	H	latent	
+UBERON:0008814	pharyngeal arch system	ONE	1	N	H	EHDAA2 xref EHDAA2:0000187	EHDAA2 label 'pharyngeal arch region'
+UBERON:0008835	hepatic diverticulum	ONE	1	N	H	EHDAA2 xref EHDAA2:0000740	
+UBERON:0008874	pulmonary acinus	MANY		N	H	latent	
+UBERON:0008896	post-hyoid pharyngeal arch	GROUP	~8	N	M	latent	arches 3,4,6 bilaterally; 5 rudimentary
+UBERON:0008946	lung parenchyma	FIXED	2	N	M	latent	one per lung
+UBERON:0008947	respiratory primordium	ONE	1	N	H	EHDAA2 xref EHDAA2:0004069	
+UBERON:0008987	renal parenchyma	FIXED	2	N	M	latent	one per kidney
+UBERON:0009117	indifferent gonad	FIXED	2	N	H	EHDAA2 xref EHDAA2:0000716	
+UBERON:0009142	entire embryonic mesenchyme	ONE	1	N	L	latent (EHDAA2 xref EHDAA2:0001113 not used: scope mismatch)	the totality as one cluster; EHDAA2 xref is generic mesenchyme (MANY)
+UBERON:0009145	pharyngeal region of foregut	ONE	1	N	H	latent	
+UBERON:0009196	indifferent external genitalia	ONE	1	N	H	EHDAA2 xref EHDAA2:0004021	
+UBERON:0009201	nephric duct	FIXED	2	N	M	latent	pronephric and mesonephric duct are one duct in human
+UBERON:0009292	embryonic nasal process	GROUP	~5	N	M	EHDAA2 xref EHDAA2:0000581	medial and lateral processes bilaterally plus intermaxillary process; EHDAA2 label 'nasal process group'
+UBERON:0009497	epithelium of foregut-midgut junction	ONE	1	N	H	EHDAA2 xref EHDAA2:0000573	EHDAA2 label 'foregut-midgut junction epithelium'
+UBERON:0009550	endoderm of foregut-midgut junction	ONE	1	N	H	EHDAA2 xref EHDAA2:0000572	EHDAA2 label 'foregut-midgut junction endoderm'
+UBERON:0009568	trunk region of vertebral column	ONE	1	N	H	latent	
+UBERON:0009569	subdivision of trunk	TYPE		N	M	latent	thoracic, abdominal, pelvic and other subdivisions
+UBERON:0009580	diencephalon mantle layer	ONE	1	N	M	EHDAA2 xref EHDAA2:0000397	Layer of bilateral walls; treated as one tissue
+UBERON:0009581	midbrain mantle layer	ONE	1	N	M	latent (EHDAA2 xref EHDAA2:0001172 re-judged)	layer of the single midbrain (EHDAA2 said FIXED 2)
+UBERON:0009583	spinal cord mantle layer	ONE	1	N	H	latent	
+UBERON:0009610	forebrain neural plate	ONE	1	N	H	latent	
+UBERON:0009611	midbrain neural plate	ONE	1	N	H	latent	
+UBERON:0009614	hindbrain neural plate	ONE	1	N	H	latent	
+UBERON:0009616	presumptive midbrain	ONE	1	N	H	EHDAA2 xref EHDAA2:0000615	EHDAA2 label 'mesencephalon'
+UBERON:0009617	head paraxial mesoderm	FIXED	2	N	M	EHDAA2 xref EHDAA2:0000736	Bilateral unsegmented head paraxial mesoderm; EHDAA2 label 'head paraxial mesenchyme'
+UBERON:0009618	trunk paraxial mesoderm	FIXED	2	N	M	EHDAA2 xref EHDAA2:0002094	Bilateral paraxial mesoderm columns; EHDAA2 label 'trunk and cervical paraxial mesoderm'
+UBERON:0009722	entire pharyngeal arch endoderm	ONE	1	N	M	EHDAA2 xref EHDAA2:0004621	Continuous pharyngeal endoderm; could be arch group; EHDAA2 label 'pharyngeal arch endoderm'
+UBERON:0009742	proamniotic cavity	ONE	1	N	L	latent	mouse structure; human amniotic cavity forms directly
+UBERON:0009748	cephalic neural fold	FIXED	2	N	H	latent	
+UBERON:0009751	cardiac mesenchyme	ONE	1	N	M	EHDAA2 xref EHDAA2:0004162	cluster of cardiac mesenchymes treated as one; EHDAA2 label 'heart mesenchyme'
+UBERON:0009854	digestive tract diverticulum	TYPE		N	M	latent	class of gut outgrowths (hepatic, respiratory, etc.)
+UBERON:0009856	sac	TYPE		N	H	latent	
+UBERON:0009871	nephrogenic zone	FIXED	2	N	M	latent	one per metanephros
+UBERON:0009881	anterior lateral plate mesoderm	FIXED	2	N	M	latent	bilateral; joins at cardiogenic area
+UBERON:0009911	lobule	TYPE		N	H	latent	
+UBERON:0009912	anatomical lobe	TYPE		N	H	latent	
+UBERON:0009955	neurogenic placode	GROUP	~12	N	L	latent	olfactory, otic, trigeminal, epibranchial pairs
+UBERON:0009993	primary chorionic villus	MANY		N	H	latent	
+UBERON:0009994	secondary chorionic villus	MANY		N	H	latent	
+UBERON:0009995	tertiary chorionic villus	MANY		N	H	latent	
+UBERON:0010000	multicellular anatomical structure	TYPE		N	H	latent	
+UBERON:0010092	future metencephalon	ONE	1	N	H	EHDAA2 xref EHDAA2:0000623	
+UBERON:0010096	future myelencephalon	ONE	1	N	H	EHDAA2 xref EHDAA2:0000640	
+UBERON:0010130	embryonic autopod plate	GROUP	4	N	H	latent	
+UBERON:0010131	conducting tissue of heart	ONE	1	N	M	EHDAA2 xref EHDAA2:0004528	cardiac conducting tissue, one dispersed system per heart; EHDAA2 label 'conducting muscle tissue'
+UBERON:0010188	protuberance	TYPE		N	H	latent (EHDAA2 xref EHDAA2:0003250 unclassified)	
+UBERON:0010260	umbilical blood vessel	GROUP	4	N	M	latent	2 arteries, 2 veins; right vein regresses
+UBERON:0010286	midbrain neural tube	ONE	1	N	H	latent	
+UBERON:0010312	immature eye	FIXED	2	N	H	latent	
+UBERON:0010313	neural crest-derived structure	TYPE		N	H	latent	
+UBERON:0010314	structure with developmental contribution from neural crest	TYPE		N	H	latent	
+UBERON:0010316	germ layer / neural crest	GROUP	4	N	M	latent	three germ layers plus neural crest
+UBERON:0010323	cranial skeletal system	ONE	1	N	H	latent	
+UBERON:0010328	limb bud mesenchyme	GROUP	4	N	H	latent	
+UBERON:0010329	paired limb/fin bud mesenchyme	GROUP	4	N	H	latent	
+UBERON:0010355	ossification center	MANY		N	H	latent	
+UBERON:0010356	primary ossification center	MANY		N	H	latent	
+UBERON:0010357	secondary ossification center	MANY		N	H	latent	
+UBERON:0010363	endochondral element	TYPE		N	H	latent	
+UBERON:0010368	pulmonary lobule	MANY		N	H	latent	
+UBERON:0010369	secondary pulmonary lobule	MANY		N	H	latent	
+UBERON:0010371	ecto-epithelium	TYPE		N	H	latent	
+UBERON:0010375	pancreas dorsal primordium	ONE	1	N	H	EHDAA2 xref EHDAA2:0001384	
+UBERON:0010376	pancreas ventral primordium	ONE	1	N	H	EHDAA2 xref EHDAA2:0001387	
+UBERON:0010377	mesenchyme from somatopleure	MANY		N	M	EHDAA2 xref EHDAA2:0001120	diffuse mesenchyme of body wall and limbs
+UBERON:0010744	sacral vertebra pre-cartilage condensation	GROUP	5	N	H	EHDAA2 xref EHDAA2:0001774	EHDAA2 label 'sacral vertebral pre-cartilage condensation group'
+UBERON:0010745	sacral vertebra cartilage element	GROUP	5	N	H	EHDAA2 xref EHDAA2:0001773	EHDAA2 label 'sacral vertebral cartilage condensation group'
+UBERON:0010912	subdivision of skeleton	TYPE		N	H	latent	
+UBERON:0010913	vertebral element	GROUP	~33	Y	M	latent	one per vertebra across its stages
+UBERON:0011050	thoracic vertebra 8	MEMBER	1	N	H	latent	
+UBERON:0011087	pharyngeal arch 7	MEMBER	2	N	L	latent	fish arch; absent in human
+UBERON:0011094	vertebra cartilage element	GROUP	~33	Y	M	latent	one per vertebra; coccygeal number varies
+UBERON:0011095	vertebra pre-cartilage condensation	GROUP	~33	Y	M	latent	one per vertebra; coccygeal number varies
+UBERON:0011137	axial skeletal system	ONE	1	N	H	latent	
+UBERON:0011138	postcranial axial skeletal system	ONE	1	N	H	latent	
+UBERON:0011143	upper urinary tract	FIXED	2	N	M	latent	one per side
+UBERON:0011159	primary subdivision of cranial skeletal system	GROUP	~3	N	M	latent	chondro-, splanchno-, dermatocranium
+UBERON:0011215	central nervous system cell part cluster	TYPE		N	H	latent	
+UBERON:0011216	organ system subdivision	TYPE		N	H	latent	
+UBERON:0011270	dorsal trunk	ONE	1	N	H	latent	
+UBERON:0011300	gray matter of telencephalon	TYPE		N	M	latent	class of telencephalic grey matter regions
+UBERON:0011585	cell condensation	TYPE		N	H	latent	
+UBERON:0011638	pharyngeal arch 8	MEMBER	2	N	L	latent	fish arch; absent in human
+UBERON:0011676	subdivision of organism along main body axis	TYPE		N	M	latent	head, neck, trunk, tail subdivisions
+UBERON:0011677	trunk vertebra	GROUP	~17	N	M	latent	thoracic and lumbar; scope of trunk unclear
+UBERON:0011695	embryonic cardiovascular system	ONE	1	N	H	EHDAA2 xref EHDAA2:0000216	EHDAA2 label 'cardiovascular system'
+UBERON:0011814	non-neurogenic ectodermal placode	TYPE		N	M	latent	lens, mammary, hair, tooth placodes
+UBERON:0011820	atrioventricular region	ONE	1	N	H	EHDAA2 xref EHDAA2:0004149	
+UBERON:0011821	irregular connective tissue	TYPE		N	H	latent	
+UBERON:0011822	dense irregular connective tissue	TYPE		N	H	latent	
+UBERON:0011823	dense connective tissue	TYPE		N	H	latent	
+UBERON:0012274	columnar epithelium	TYPE		N	H	latent	
+UBERON:0012275	meso-epithelium	TYPE		N	H	latent	
+UBERON:0012292	embryonic cloacal fold	FIXED	2	N	H	EHDAA2 xref EHDAA2:0004009	EHDAA2 label 'cloacal fold'
+UBERON:0012314	embryonic facial prominence	GROUP	~9	N	M	latent	frontonasal, maxillary, mandibular, nasal processes
+UBERON:0012361	internal anal region	ONE	1	N	H	EHDAA2 xref EHDAA2:0004588	
+UBERON:0012466	extraembryonic cavity	GROUP	~4	N	M	latent (EHDAA2 xref EHDAA2:0000472 re-judged)	amniotic, chorionic, primary and secondary yolk sac cavities
+UBERON:0012467	enclosed anatomical space	TYPE		N	H	latent	
+UBERON:0012469	external anal region	ONE	1	N	H	EHDAA2 xref EHDAA2:0004589	
+UBERON:0012477	dorsal part of neck	ONE	1	N	H	latent	
+UBERON:0013159	epithalamus mantle layer	ONE	1	N	M	latent (EHDAA2 xref EHDAA2:0000449 re-judged)	layer of the single epithalamus; matches its ventricular layer
+UBERON:0013160	epithalamus ventricular layer	ONE	1	N	M	EHDAA2 xref EHDAA2:0000450	dorsal diencephalon, bilateral but continuous via roof
+UBERON:0013503	caudal vertebra cartilage element	GROUP	var	Y	M	EHDAA2 xref EHDAA2:0000260	coccygeal vertebrae vary, about 3-5; EHDAA2 label 'coccygeal vertebral cartilage condensation group'
+UBERON:0013504	caudal vertebra pre-cartilage condensation	GROUP	var	Y	M	latent	coccygeal, 3-5
+UBERON:0013505	cervical vertebra cartilage element	GROUP	7	N	H	EHDAA2 xref EHDAA2:0000240	EHDAA2 label 'cervical vertebral cartilage condensation group'
+UBERON:0013506	cervical vertebra pre-cartilage condensation	GROUP	7	N	H	latent	
+UBERON:0013507	thoracic vertebra cartilage element	GROUP	12	N	H	EHDAA2 xref EHDAA2:0002014	EHDAA2 label 'thoracic vertebral cartilage condensation group'
+UBERON:0013508	thoracic vertebra pre-cartilage condensation	GROUP	12	N	H	latent	
+UBERON:0013509	lumbar vertebra cartilage element	GROUP	5	N	H	EHDAA2 xref EHDAA2:0001038	EHDAA2 label 'lumbar vertebral cartilage condensation group'
+UBERON:0013510	lumbar vertebra pre-cartilage condensation	GROUP	5	N	H	latent	
+UBERON:0013515	subdivision of oviduct	TYPE		N	M	latent	uterus and uterine tubes
+UBERON:0013522	subdivision of tube	TYPE		N	H	latent	
+UBERON:0013701	main body axis	ONE	1	N	M	latent	abstract axis region of the whole body
+UBERON:0013702	body proper	ONE	1	N	H	latent	
+UBERON:0013765	digestive system element	TYPE		N	H	latent	
+UBERON:0014371	future telencephalon	ONE	1	N	H	EHDAA2 xref EHDAA2:0004424	
+UBERON:0014387	mesenchyme derived from neural crest	MANY		N	H	latent	
+UBERON:0014477	thoracic skeleton	ONE	1	N	H	EHDAA2 xref EHDAA2:0002013	
+UBERON:0014903	primordial vasculature	ONE	1	N	M	latent	early vascular network as one cluster
+UBERON:0014940	cerebral cortex subventricular zone	FIXED	2	N	M	latent	one per hemisphere
+UBERON:0014950	layer of developing cerebral cortex	GROUP	~12	N	M	latent	about six layers per hemisphere
+UBERON:0015007	cervical vertebra endochondral element	GROUP	7	N	H	latent	
+UBERON:0015008	thoracic vertebra endochondral element	GROUP	12	N	H	latent	
+UBERON:0015009	lumbar vertebra endochondral element	GROUP	5	N	H	latent	
+UBERON:0015010	sacral vertebra endochondral element	GROUP	5	N	H	latent	
+UBERON:0015203	non-connected functional system	TYPE		N	H	latent	
+UBERON:0015204	glandular system	ONE	1	N	M	EHDAA2 xref EHDAA2:0002223	Non-connected functional system, one per organism
+UBERON:0015212	lateral structure	TYPE		N	H	latent	
+UBERON:0015228	circulatory organ	TYPE		N	M	latent	class; heart and others
+UBERON:0015410	heart plus pericardium	ONE	1	N	H	latent	
+UBERON:0015833	foregut epithelium	ONE	1	N	H	latent	
+UBERON:0016505	Mullerian tubercle	ONE	1	N	H	latent	
+UBERON:0016548	central nervous system gray matter layer	TYPE		N	H	latent	
+UBERON:0016566	pit	TYPE		N	H	latent	
+UBERON:0016879	future central nervous system	ONE	1	N	H	latent	
+UBERON:0016880	future nervous system	ONE	1	N	H	latent	
+UBERON:0016887	entire extraembryonic component	ONE	1	N	H	EHDAA2 xref EHDAA2:0000003	EHDAA2 label 'human conceptus extraembryonic component'
+UBERON:0018142	caudal vertebra endochondral element	GROUP	var	Y	M	latent	coccygeal, 3-5
+UBERON:0018260	layer of muscle tissue	TYPE		N	H	latent	
+UBERON:0018674	heart vasculature	ONE	1	N	H	latent	
+UBERON:0019264	gray matter of forebrain	TYPE		N	M	latent	class of forebrain grey matter regions
+UBERON:0022303	nervous system cell part layer	TYPE		N	H	latent	
+UBERON:0034705	developing neuroepithelium	TYPE		N	M	latent	generic tissue kind across CNS
+UBERON:0034706	proliferating neuroepithelium	TYPE		N	M	latent	generic tissue kind across CNS
+UBERON:0034707	differentiating neuroepithelium	TYPE		N	M	latent	generic tissue kind across CNS
+UBERON:0034708	cerebellum marginal layer	ONE	1	N	M	EHDAA2 xref EHDAA2:0001152	Cerebellar plates bilateral early; layer counted as one
+UBERON:0034709	hindbrain marginal layer	ONE	1	N	H	latent	
+UBERON:0034710	spinal cord ventricular layer	ONE	1	N	M	latent (EHDAA2 xref EHDAA2:0001267 not used: scope mismatch)	layer of whole spinal cord; EHDAA2 xref is the lateral-wall layer (counted 2)
+UBERON:0034711	cortical preplate	FIXED	2	N	M	latent	one per hemisphere
+UBERON:0034921	multi organ part structure	TYPE		N	H	latent	
+UBERON:0034923	disconnected anatomical group	TYPE		N	H	latent	
+UBERON:0034925	anatomical collection	TYPE		N	H	latent	
+UBERON:0034944	zone of organ	TYPE		N	H	latent	
+UBERON:0034969	epithelial layer of duct	TYPE		N	H	latent	
+UBERON:0035083	transverse process-bearing vertebra	GROUP	~24	N	L	latent	most presacral vertebrae; fish-derived concept
+UBERON:0035084	non-transverse process-bearing vertebra	GROUP	var	Y	L	latent	few or none in human
+UBERON:0035804	future mouth	ONE	1	N	H	latent	
+UBERON:0036066	inferior endocardial cushion	MEMBER	1	N	H	latent	one named member of the cushion set
+UBERON:0036067	superior endocardial cushion	MEMBER	1	N	H	latent	one named member of the cushion set
+UBERON:0036146	cardiopharyngeal field	ONE	1	N	M	latent	one continuous field across midline
+UBERON:0036215	anatomical surface region	TYPE		N	H	latent	
+UBERON:0036225	respiratory system gland	MANY		N	M	latent	numerous submucosal glands
+UBERON:1100000	digestive tract junction	TYPE		N	M	latent	class of gut junctions
+UBERON:2000072	somite 1	MEMBER	2	N	H	latent	
+UBERON:2000073	somite 5	MEMBER	2	N	H	latent	
+UBERON:2000074	somite 26	MEMBER	2	N	H	latent	
+UBERON:2000156	somite 20	MEMBER	2	N	H	latent	
+UBERON:2000157	somite 30	MEMBER	2	N	H	latent	
+UBERON:2000725	somite 11	MEMBER	2	N	H	latent	
+UBERON:2000726	somite 14	MEMBER	2	N	H	latent	
+UBERON:2000727	somite 17	MEMBER	2	N	H	latent	
+UBERON:2000728	somite 2	MEMBER	2	N	H	latent	
+UBERON:2000730	somite 23	MEMBER	2	N	H	latent	
+UBERON:2000731	somite 27	MEMBER	2	N	H	latent	
+UBERON:2000732	somite 3	MEMBER	2	N	H	latent	
+UBERON:2000733	somite 7	MEMBER	2	N	H	latent	
+UBERON:2000829	sclerotome somite 11	MEMBER	2	N	H	latent	
+UBERON:2000830	sclerotome somite 14	MEMBER	2	N	H	latent	
+UBERON:2000831	sclerotome somite 17	MEMBER	2	N	H	latent	
+UBERON:2000832	sclerotome somite 2	MEMBER	2	N	H	latent	
+UBERON:2000833	sclerotome somite 22	MEMBER	2	N	H	latent	
+UBERON:2000834	sclerotome somite 25	MEMBER	2	N	H	latent	
+UBERON:2000835	sclerotome somite 28	MEMBER	2	N	H	latent	
+UBERON:2000836	sclerotome somite 30	MEMBER	2	N	H	latent	
+UBERON:2000837	sclerotome somite 6	MEMBER	2	N	H	latent	
+UBERON:2000839	sclerotome somite 9	MEMBER	2	N	H	latent	
+UBERON:2000851	somite 12	MEMBER	2	N	H	latent	
+UBERON:2000852	somite 15	MEMBER	2	N	H	latent	
+UBERON:2000853	somite 18	MEMBER	2	N	H	latent	
+UBERON:2000854	somite 21	MEMBER	2	N	H	latent	
+UBERON:2000855	somite 24	MEMBER	2	N	H	latent	
+UBERON:2000856	somite 28	MEMBER	2	N	H	latent	
+UBERON:2000857	somite 4	MEMBER	2	N	H	latent	
+UBERON:2000858	somite 8	MEMBER	2	N	H	latent	
+UBERON:2000952	sclerotome somite 1	MEMBER	2	N	H	latent	
+UBERON:2000953	sclerotome somite 12	MEMBER	2	N	H	latent	
+UBERON:2000954	sclerotome somite 15	MEMBER	2	N	H	latent	
+UBERON:2000955	sclerotome somite 18	MEMBER	2	N	H	latent	
+UBERON:2000956	sclerotome somite 20	MEMBER	2	N	H	latent	
+UBERON:2000958	sclerotome somite 23	MEMBER	2	N	H	latent	
+UBERON:2000959	sclerotome somite 26	MEMBER	2	N	H	latent	
+UBERON:2000960	sclerotome somite 29	MEMBER	2	N	H	latent	
+UBERON:2000961	sclerotome somite 4	MEMBER	2	N	H	latent	
+UBERON:2000962	sclerotome somite 7	MEMBER	2	N	H	latent	
+UBERON:2000974	somite 10	MEMBER	2	N	H	latent	
+UBERON:2000975	somite 13	MEMBER	2	N	H	latent	
+UBERON:2000976	somite 16	MEMBER	2	N	H	latent	
+UBERON:2000977	somite 19	MEMBER	2	N	H	latent	
+UBERON:2000978	somite 22	MEMBER	2	N	H	latent	
+UBERON:2000980	somite 25	MEMBER	2	N	H	latent	
+UBERON:2000981	somite 29	MEMBER	2	N	H	latent	
+UBERON:2000982	somite 6	MEMBER	2	N	H	latent	
+UBERON:2000983	somite 9	MEMBER	2	N	H	latent	
+UBERON:2001036	sclerotome somite 10	MEMBER	2	N	H	latent	
+UBERON:2001037	sclerotome somite 13	MEMBER	2	N	H	latent	
+UBERON:2001038	sclerotome somite 16	MEMBER	2	N	H	latent	
+UBERON:2001039	sclerotome somite 19	MEMBER	2	N	H	latent	
+UBERON:2001041	sclerotome somite 21	MEMBER	2	N	H	latent	
+UBERON:2001042	sclerotome somite 24	MEMBER	2	N	H	latent	
+UBERON:2001043	sclerotome somite 27	MEMBER	2	N	H	latent	
+UBERON:2001044	sclerotome somite 3	MEMBER	2	N	H	latent	
+UBERON:2001045	sclerotome somite 5	MEMBER	2	N	H	latent	
+UBERON:2001046	sclerotome somite 8	MEMBER	2	N	H	latent	
+UBERON:2001129	pharyngeal pouches 2-6	GROUP	~8	N	L	latent	pouches 2-4 bilaterally; 5-6 rudimentary or absent
+UBERON:2001167	vertebral element 1	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2001168	vertebral element 2	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2001169	vertebral element 3	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2001170	vertebral element 4	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2001457	postcranial axial cartilage	TYPE		N	M	latent	class of vertebral and rib cartilages
+UBERON:2001582	non-Weberian precaudal vertebra	GROUP	~29	Y	L	latent	teleost concept; all precaudal in human
+UBERON:2001732	vertebral element 5	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2001980	vertebral element 6	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2001981	vertebral element 7	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2001982	vertebral element 8	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2002061	predorsal vertebra	GROUP	var	Y	L	latent	teleost concept; no human equivalent
+UBERON:2002149	vertebral element 9	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2002150	vertebral element 10	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2002151	vertebral element 11	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2002152	vertebral element 12	MEMBER	1	N	M	latent	ZFA-derived index; human correspondence by position
+UBERON:2007013	preplacodal ectoderm	ONE	1	N	M	latent	horseshoe-shaped field around neural plate
+UBERON:3000961	external integument structure	TYPE		N	H	latent	
+UBERON:3010587	hyoid arch neural crest	MANY		N	M	latent	crest cell population of arch 2
+UBERON:4300105	caudal vertebra 1	MEMBER	1	N	M	latent	first coccygeal vertebra
+UBERON:4300223	precaudal vertebra	GROUP	~29	Y	M	latent	cervical to sacral vertebrae
+UBERON:4300224	precaudal vertebra endochondral element	GROUP	~29	Y	M	latent	cervical to sacral vertebrae
+UBERON:4300225	precaudal vertebra cartilage element	GROUP	~29	Y	M	latent	cervical to sacral vertebrae
+UBERON:4300226	forelimb bud mesenchyme	MEMBER	2	N	H	latent	
+UBERON:4300227	hindlimb bud mesenchyme	MEMBER	2	N	H	latent	
+UBERON:8450002	excretory system	ONE	1	N	H	latent	
+UBERON:8450003	embryonic craniocervical region	ONE	1	N	H	latent	
+UBERON:8600004	visceral muscle tissue	TYPE		N	H	latent	
+UBERON:8600006	visceral striated muscle tissue	TYPE		N	H	latent	
+UBERON:8600017	bronchopulmonary segment	GROUP	~20	Y	M	latent	10 right, 8-10 left
+UBERON:8600027	chorionic stem villus	MANY		N	H	latent	
+UBERON:8600028	chorionic mesenchymal villus	MANY		N	H	latent	
+UBERON:8600029	chorionic immature intermediate villus	MANY		N	H	latent	
+UBERON:8600030	chorionic terminal villus	MANY		N	H	latent	
+UBERON:8600031	chorionic mature intermediate villus	MANY		N	H	latent	
+UBERON:8600032	chorionic floating villus	MANY		N	H	latent	
+UBERON:8600033	chorionic anchoring villus	MANY		N	H	latent	
+UBERON:8600038	placental disc	ONE	1	N	H	latent	
