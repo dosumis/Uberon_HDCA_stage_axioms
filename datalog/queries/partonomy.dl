@@ -1,0 +1,46 @@
+// Stage-specific partonomy: the parts of a structure that exist at a stage,
+// reading part_of as "holds whenever both exist" (docs/timing-critique.md §4).
+// Run with MACROS=NO_H1 semantics in mind: this query does not assume a part's
+// lifetime lies within its whole's.
+//
+//   souffle -M NO_H1 -F build/timing-noh1/pass2-facts -D build/timing/queries datalog/queries/partonomy.dl
+
+#include "../timing.dl"
+
+.decl ask(whole: symbol, stage: symbol)
+ask("UBERON:0008814", "HsapDv:0000017").   // pharyngeal arch system, CS10
+ask("UBERON:0008814", "HsapDv:0000019").   // CS12
+ask("UBERON:0008814", "HsapDv:0000025").   // CS18
+ask("UBERON:0001049", "HsapDv:0000019").   // neural tube, CS12
+ask("UBERON:0001049", "HsapDv:0000021").   // CS14
+
+// existence of X at stage S: three-valued
+.decl q_ended(x: symbol, s: symbol)
+q_ended(X, S) :- path($E(X), $SS(S)).
+.decl q_notyet(x: symbol, s: symbol)
+q_notyet(X, S) :- path($SE(S), $S(X)).
+.decl q_started(x: symbol, s: symbol)          // certainly started by the end of S
+q_started(X, S) :- spath($S(X), $SE(S)).
+.decl q_lasts(x: symbol, s: symbol)            // certainly not ended when S starts
+q_lasts(X, S) :- spath($SS(S), $E(X)).
+
+.decl exists_at(x: symbol, s: symbol, status: symbol)
+exists_at(X, S, "absent")   :- ask(_, S), node(X), (q_ended(X, S) ; q_notyet(X, S)).
+exists_at(X, S, "present")  :- ask(_, S), node(X), q_started(X, S), q_lasts(X, S).
+exists_at(X, S, "possible") :- ask(_, S), node(X), !q_ended(X, S), !q_notyet(X, S),
+                               !(q_started(X, S), q_lasts(X, S)).
+
+// part_of, direct and through chains, remembering whether every intermediate
+// exists at the stage ("intact") or the chain passes through an absent one.
+.decl po(p: symbol, w: symbol)
+po(P, W) :- holds(P, "BFO:0000050", W, _), P != W.
+
+.decl part_at(w: symbol, s: symbol, p: symbol, depth: number, chain: symbol)
+part_at(W, S, P, 1, "intact") :- ask(W, S), po(P, W).
+part_at(W, S, P, D + 1, C) :- part_at(W, S, Q, D, C), D < 4, po(P, Q), !exists_at(Q, S, "absent").
+part_at(W, S, P, D + 1, "through an absent whole") :- part_at(W, S, Q, D, _), D < 4, po(P, Q), exists_at(Q, S, "absent").
+
+.decl partonomy(whole: symbol, stage: symbol, part: symbol, status: symbol, depth: number, chain: symbol)
+partonomy(WL, SL, PL, St, D, C) :- part_at(W, S, P, _, _), D = min E : { part_at(W, S, P, E, _) },
+    part_at(W, S, P, D, C), exists_at(P, S, St), reported(P), name(W, WL), name(S, SL), name(P, PL).
+.output partonomy(IO=file, filename="partonomy.csv", delimiter=",", headers=true, rfc4180=true)
