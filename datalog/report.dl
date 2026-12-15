@@ -138,6 +138,22 @@ in_conflict(X) :- spt(P, X, _), explained(P).
 .output in_conflict(IO=file, filename="in_conflict.csv", delimiter=",", headers=true)
 
 // The axioms the next pass withholds, in withheld.tsv's shape.
+// Withheld entries that match no fact in this run: stale after a source or
+// key changed. Expected empty.
+.decl withheld_unmatched(why: symbol, reason: symbol)
+withheld_unmatched(W, R) :- withheld(W, R, _, _), !fact_key(W).
+.output withheld_unmatched(IO=file, filename="withheld_unmatched.csv", delimiter=",", headers=true, rfc4180=true)
+
+// The axioms behind conflicts, with their display notes.
+.decl conflict_key(k: symbol)
+conflict_key(K) :- conflict_axiom(K, _, _, _, _).
+conflict_key(K) :- conflict_axiom(_, K, _, _, _).
+conflict_key(K) :- conflict_axiom(_, _, _, _, K).
+.decl conflict_axiom_note(why: symbol, note: symbol)
+conflict_axiom_note(K, N) :- conflict_key(K), fact_note(K, N).
+conflict_axiom_note(K, N) :- conflict_key(K), base(K, B), fact_note(B, N).
+.output conflict_axiom_note(IO=file, filename="conflict_axiom_note.csv", delimiter=",", headers=true, rfc4180=true)
+
 .decl withhold_next(why: symbol, reason: symbol, curator: symbol, date: symbol)
 withhold_next(W, "in a conflict found by the previous pass", "timing", "-") :-
     culprit(W), !generated(W).

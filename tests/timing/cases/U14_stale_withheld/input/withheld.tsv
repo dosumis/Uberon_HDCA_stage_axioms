@@ -1,0 +1,3 @@
+why	reason	curator	date
+Y starts CS12 [old curator]	stale: the key changed	test	2026-12-14
+G develops_from Y | inherited by M	matches an inherited copy	test	2026-12-14
