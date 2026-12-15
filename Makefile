@@ -162,9 +162,13 @@ timing: $(TIMING_FACTS) $(if $(HDCA_RUN),$(HDCA_FACTS)) datalog/*.dl  ## reason 
 	  out=$(TIMING)/pass$$i; mkdir -p $$out; \
 	  souffle $(SOUFFLE_FLAGS) $(if $(strip $(MACROS)),-M "$(strip $(MACROS))") -F $$facts -D $$out datalog/timing.dl; \
 	  n=$$(( $$(wc -l < $$out/withhold_next.tsv) - 1 )); \
-	  echo "pass $$i: $$(( $$(wc -l < $$out/conflict.csv) - 1 )) conflicting bound pairs," \
+	  echo "pass $$i: $$(( $$(wc -l < $$out/frame_conflict_axiom.csv) - 1 )) stage relations in frame contradictions," \
+	    "$$(( $$(wc -l < $$out/conflict.csv) - 1 )) conflicting bound pairs," \
 	    "$$(( $$(wc -l < $$out/cycle.csv) - 1 )) structural cycle edges," \
 	    "$$(( $$(wc -l < $$out/in_conflict.csv) - 1 )) structures; withholding $$n axioms"; \
+	  if [ $$(wc -l < $$out/frame_conflict.csv) -gt 1 ]; then \
+	    echo "WARNING: pass $$i: the stage ontology contradicts itself; its stage relations on the loop" \
+	      "are withheld; bound conflicts needing those stages wait for the next pass. See $$out/frame_conflict.csv"; fi; \
 	  if [ $$(wc -l < $$out/unexplained.csv) -gt 1 ]; then \
 	    echo "WARNING: pass $$i has conflicts no single excursion explains; see $$out/unexplained.csv"; fi; \
 	  [ $$n -eq 0 ] && break; \

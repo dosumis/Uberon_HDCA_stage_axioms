@@ -1,0 +1,9 @@
+a,op,b,why
+"start(B)","<=","start(C2)","C2 part_of B"
+"start(B)","<=","end(A)","B ipb A"
+"start(C2)","<","end(C2)","stage C2"
+"start(C3)","<=","end(A)","C3 ipb A"
+"start(C3)","<=","end(C2)","C3 ipb C2"
+"end(A)","<=","start(B)","B ipb A"
+"end(A)","<=","start(C3)","C3 ipb A"
+"end(C2)","<=","start(C3)","C3 ipb C2"

@@ -6,6 +6,7 @@ Each directory under tests/timing/cases/ is one case:
                 stage_rel.csv, which defaults to tests/timing/stages.csv
     expected/   NAME.csv         must equal the program's NAME.csv, as a set of rows
                 NAME.subset.csv  must be contained in it
+                NAME.tsv         likewise, for the program's .tsv outputs
     macros      optional, one Soufflé -M macro per line
 
 This file runs Soufflé and compares rows. It draws no temporal conclusion of
