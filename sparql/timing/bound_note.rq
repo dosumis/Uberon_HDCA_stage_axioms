@@ -1,6 +1,11 @@
 # Display notes for curated stage bounds -> fact_note(why, note): who asserted
 # each, so a report shows whether a sourced row or a latent one is involved.
-# The key is built exactly as in bound.rq.
+# The key is built exactly as in bound.rq; change both together (a mismatch
+# shows in note_unmatched.csv).
+#
+# The curator is not part of the key, so the same bound asserted by two
+# curators, or once with a curator and once without, is one fact with two
+# notes. That is deliberate: it is the same claim, and both names are shown.
 #
 #   robot query --input build/axioms.ofn --query sparql/timing/bound_note.rq fact_note.csv
 

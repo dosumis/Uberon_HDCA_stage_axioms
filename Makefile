@@ -172,6 +172,12 @@ timing: $(TIMING_FACTS) $(if $(HDCA_RUN),$(HDCA_FACTS)) datalog/*.dl  ## reason 
 	  if [ $$(wc -l < $$out/frame_conflict.csv) -gt 1 ]; then \
 	    echo "WARNING: pass $$i: the stage ontology contradicts itself; its stage relations on the loop" \
 	      "are withheld; bound conflicts needing those stages wait for the next pass. See $$out/frame_conflict.csv"; fi; \
+	  if [ $$(wc -l < $$out/withheld_unmatched.csv) -gt 1 ]; then \
+	    echo "WARNING: pass $$i: withheld entries matching no fact, so their axioms may be back in" \
+	      "the run (key or source changed?). See $$out/withheld_unmatched.csv"; fi; \
+	  if [ $$(wc -l < $$out/note_unmatched.csv) -gt 1 ]; then \
+	    echo "WARNING: pass $$i: notes and facts do not join; bound.rq and bound_note.rq" \
+	      "have drifted apart. See $$out/note_unmatched.csv"; fi; \
 	  if [ $$(wc -l < $$out/unexplained.csv) -gt 1 ]; then \
 	    echo "WARNING: pass $$i has conflicts no single excursion explains; see $$out/unexplained.csv"; fi; \
 	  [ $$n -eq 0 ] && break; \

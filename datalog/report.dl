@@ -76,7 +76,7 @@ conflict_path(W1, W2, SA, Op, SB, W) :- excursion_edge(W1, W2, A, B, Op, W), sho
 // subclass. Summarise by the asserted axioms underneath.
 .decl base(why: symbol, asserted: symbol)
 base(W, W) :- bound(_, _, _, W).
-base(W2, W) :- bound(G, _, _, W), anc(M, G), W2 = cat(W, " | inherited by ", M).
+base(W2, W) :- bound(G, _, _, W), anc(M, G), inherited(W, M, W2).
 
 .decl conflict_summary(lower: symbol, upper: symbol, copies: number)
 conflict_summary(B1, B2, N) :- conflict(_, _), base(_, B1), base(_, B2),
@@ -92,7 +92,7 @@ conflict_summary(B1, B2, N) :- conflict(_, _), base(_, B1), base(_, B2),
 
 .decl base_edge(why: symbol, asserted: symbol)
 base_edge(W, W) :- edge(_, _, _, W).
-base_edge(W2, W) :- edge(G, R, _, W), struct_rel(R), anc(M, G), W2 = cat(W, " | inherited by ", M).
+base_edge(W2, W) :- edge(G, R, _, W), struct_rel(R), anc(M, G), inherited(W, M, W2).
 
 .decl instance_size(lower: symbol, upper: symbol, n: number)
 instance_size(W1, W2, N) :- conflict(W1, W2), N = count : { excursion_edge(W1, W2, _, _, _, _) }.
@@ -144,6 +144,18 @@ in_conflict(X) :- spt(P, X, _), explained(P).
 withheld_unmatched(W, R) :- withheld(W, R, _, _), !fact_key(W).
 .output withheld_unmatched(IO=file, filename="withheld_unmatched.csv", delimiter=",", headers=true, rfc4180=true)
 
+// Notes and facts that fail to meet. bound.rq and bound_note.rq spell the
+// key separately; if they drift apart, notes stop joining with no error.
+// Either direction shows here: a note for no fact, or a curated bound with no
+// note (bound_note.rq always gives one, "curator: ?" at least). Expected empty.
+.decl note_unmatched(why: symbol, problem: symbol)
+note_unmatched(W, "note for no fact") :- fact_note(W, _), !fact_key(W).
+note_unmatched(W, "curated bound with no note") :- bound_in(_, _, _, W),
+    substr(W, 0, 12) = "axioms.tsv: ", !has_note(W).
+.decl has_note(why: symbol)
+has_note(W) :- fact_note(W, _).
+.output note_unmatched(IO=file, filename="note_unmatched.csv", delimiter=",", headers=true, rfc4180=true)
+
 // The axioms behind conflicts, with their display notes.
 .decl conflict_key(k: symbol)
 conflict_key(K) :- conflict_axiom(K, _, _, _, _).
@@ -151,7 +163,6 @@ conflict_key(K) :- conflict_axiom(_, K, _, _, _).
 conflict_key(K) :- conflict_axiom(_, _, _, _, K).
 .decl conflict_axiom_note(why: symbol, note: symbol)
 conflict_axiom_note(K, N) :- conflict_key(K), fact_note(K, N).
-conflict_axiom_note(K, N) :- conflict_key(K), base(K, B), fact_note(B, N).
 .output conflict_axiom_note(IO=file, filename="conflict_axiom_note.csv", delimiter=",", headers=true, rfc4180=true)
 
 .decl withhold_next(why: symbol, reason: symbol, curator: symbol, date: symbol)
