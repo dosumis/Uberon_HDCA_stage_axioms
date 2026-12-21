@@ -1,0 +1,3 @@
+x,rel,y,why
+T,BFO:0000050,G,T part_of G
+M,rdfs:subClassOf,G,M subClassOf G
