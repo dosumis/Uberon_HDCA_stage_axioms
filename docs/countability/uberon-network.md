@@ -6,8 +6,9 @@ individuals or closed groups. MANY and TYPE terms get no individual.
 
 The method follows `instructions.md`, with one change. The question is asked of one idealised
 **human** organism across its whole life, from embryo to adult, not only Carnegie stages 1-20.
-Columns: `uberon_id, label, category, n, variable, confidence, source, note`. `variable` = Y
-when the count varies between normal humans. It is not the left/right flag of the EHDAA2 table.
+Columns and category definitions: `schema/countability.schema.json`, shared with
+`classification.tsv`. `variable` = Y when the count varies between normal humans; `sided` was
+not assessed here and is empty; `scope` is `lifetime`; `basis` says how each call was reached.
 
 ## Counts
 
@@ -28,7 +29,7 @@ when the count varies between normal humans. It is not the left/right flag of th
 
 - **EHDAA2 mapping: 202.** These are Uberon terms with exactly one EHDAA2 `hasDbXref`
   (from `build/merged-full.owl`) whose EHDAA2 term has a row in `classification.tsv`. The
-  category was carried over. Source is `EHDAA2 xref <id>`.
+  category was carried over. Basis is `EHDAA2 xref <id>`.
 - **Latent judgement: 576.** This is 510 terms with no EHDAA2 xref, plus 66 whose EHDAA2 xrefs were
   not used:
   - 9 scope mismatches, re-judged (listed below).
@@ -36,8 +37,8 @@ when the count varies between normal humans. It is not the left/right flag of th
   - 3 terms with two EHDAA2 xrefs: multicellular organism, conceptus, endocardial cushion.
   - 45 had an xref with no classification row. Most of these are EHDAA2 abstract or
     obsolete ids.
-  - The source column gives the xref and the reason, e.g. `latent (EHDAA2 xref … not used:
-    scope mismatch)`.
+  - The basis column gives the xref and the reason, e.g. `EHDAA2 xref … not used: scope
+    mismatch`.
 - 265 Uberon terms carry exactly one EHDAA2 xref. 220 of those have a classification. 202 were
   carried over and 18 were overridden.
 

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/taxon-stage-axioms/schema/countability.schema.json",
+  "title": "Countability of an anatomy term",
+  "description": "One row of a countability table (docs/countability/*.tsv): how many separate structures an anatomy term denotes in one idealised organism, at the time the structure exists. It decides how the term enters the idealised atlas (roadmap step 1.4): ONE, FIXED, MEMBER and GROUP terms become individuals or closed groups; MANY and TYPE terms get no individual. Tables are tab-separated with the columns in the order of `x-columns`; an empty cell is the empty string.",
+  "x-columns": ["id", "label", "source", "category", "n", "variable", "sided", "confidence",
+                "scope", "curator", "basis", "votes", "note"],
+  "type": "object",
+  "required": ["id", "label", "source", "category", "n", "variable", "sided", "confidence",
+               "scope", "curator", "basis", "votes", "note"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string", "pattern": "^(UBERON|EHDAA2):[0-9]{7}$",
+      "description": "The term assessed. Unique within a table."
+    },
+    "label": {
+      "type": "string", "minLength": 1,
+      "description": "The ontology's label for id, for human review only."
+    },
+    "source": {
+      "enum": ["Uberon", "EHDAA2"],
+      "description": "The ontology id belongs to. Must agree with id's prefix."
+    },
+    "category": {
+      "oneOf": [
+        {"const": "ONE",
+         "description": "Exactly one per organism. Median or unpaired structures (notochord, heart tube, primitive streak, stomodeum), single organs (liver, pancreas primordium), a tissue, layer or region of a single structure (liver mesenchyme, heart tube endocardium), unique cavities and membranes (amniotic cavity, amnion). Also a single mass, even if diffuse, if there is one per organism. Becomes one individual."},
+        {"const": "FIXED",
+         "description": "A fixed number greater than one of separate structures, the members not separately named by this term. Usually left/right pairs (optic vesicle, otic pit, gonadal ridge) or small fixed sets (umbilical arteries, n = 2). Becomes n individuals, or a closed group of n."},
+        {"const": "MEMBER",
+         "description": "One specific member of a series or set, identified by index or position (somite 21, rhombomere 7, pharyngeal arch 3, T2 vertebral condensation, upper limb bud). Still MEMBER if that member is itself bilateral; n is then 2. Becomes an individual (or a pair), and a member of its series."},
+        {"const": "GROUP",
+         "description": "A collective or generic term for a whole series or set whose members are enumerable (somite group, rhombomere group, pharyngeal arch in general, cervical vertebral condensations). Becomes a closed group of n members."},
+        {"const": "MANY",
+         "description": "An indeterminate, large or variable number of units of one kind: cell types and cell populations (neural crest cells, primordial germ cells, haemangioblasts), repeated units within an organ or region (chorionic villi, nephrons, alveoli, capillaries, blood islands), and diffuse material (blood, mesenchyme in general). Gets no individual."},
+        {"const": "TYPE",
+         "description": "An abstract or upper-level classifier rather than a part of the body plan, whose instances are heterogeneous kinds spread through the body (anatomical structure, tissue, organ, artery, nerve, gland, skeletal element, embryonic structure). Gets no individual."}
+      ],
+      "description": "How the term is counted. The definitions here are the reference; docs/countability/instructions.md gives the same to classifiers, with guidance. Count at the time the structure exists, at its fullest extent (somites: the full complement); bilateral pairs count both sides."
+    },
+    "n": {
+      "type": "string", "pattern": "^(~?[1-9][0-9]*)?$",
+      "description": "The count: an integer, or ~N where it is approximate. ONE: 1. FIXED: 2 or more. MEMBER: 1, or 2 if the member is bilateral. GROUP: the number of members; empty only if variable is Y and there is no usual count. MANY and TYPE: empty. Whether the count varies between normal organisms is `variable`, not n."
+    },
+    "variable": {
+      "enum": ["Y", "N"],
+      "description": "Y if the count varies between normal organisms (vertebrae and somites at the tail end, extra mammary placodes). n then gives the usual count, or ~N, or is empty for a GROUP with no usual count. Always N for MANY and TYPE."
+    },
+    "sided": {
+      "enum": ["Y", "N", ""],
+      "description": "Y if the count is mainly a left/right doubling, else N. Empty: not assessed (docs/countability/uberon-network.tsv did not record it). N or empty for MANY and TYPE."
+    },
+    "confidence": {
+      "enum": ["H", "M", "L"],
+      "description": "The classifier's confidence in category and n."
+    },
+    "scope": {
+      "enum": ["embryo CS1-20", "lifetime"],
+      "description": "The organism the question was asked of. `embryo CS1-20`: one human embryo up to Carnegie stage 20 (the EHDAA2 pass). `lifetime`: one human organism from embryo to adult. A term can count differently under the two."
+    },
+    "curator": {
+      "type": "string", "minLength": 1,
+      "description": "Who made the call: `latent` for the multi-vote agent pass (docs/countability-assessment.md); `agent` for a single agent pass reviewed in a pull request; a person's ORCID or name for a hand edit."
+    },
+    "basis": {
+      "type": "string",
+      "description": "How the call was reached, if not by the curator's own judgement alone: e.g. `EHDAA2 xref EHDAA2:0001274` for a call carried over through a one-to-one cross-reference, with the reason when a cross-reference was not used. Empty otherwise."
+    },
+    "votes": {
+      "type": "string", "pattern": "^((ONE|FIXED|MEMBER|GROUP|MANY|TYPE):[0-9]+(,(ONE|FIXED|MEMBER|GROUP|MANY|TYPE):[0-9]+)*)?$",
+      "description": "For the multi-vote pass, the votes per category (e.g. `MEMBER:4,ONE:4`). Empty for single calls."
+    },
+    "note": {
+      "type": "string",
+      "description": "Free text. Expected when confidence is M or L, or variable is Y."
+    }
+  },
+  "allOf": [
+    {"if": {"properties": {"category": {"enum": ["MANY", "TYPE"]}}},
+     "then": {"properties": {"n": {"const": ""}, "variable": {"const": "N"}, "sided": {"enum": ["N", ""]}}}},
+    {"if": {"properties": {"category": {"enum": ["ONE", "FIXED", "MEMBER"]}}},
+     "then": {"properties": {"n": {"minLength": 1}}}},
+    {"if": {"properties": {"category": {"const": "GROUP"}, "variable": {"const": "N"}}},
+     "then": {"properties": {"n": {"minLength": 1}}}},
+    {"if": {"properties": {"category": {"const": "ONE"}}},
+     "then": {"properties": {"n": {"const": "1"}}}},
+    {"if": {"properties": {"category": {"const": "FIXED"}}},
+     "then": {"properties": {"n": {"not": {"enum": ["1", "~1"]}}}}},
+    {"if": {"properties": {"source": {"const": "Uberon"}}},
+     "then": {"properties": {"id": {"pattern": "^UBERON:"}}}},
+    {"if": {"properties": {"source": {"const": "EHDAA2"}}},
+     "then": {"properties": {"id": {"pattern": "^EHDAA2:"}}}}
+  ]
+}

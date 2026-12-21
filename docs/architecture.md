@@ -153,6 +153,7 @@ flowchart TD
 |---|---|---|
 | `src/axioms.tsv` | every stage-bound claim | `schema/axioms.schema.json`; rules in `src/taxon_stage/model.py` |
 | `src/evidence/*.json` | quoted passages behind sourced claims | `schema/evidence.schema.json` |
+| `docs/countability/*.tsv` | how many structures each term denotes (roadmap 1.4) | `schema/countability.schema.json` |
 | `src/timing/withheld.tsv` | axioms left out of every timing run, with reason | columns: why, reason, curator, date |
 | `src/timing/individuate.tsv` | terms tagged one-per-embryo (empty today) | columns: uberon_id, uberon_label, individuate, curator, date, note |
 

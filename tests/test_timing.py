@@ -37,7 +37,8 @@ INPUTS = {
     "withheld.tsv": "why\treason\tcurator\tdate\n",
     # Read only with -M HDCA (hdca.dl).
     "sample.csv": "library,donor,publication,tissue,stage\n",
-    "countability.tsv": "id\tlabel\tsource\tcategory\tn\tsided\tconfidence\tnote\tvotes\tcurator\n",
+    "countability.tsv": ("id\tlabel\tsource\tcategory\tn\tvariable\tsided\tconfidence\tscope"
+                         "\tcurator\tbasis\tvotes\tnote\n"),
     # Read only with -M EHDAA2 (ehdaa2.dl).
     "ehdaa2_bound.csv": "e,pred,stage\n",
     "uberon_ehdaa2.csv": "uberon,ehdaa2\n",

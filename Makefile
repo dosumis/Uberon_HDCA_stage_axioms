@@ -194,7 +194,7 @@ contribute:                    ## package sourced axioms for submission to Ubero
 	$(PY) contribute $(TABLE) -o contribution
 
 test:
-	PYTHONPATH=src uv run --no-project --with pytest pytest -q tests
+	PYTHONPATH=src uv run --no-project --with pytest --with jsonschema pytest -q tests
 
 clean:
 	rm -rf $(BUILD)

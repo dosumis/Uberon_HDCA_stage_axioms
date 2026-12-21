@@ -40,6 +40,10 @@ caseosa.
 
 ## Categories
 
+The definitions, and the columns of both tables, are in
+[`schema/countability.schema.json`](../schema/countability.schema.json); `make test` checks the
+tables against it. In short:
+
 | category | meaning | EHDAA2 | examples |
 |---|---|---:|---|
 | **ONE** | exactly one per embryo | 880 | inner cell mass, ventral pancreas, axial skeleton, hindgut mesothelium |
