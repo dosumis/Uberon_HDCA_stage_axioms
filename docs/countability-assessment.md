@@ -10,6 +10,11 @@ planned as a second round. The per-term table is
 [`countability/classification.tsv`](countability/classification.tsv), marked `curator: latent`
 as the table's own convention requires.
 
+The Uberon columns below came from a pass over the network's 778 terms that was also in that
+table. It was removed on 2026-12-21 so that each term has one assessment; it is in git history
+(commit f88e52d). The current Uberon assessment is
+[`countability/uberon-network.tsv`](countability/uberon-network.tsv).
+
 Run 2026-10-22: EHDAA2 from its OBO PURL; Uberon 2026-10-01.
 
 ---

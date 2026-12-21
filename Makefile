@@ -145,7 +145,7 @@ $(FACTS)/ehdaa2_bound.csv: $(BUILD)/ehdaa2.owl sparql/timing/ehdaa2_bound.rq
 $(FACTS)/uberon_ehdaa2.csv: $(BUILD)/merged-full.owl sparql/timing/uberon_ehdaa2.rq
 	@mkdir -p $(FACTS)
 	$(ROBOT) query --input $< --query sparql/timing/uberon_ehdaa2.rq $@
-$(FACTS)/countability.tsv: docs/countability/classification.tsv
+$(FACTS)/countability.tsv: docs/countability/uberon-network.tsv
 	@mkdir -p $(FACTS)
 	cp $< $@
 FORCE:

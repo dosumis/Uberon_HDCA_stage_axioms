@@ -73,14 +73,14 @@ at_stage(Y, S) :- started_by_end(Y, S), stage(S), !presence(Y, S, "absent: ended
     !presence(Y, S, "absent: starts after").
 
 // Abstract classifiers make useless suggestions ("anatomical system"). The
-// latent countability assessment (docs/countability/) marks them TYPE.
+// countability table (docs/countability/uberon-network.tsv) marks them TYPE.
 // Columns as schema/countability.schema.json.
 .decl countability(id: symbol, label: symbol, source: symbol, category: symbol, n: symbol,
-                   variable: symbol, sided: symbol, confidence: symbol, scope: symbol,
+                   variable: symbol, sided: symbol, confidence: symbol,
                    curator: symbol, basis: symbol, votes: symbol, note: symbol)
 .input countability(IO=file, filename="countability.tsv", delimiter="\t", headers=true)
 .decl abstract_type(y: symbol)
-abstract_type(Y) :- countability(Y, _, _, "TYPE", _, _, _, _, _, _, _, _, _).
+abstract_type(Y) :- countability(Y, _, _, "TYPE", _, _, _, _, _, _, _, _).
 abstract_type("UBERON:0000468").  // multicellular organism
 abstract_type("UBERON:0000922").  // embryo
 abstract_type("UBERON:0000467").  // anatomical system

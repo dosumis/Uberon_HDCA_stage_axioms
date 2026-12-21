@@ -1,14 +1,15 @@
 # Countability of the timing network's Uberon terms
 
 Table: `uberon-network.tsv` (778 rows, one per Uberon node in the timing reasoner's network).
-For roadmap step 1.4: in the idealised atlas, ONE, FIXED, MEMBER and GROUP terms become
+This is the only countability assessment for Uberon terms. It is a first pass, not reviewed:
+terms are reviewed when a pilot uses them. For roadmap step 1.4: in the idealised atlas, ONE, FIXED, MEMBER and GROUP terms become
 individuals or closed groups. MANY and TYPE terms get no individual.
 
 The method follows `instructions.md`, with one change. The question is asked of one idealised
 **human** organism across its whole life, from embryo to adult, not only Carnegie stages 1-20.
 Columns and category definitions: `schema/countability.schema.json`, shared with
 `classification.tsv`. `variable` = Y when the count varies between normal humans; `sided` was
-not assessed here and is empty; `scope` is `lifetime`; `basis` says how each call was reached.
+not assessed here and is empty; `basis` says how each call was reached.
 
 ## Counts
 
@@ -42,9 +43,9 @@ not assessed here and is empty; `scope` is `lifetime`; `basis` says how each cal
 - 265 Uberon terms carry exactly one EHDAA2 xref. 220 of those have a classification. 202 were
   carried over and 18 were overridden.
 
-**Cross-check.** `classification.tsv` already holds an earlier latent pass over these 778
-Uberon ids (rows `UBERON:*`, curator `latent`). This table was built independently and then
-compared against it. The two passes agree on category, and on n for countable categories, in
+**Cross-check.** `classification.tsv` held an earlier latent pass over these 778 Uberon ids
+(removed 2026-12-21, so each term has one assessment; see commit f88e52d). This table was
+built independently and then compared against it. The two passes agree on category, and on n for countable categories, in
 720 of 778 terms. Two disagreements were adopted from the earlier pass:
 
 - dorsolateral placode → FIXED 2. In human the only dorsolateral placodes are the otic placodes.

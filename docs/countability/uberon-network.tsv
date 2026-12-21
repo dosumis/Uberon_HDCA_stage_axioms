@@ -1,779 +1,779 @@
-id	label	source	category	n	variable	sided	confidence	scope	curator	basis	votes	note
-UBERON:0000001	gross anatomical part	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000004	nose	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001274		
-UBERON:0000020	sense organ	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001824 not used: scope mismatch		EHDAA2 xref is the whole sensory system; Uberon term is the generic organ class
-UBERON:0000025	tube	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000033	head	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003106 unclassified		
-UBERON:0000055	vessel	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000058	duct	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000060	anatomical wall	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000061	anatomical structure	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003003 unclassified		
-UBERON:0000062	organ	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000063	organ subunit	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000064	organ part	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000073	regional part of nervous system	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000075	subdivision of skeletal system	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000076	external ectoderm	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001968		EHDAA2 label 'surface ectoderm'
-UBERON:0000080	mesonephros	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001130		
-UBERON:0000081	metanephros	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001137		
-UBERON:0000083	mesonephric tubule	Uberon	MANY		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001134		EHDAA2 label 'mesonephros tubule'
-UBERON:0000084	ureteric bud	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0002140		
-UBERON:0000085	morula	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000005		EHDAA2 label 'morula (2-16 cells)'
-UBERON:0000087	inner cell mass	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000830		
-UBERON:0000095	cardiac neural crest	Uberon	MANY		N		M	lifetime	agent			migratory crest cell population; as sibling crest terms
-UBERON:0000101	lobe of lung	Uberon	GROUP	5	N		H	lifetime	agent			three right lobes and two left
-UBERON:0000116	lung saccule	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0000118	lung bud	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0004089		median respiratory diverticulum; bilateral if read as left/right buds
-UBERON:0000119	cell layer	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000153	anterior region of body	Uberon	ONE	1	N		M	lifetime	agent			cranial half of body; abstract region
-UBERON:0000154	posterior region of body	Uberon	ONE	1	N		M	lifetime	agent			caudal half of body; abstract region
-UBERON:0000158	membranous layer	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000161	orifice	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000162	cloaca	Uberon	ONE	1	N		M	lifetime	agent			generic cloaca; in human only the embryonic cloaca
-UBERON:0000163	embryonic cloaca	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000256		EHDAA2 label 'cloaca'
-UBERON:0000164	primitive urogenital sinus	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004060		EHDAA2 label 'urogenital sinus'
-UBERON:0000165	mouth	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001326		EHDAA2 oral region is embryonic; Uberon persists; count unchanged
-UBERON:0000166	oral opening	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0000171	respiration organ	Uberon	TYPE		N		M	lifetime	agent			organ class; in human instances are the two lungs
-UBERON:0000203	pallium	Uberon	FIXED	2	N		M	lifetime	agent			dorsal telencephalon of each hemisphere
-UBERON:0000301	amniotic cavity	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000119		
-UBERON:0000305	amnion	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000116		
-UBERON:0000307	blastula	Uberon	ONE	1	N		H	lifetime	agent			whole organism at blastula stage
-UBERON:0000323	late embryo	Uberon	ONE	1	N		H	lifetime	agent			whole organism at late embryo stage
-UBERON:0000353	parenchyma	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000358	blastocyst	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0000383	musculature of body	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0000456	secretion of exocrine gland	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000463	organism substance	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003004 unclassified		
-UBERON:0000464	anatomical space	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003005 unclassified		
-UBERON:0000465	material anatomical entity	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003006 unclassified		
-UBERON:0000466	immaterial anatomical entity	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003007 unclassified		
-UBERON:0000467	anatomical system	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003011 unclassified		
-UBERON:0000468	multicellular organism	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0003103,EHDAA2:0003191 ambiguous		the idealised organism itself
-UBERON:0000474	female reproductive system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000506		
-UBERON:0000475	organism subdivision	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003032 unclassified		
-UBERON:0000477	anatomical cluster	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000478	extraembryonic structure	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003042 unclassified		
-UBERON:0000479	tissue	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003043 unclassified		
-UBERON:0000481	multi-tissue structure	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003055 unclassified		
-UBERON:0000483	epithelium	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003066 unclassified		
-UBERON:0000485	simple columnar epithelium	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000487	simple squamous epithelium	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003070 unclassified		
-UBERON:0000489	cavitated compound organ	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003072 unclassified		
-UBERON:0000490	unilaminar epithelium	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003073 unclassified		
-UBERON:0000915	thoracic segment of trunk	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0000916	abdomen	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0000922	embryo	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000002		EHDAA2 label 'human embryo'
-UBERON:0000923	germ layer	Uberon	GROUP	3	N		H	lifetime	agent			ectoderm, mesoderm, endoderm
-UBERON:0000924	ectoderm	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000428		
-UBERON:0000925	endoderm	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000436		
-UBERON:0000926	mesoderm	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001128		
-UBERON:0000930	stomodeum	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001929		EHDAA2 label 'stomatodaeum'
-UBERON:0000931	proctodeum	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000121		EHDAA2 label 'anal pit'
-UBERON:0000948	heart	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000738		
-UBERON:0000949	endocrine system	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0002224		system-level aggregate of many glands; EHDAA2 label 'endocrine glandular system'
-UBERON:0000955	brain	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000183		
-UBERON:0000956	cerebral cortex	Uberon	FIXED	2	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000234		EHDAA2 term is future cortex; Uberon persists to adult; count unchanged
-UBERON:0000957	lamina	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0000974	neck	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003108 unclassified		
-UBERON:0000990	reproductive system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001603		
-UBERON:0000991	gonad	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0000995	uterus	Uberon	ONE	1	N		M	lifetime	agent			female only; one per female organism
-UBERON:0001004	respiratory system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001604		
-UBERON:0001007	digestive system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0001008	renal system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001601		EHDAA2 label 'urinary system'
-UBERON:0001009	circulatory system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0001013	adipose tissue	Uberon	MANY		N		M	lifetime	agent	EHDAA2 xref EHDAA2:0003120 unclassified		tissue spread through many depots
-UBERON:0001015	musculature	Uberon	TYPE		N		M	lifetime	agent			generic musculature; subclasses by region
-UBERON:0001016	nervous system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001246		
-UBERON:0001017	central nervous system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000225		
-UBERON:0001032	sensory system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003094 unclassified		
-UBERON:0001041	foregut	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000557		EHDAA2 label 'foregut region'
-UBERON:0001042	chordate pharynx	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001458		EHDAA2 label 'pharynx'
-UBERON:0001045	midgut	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001185		EHDAA2 label 'midgut region'
-UBERON:0001046	hindgut	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000779		EHDAA2 label 'hindgut region'
-UBERON:0001048	primordium	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003171 unclassified		
-UBERON:0001049	neural tube	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001254		EHDAA2 term ends CS12, Uberon persists; count unchanged
-UBERON:0001062	anatomical entity	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0002229 unclassified		
-UBERON:0001092	vertebral bone 1	Uberon	MEMBER	1	N		H	lifetime	agent			atlas (C1)
-UBERON:0001093	vertebral bone 2	Uberon	MEMBER	1	N		H	lifetime	agent			axis (C2)
-UBERON:0001094	sacral vertebra	Uberon	GROUP	5	N		H	lifetime	agent			S1-S5, fuse into sacrum
-UBERON:0001095	caudal vertebra	Uberon	GROUP		Y		M	lifetime	agent			coccygeal vertebrae, 3-5 in human
-UBERON:0001130	vertebral column	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0001133	cardiac muscle tissue	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0003142 unclassified		one tissue of a single heart
-UBERON:0001137	dorsum	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0001225	cortex of kidney	Uberon	FIXED	2	N		H	lifetime	agent			one per kidney
-UBERON:0001348	brown adipose tissue	Uberon	MANY		N		M	lifetime	agent			several depots; diffuse tissue
-UBERON:0001353	anal region	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000122		
-UBERON:0001434	skeletal system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003168 unclassified		
-UBERON:0001444	subdivision of head	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0001456	face	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0001474	bone element	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003082 unclassified		
-UBERON:0001555	digestive tract	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000726 not used: scope mismatch		whole alimentary tube; EHDAA2 xref is the generic gut-region group
-UBERON:0001637	artery	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003253 unclassified		
-UBERON:0001638	vein	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003254 unclassified		
-UBERON:0001690	ear	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000423		
-UBERON:0001851	cortex	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0001869	cerebral hemisphere	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0001890	forebrain	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000556		
-UBERON:0001891	midbrain	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001162		
-UBERON:0001892	rhombomere	Uberon	GROUP	8	N		M	lifetime	agent			r1-r8; seven or eight by scheme
-UBERON:0001893	telencephalon	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001982		
-UBERON:0001894	diencephalon	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000385		
-UBERON:0001895	metencephalon	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001149		
-UBERON:0001896	medulla oblongata	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001088		
-UBERON:0001897	dorsal plus ventral thalamus	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0001899	epithalamus	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000448		dorsal diencephalic region spanning midline
-UBERON:0001948	regional part of spinal cord	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0001981	blood vessel	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003252 unclassified		
-UBERON:0001987	placenta	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0002020	gray matter	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003136 unclassified		
-UBERON:0002028	hindbrain	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000746		
-UBERON:0002036	striated muscle tissue	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003140 unclassified		
-UBERON:0002037	cerebellum	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000232		
-UBERON:0002048	lung	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001042 not used: scope mismatch		one lung, left/right subclasses; EHDAA2 xref is the two-lung system
-UBERON:0002049	vasculature	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0002050	embryonic structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0002061	truncus arteriosus	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004143		
-UBERON:0002062	endocardial cushion	Uberon	GROUP	~8	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000434,EHDAA2:0004028 ambiguous		4 AV plus ~4 outflow-tract cushions; two EHDAA2 xrefs
-UBERON:0002063	sinus venosus	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001839		
-UBERON:0002066	umbilical vein	Uberon	FIXED	2	N		H	lifetime	agent			left and right; right regresses early
-UBERON:0002075	viscus	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0002083	ductus venosus	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000422		
-UBERON:0002085	interatrial septum	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000838		
-UBERON:0002087	atrioventricular canal	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0002090	postcranial axial skeleton	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000161		EHDAA2 axial skeleton may include skull; count unchanged
-UBERON:0002099	cardiac septum	Uberon	GROUP	~4	N		L	lifetime	agent			atrial, ventricular, AV and outflow septa; or TYPE
-UBERON:0002100	trunk	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0002105	vestibulo-auditory system	Uberon	ONE	1	N		M	lifetime	agent			one system spanning both ears
-UBERON:0002113	kidney	Uberon	GROUP	6	N		L	lifetime	agent			pro-, meso-, metanephros x2 are its subclasses; adult kidney FIXED 2; earlier Uberon pass said FIXED 2
-UBERON:0002120	pronephros	Uberon	FIXED	2	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001570		Vestigial in human; bilateral
-UBERON:0002165	endocardium	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004153		
-UBERON:0002167	right lung	Uberon	MEMBER	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001730 re-judged		one named member of the lung pair (EHDAA2 said ONE)
-UBERON:0002168	left lung	Uberon	MEMBER	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000943		
-UBERON:0002199	integument	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0002201	vasculature of trunk	Uberon	ONE	1	N		M	lifetime	agent			vasculature of a region as one cluster
-UBERON:0002204	musculoskeletal system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0002240	spinal cord	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001255		
-UBERON:0002241	chondrocranium	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000243		
-UBERON:0002268	olfactory organ	Uberon	ONE	1	N		M	lifetime	agent			in human the nose; one per organism
-UBERON:0002298	brainstem	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0002299	alveolus of lung	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0002328	notochord	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001277		
-UBERON:0002329	somite	Uberon	GROUP	~84	Y		M	lifetime	agent	EHDAA2 xref EHDAA2:0003436 unclassified		42-44 pairs, both sides counted
-UBERON:0002342	neural crest	Uberon	MANY		N		M	lifetime	agent	EHDAA2 xref EHDAA2:0004419		neural crest as a cell population
-UBERON:0002346	neuroectoderm	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001248		EHDAA2 label 'neural ectoderm'
-UBERON:0002347	thoracic vertebra	Uberon	GROUP	12	N		H	lifetime	agent			
-UBERON:0002349	myocardium	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004150		EHDAA2 label 'heart muscle'
-UBERON:0002350	conducting system of heart	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004185		EHDAA2 label 'heart muscle conducting system'
-UBERON:0002355	pelvic region of trunk	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0002384	connective tissue	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0002385	muscle tissue	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003122 unclassified		
-UBERON:0002405	immune system	Uberon	ONE	1	N		M	lifetime	agent			non-connected system, one per organism
-UBERON:0002412	vertebra	Uberon	GROUP	~33	Y		M	lifetime	agent			coccygeal number varies
-UBERON:0002413	cervical vertebra	Uberon	GROUP	7	N		H	lifetime	agent			
-UBERON:0002414	lumbar vertebra	Uberon	GROUP	5	N		H	lifetime	agent			
-UBERON:0002416	integumental system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000836		
-UBERON:0002417	abdominal segment of trunk	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0002513	endochondral bone	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003083 unclassified		
-UBERON:0002523	tunica intima	Uberon	TYPE		N		M	lifetime	agent			layer of every vessel; endocardium is a subclass
-UBERON:0002530	gland	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003096 unclassified		
-UBERON:0002532	epiblast (generic)	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0002539	pharyngeal arch	Uberon	GROUP	~10	N		M	lifetime	agent			arches 1,2,3,4,6 bilaterally; 5 rudimentary
-UBERON:0002546	cranial placode	Uberon	GROUP	~15	N		M	lifetime	agent			olfactory, lens, otic, trigeminal, epibranchial pairs, adenohypophyseal
-UBERON:0002553	anatomical cavity	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0002616	regional part of brain	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003037	septum	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003050	olfactory placode	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001232		EHDAA2 label 'nasal placode'
-UBERON:0003054	roof plate	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001270		EHDAA2 xref is spinal cord roof plate only; Uberon whole tube; count unchanged
-UBERON:0003055	periderm	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001846		EHDAA2 label 'skin periderm'
-UBERON:0003056	pre-chordal neural plate	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0003057	chordal neural plate	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0003059	presomitic mesoderm	Uberon	FIXED	2	N		M	lifetime	agent			bilateral unsegmented paraxial strips
-UBERON:0003060	pronephric duct	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0003064	intermediate mesoderm	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0003066	pharyngeal arch 2	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000050		EHDAA2 label '2nd arch'
-UBERON:0003067	dorsolateral placode	Uberon	FIXED	2	N		M	lifetime	agent			in human only the otic placodes (no lateral line)
-UBERON:0003068	axial mesoderm	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0003069	otic placode	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001339		
-UBERON:0003071	eye primordium	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004431		EHDAA2 label 'optic primordium'
-UBERON:0003072	optic cup	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001303		
-UBERON:0003073	lens placode	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000982		
-UBERON:0003074	mesonephric duct	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001243		EHDAA2 label 'nephric duct'
-UBERON:0003075	neural plate	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0003076	posterior neural tube	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0003077	paraxial mesoderm	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0003079	floor plate	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0003080	anterior neural tube	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0003081	lateral plate mesoderm	Uberon	FIXED	2	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000919		bilateral sheets, joined cranially at cardiogenic area
-UBERON:0003084	heart primordium	Uberon	ONE	1	N		M	lifetime	agent			bilateral fields fuse into one crescent
-UBERON:0003089	sclerotome	Uberon	GROUP	~84	Y		M	lifetime	agent	EHDAA2 xref EHDAA2:0003439 unclassified		one per somite per side
-UBERON:0003091	thyroid primordium	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0002033		
-UBERON:0003099	cranial neural crest	Uberon	MANY		N		M	lifetime	agent	EHDAA2 xref EHDAA2:0004420		Neural crest cell population in several streams; EHDAA2 label 'head neural crest'
-UBERON:0003100	female organism	Uberon	ONE	1	N		M	lifetime	agent			the idealised organism if female
-UBERON:0003102	surface structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003103	compound organ	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003024 unclassified		
-UBERON:0003104	mesenchyme	Uberon	MANY		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003145 unclassified		
-UBERON:0003114	pharyngeal arch 3	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000069		EHDAA2 label '3rd arch'
-UBERON:0003115	pharyngeal arch 4	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000086		EHDAA2 label '4th arch'
-UBERON:0003116	pharyngeal arch 5	Uberon	MEMBER	2	N		L	lifetime	agent			transient or absent in human
-UBERON:0003117	pharyngeal arch 6	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004075		EHDAA2 label '6th arch'
-UBERON:0003118	pharyngeal arch artery 1	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000007		EHDAA2 label '1st arch artery'
-UBERON:0003119	pharyngeal arch artery 2	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000051		EHDAA2 label '2nd arch artery'
-UBERON:0003120	pharyngeal arch artery 3	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000070		EHDAA2 label '3rd arch artery'
-UBERON:0003121	pharyngeal arch artery 4	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000087 not used: scope mismatch		Uberon term is bilateral; EHDAA2 xref is the left artery only
-UBERON:0003122	pharyngeal arch artery 5	Uberon	MEMBER	2	N		L	lifetime	agent			rudimentary or absent in human
-UBERON:0003123	pharyngeal arch artery 6	Uberon	MEMBER	2	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000102 not used: scope mismatch		Uberon term is bilateral; EHDAA2 xref is the left artery only
-UBERON:0003124	chorion membrane	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000245		EHDAA2 label 'chorion'
-UBERON:0003133	reproductive organ	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003215	alveolus	Uberon	TYPE		N		M	lifetime	agent			lung, dental and glandular alveoli
-UBERON:0003220	metanephric mesenchyme	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004062		
-UBERON:0003258	endoderm of foregut	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004568		EHDAA2 xref is early foregut endoderm; count unchanged
-UBERON:0003295	pharyngeal gland	Uberon	MANY		N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001461		Numerous small pharyngeal mucous glands; EHDAA2 label 'pharynx gland'
-UBERON:0003306	floor plate of neural tube	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001256		EHDAA2 xref is spinal cord floor plate only; Uberon whole tube; count unchanged
-UBERON:0003307	floor plate of midbrain	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001164		EHDAA2 label 'midbrain floor plate'
-UBERON:0003308	floor plate of telencephalon	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001983		EHDAA2 label 'telencephalon floor plate'
-UBERON:0003309	floor plate of diencephalon	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000388		EHDAA2 label 'diencephalon floor plate'
-UBERON:0003310	floor plate of metencephalon	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001158		EHDAA2 label 'pons floor plate'
-UBERON:0003311	floor plate of medulla oblongata	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001097		EHDAA2 label 'medulla oblongata floor plate'
-UBERON:0003351	pharyngeal epithelium	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0003371	pelvic appendage bud ectoderm	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001034		EHDAA2 label 'lower limb bud ectoderm'
-UBERON:0003372	pectoral appendage bud ectoderm	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0002134		EHDAA2 label 'upper limb bud ectoderm'
-UBERON:0003373	ectoderm of footplate	Uberon	MEMBER	2	N		M	lifetime	agent			ectoderm of the hindlimb autopod plate, each side
-UBERON:0003408	gland of digestive tract	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003412	pelvic appendage bud mesenchyme	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001035		EHDAA2 label 'lower limb bud mesenchyme'
-UBERON:0003413	pectoral appendage bud mesenchyme	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0002135		EHDAA2 label 'upper limb bud mesenchyme'
-UBERON:0003458	neck bone	Uberon	TYPE		N		M	lifetime	agent			cervical vertebrae, hyoid and others
-UBERON:0003463	trunk bone	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003469	respiratory system artery	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003498	heart blood vessel	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003504	respiratory system blood vessel	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003509	arterial blood vessel	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003513	trunk blood vessel	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003528	brain gray matter	Uberon	TYPE		N		M	lifetime	agent			class of brain grey matter regions
-UBERON:0003601	neck cartilage	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003643	respiratory system arterial blood vessel	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003827	thoracic segment bone	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003828	abdominal segment bone	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003834	thoracic segment blood vessel	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003849	mesencephalic neural crest	Uberon	MANY		N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001101		Migratory neural crest cell population, bilateral streams
-UBERON:0003850	telencephalon neural crest	Uberon	MANY		N		L	lifetime	agent			forebrain crest population; existence in human debated
-UBERON:0003851	diencephalon neural crest	Uberon	MANY		N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000603 re-judged		crest cell population, as sibling crest terms (EHDAA2 said FIXED 2)
-UBERON:0003852	rhombencephalon neural crest	Uberon	MANY		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001628		EHDAA2 label 'rhombencephalic neural crest'
-UBERON:0003853	spinal cord neural crest	Uberon	MANY		N		M	lifetime	agent			trunk crest cell population
-UBERON:0003854	spinal cord neural plate	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0003890	Mullerian duct	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004048		EHDAA2 label 'early paramesonephric duct'
-UBERON:0003894	liver primordium	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000744		EHDAA2 label 'hepatic plate'
-UBERON:0003907	left atrioventricular canal	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000935		
-UBERON:0003908	right atrioventricular canal	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001719		
-UBERON:0003914	epithelial tube	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003114 unclassified		
-UBERON:0003918	kidney mesenchyme	Uberon	TYPE		N		M	lifetime	agent			generic over pro-, meso-, metanephric mesenchyme; earlier Uberon pass said FIXED 2
-UBERON:0003920	venous blood vessel	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0003921	pancreas primordium	Uberon	GROUP	2	N		L	lifetime	agent	EHDAA2 xref EHDAA2:0001382 re-judged		dorsal and ventral primordia are its subclasses in the network
-UBERON:0003929	digestive tract epithelium	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004567		EHDAA2 label 'gut epithelium'
-UBERON:0004008	cerebellar plate	Uberon	FIXED	2	N		L	lifetime	agent	EHDAA2 xref EHDAA2:0004401 not used: scope mismatch		paired alar plates of r1; EHDAA2 xref is the cerebellum roof plate
-UBERON:0004022	germinal neuroepithelium	Uberon	ONE	1	N		M	lifetime	agent			proliferative layer of the neural tube
-UBERON:0004023	ganglionic eminence	Uberon	FIXED	2	N		M	lifetime	agent			per hemisphere; MGE/LGE/CGE would give 6
-UBERON:0004027	chorionic plate	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004035	cortical subplate	Uberon	FIXED	2	N		M	lifetime	agent			one per hemisphere
-UBERON:0004040	cortical intermediate zone	Uberon	FIXED	2	N		M	lifetime	agent			one per hemisphere
-UBERON:0004060	neural tube ventricular layer	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004061	neural tube mantle layer	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004062	neural tube marginal layer	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004066	frontonasal prominence	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000578		EHDAA2 label 'frontonasal process'
-UBERON:0004111	anatomical conduit	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003080 unclassified		
-UBERON:0004117	pharyngeal pouch	Uberon	GROUP	~8	N		M	lifetime	agent			pouches 1-4 bilaterally; 5 rudimentary
-UBERON:0004119	endoderm-derived structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0004120	mesoderm-derived structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0004121	ectoderm-derived structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0004122	genitourinary system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004128	optic vesicle	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001320		
-UBERON:0004139	cardiogenic plate	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000215		cardiac crescent continuous across midline; EHDAA2 label 'myocardial plate'
-UBERON:0004140	primary heart field	Uberon	ONE	1	N		M	lifetime	agent			cardiac crescent continuous across midline
-UBERON:0004141	heart tube	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004145	outflow tract	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001351		EHDAA2 label 'heart outflow'
-UBERON:0004151	cardiac chamber	Uberon	GROUP	~4	N		M	lifetime	agent			four definitive; embryonic chambers also count
-UBERON:0004154	atrial septum primum	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001825		EHDAA2 label 'interatrial septum primum'
-UBERON:0004155	atrial septum secundum	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001827		EHDAA2 label 'interatrial septum secundum'
-UBERON:0004161	septum transversum	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001829		
-UBERON:0004175	internal genitalia	Uberon	ONE	1	N		M	lifetime	agent			collection of internal organs
-UBERON:0004176	external genitalia	Uberon	ONE	1	N		M	lifetime	agent			collection of external genital organs as one
-UBERON:0004185	endodermal part of digestive tract	Uberon	TYPE		N		M	lifetime	agent			class of endodermal gut subdivisions
-UBERON:0004247	bone of dorsum	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0004288	skeleton	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001843		
-UBERON:0004291	heart rudiment	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004340	allantois	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001504		EHDAA2 label 'allantoic diverticulum'
-UBERON:0004341	primitive streak	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001525		
-UBERON:0004347	limb bud	Uberon	GROUP	4	N		H	lifetime	agent			
-UBERON:0004356	apical ectodermal ridge	Uberon	GROUP	4	N		H	lifetime	agent			one per limb bud
-UBERON:0004357	paired limb/fin bud	Uberon	GROUP	4	N		H	lifetime	agent			
-UBERON:0004362	pharyngeal arch 1	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000006		EHDAA2 label '1st arch'
-UBERON:0004363	pharyngeal arch artery	Uberon	GROUP	10	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000186		five pairs of arch arteries; not all coexist; EHDAA2 label 'aortic arch arteries'
-UBERON:0004451	trunk or cervical vertebra	Uberon	GROUP	24	N		H	lifetime	agent			7 cervical, 12 thoracic, 5 lumbar
-UBERON:0004456	entire sense organ system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004493	cardiac muscle tissue of myocardium	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004535	cardiovascular system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004537	blood vasculature	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004571	systemic arterial system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004572	arterial system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000143		
-UBERON:0004573	systemic artery	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0004582	venous system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0002171		
-UBERON:0004612	mammalian cervical vertebra 3	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004613	mammalian cervical vertebra 4	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004614	mammalian cervical vertebra 5	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004615	mammalian cervical vertebra 6	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004616	mammalian cervical vertebra 7	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004617	lumbar vertebra 1	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004618	lumbar vertebra 2	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004619	lumbar vertebra 3	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004620	lumbar vertebra 4	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004621	lumbar vertebra 5	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004622	sacral vertebra 1	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004623	sacral vertebra 2	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004624	sacral vertebra 3	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004625	sacral vertebra 4	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004626	thoracic vertebra 1	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004627	thoracic vertebra 2	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004628	thoracic vertebra 3	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004629	thoracic vertebra 4	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004630	thoracic vertebra 5	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004631	thoracic vertebra 6	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004632	thoracic vertebra 7	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004633	thoracic vertebra 9	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004634	thoracic vertebra 10	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004635	thoracic vertebra 11	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004636	thoracic vertebra 12	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0004706	bulbus cordis	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000197 not used: scope mismatch		whole bulbus cordis; EHDAA2 xref is only its endocardium
-UBERON:0004716	conceptus	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000001,EHDAA2:0003235 ambiguous		embryo plus extraembryonic parts
-UBERON:0004731	neuromere	Uberon	GROUP	~16	N		L	lifetime	agent			count depends on prosomere/rhombomere scheme
-UBERON:0004732	segmental subdivision of nervous system	Uberon	TYPE		N		M	lifetime	agent			generic over neuromeres and brain segments
-UBERON:0004733	segmental subdivision of hindbrain	Uberon	TYPE		N		L	lifetime	agent			heterogeneous: met-/myelencephalon and rhombomeres
-UBERON:0004734	gastrula	Uberon	ONE	1	N		H	lifetime	agent			whole organism at gastrula stage
-UBERON:0004754	foramen ovale of heart	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004142		
-UBERON:0004765	skeletal element	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0004807	respiratory system epithelium	Uberon	ONE	1	N		M	lifetime	agent			continuous lining of respiratory tract
-UBERON:0004819	kidney epithelium	Uberon	TYPE		N		M	lifetime	agent			class of epithelia of the several kidneys; earlier Uberon pass said FIXED 2
-UBERON:0004861	right lung alveolus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0004862	left lung alveolus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0004872	splanchnic layer of lateral plate mesoderm	Uberon	FIXED	2	N		M	lifetime	agent			as lateral plate mesoderm, bilateral
-UBERON:0004874	somatopleure	Uberon	FIXED	2	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001847		left and right somatopleure; joined ventrally later
-UBERON:0004875	nephrogenic cord	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0004876	urogenital fold	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004022		
-UBERON:0004880	chordamesoderm	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0004921	subdivision of digestive tract	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0004923	organ component layer	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005061	neural groove	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0005062	neural fold	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001249		
-UBERON:0005068	neural rod	Uberon	ONE	1	N		L	lifetime	agent			teleost structure; not formed in human
-UBERON:0005080	metanephric ureteric bud	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0005081	ureter ureteric bud	Uberon	FIXED	2	N		M	lifetime	agent			ureteric bud stalk of each side
-UBERON:0005085	ectodermal placode	Uberon	TYPE		N		M	lifetime	agent			cranial, mammary, hair and tooth placodes
-UBERON:0005095	kidney rudiment	Uberon	GROUP	6	N		L	lifetime	agent			as kidney: developing pro-, meso-, metanephros x2; earlier Uberon pass said FIXED 2
-UBERON:0005103	mesonephric epithelium	Uberon	FIXED	2	N		H	lifetime	agent			one per mesonephros
-UBERON:0005107	metanephric cap	Uberon	MANY		N		M	lifetime	agent			one cap per ureteric tip; many
-UBERON:0005153	epithelial bud	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005156	reproductive structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005157	epithelial fold	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005162	multi cell part structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005172	abdomen element	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005173	abdominal segment element	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005174	dorsal region element	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005177	trunk region element	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005178	thoracic cavity element	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005179	pelvic region element	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005181	thoracic segment organ	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005253	head mesenchyme	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000732		diffuse but one located mass
-UBERON:0005256	trunk mesenchyme	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0002092		regional mesenchyme as one located mass; EHDAA2 label 'trunk and cervical mesenchyme'
-UBERON:0005290	myelencephalon	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001207		
-UBERON:0005291	embryonic tissue	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005292	extraembryonic tissue	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005294	gonadal ridge	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004044		
-UBERON:0005311	mammary placode	Uberon	FIXED	2	Y		M	lifetime	agent			one pair persists; extra pairs sometimes form
-UBERON:0005312	primary ureteric bud	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0005343	cortical plate	Uberon	FIXED	2	N		M	lifetime	agent			one per hemisphere
-UBERON:0005401	cerebral hemisphere gray matter	Uberon	TYPE		N		M	lifetime	agent			heterogeneous grey matter of each hemisphere
-UBERON:0005417	forelimb bud	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:0005418	hindlimb bud	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:0005419	pectoral appendage bud	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:0005420	pelvic appendage bud	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:0005421	pectoral appendage apical ectodermal ridge	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000138		EHDAA2 label 'upper limb bud apical ectodermal ridge'
-UBERON:0005422	pelvic appendage apical ectodermal ridge	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003194		EHDAA2 label 'lower lmb bud apical ectodermal ridge'
-UBERON:0005423	developing anatomical structure	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003125 unclassified		
-UBERON:0005426	lens vesicle	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000983		EHDAA2 xref is lens (broader in time); count unchanged
-UBERON:0005432	aortic sac	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004145		
-UBERON:0005434	cervical region	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0005440	ductus arteriosus	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000420		
-UBERON:0005459	left umbilical vein	Uberon	MEMBER	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000967 re-judged		one named member of the umbilical vein pair (EHDAA2 said ONE)
-UBERON:0005471	right umbilical vein	Uberon	MEMBER	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001761		EHDAA2 label 'umbilical vein right'
-UBERON:0005496	neural tube lateral wall	Uberon	FIXED	2	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001257		EHDAA2 xref is spinal cord lateral wall only; count unchanged
-UBERON:0005497	non-neural ectoderm	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0005498	primitive heart tube	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001512		
-UBERON:0005499	rhombomere 1	Uberon	MEMBER	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001637		EHDAA2 label 'rhombomere 01'
-UBERON:0005502	rhombomere roof plate	Uberon	GROUP	~8	N		M	lifetime	agent			one per rhombomere; continuous roof
-UBERON:0005562	thymus primordium	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0002023		
-UBERON:0005564	gonad primordium	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0005568	rhombomere 1 roof plate	Uberon	MEMBER	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001645		EHDAA2 label 'rhombomere 01 roof plate'
-UBERON:0005594	head somite	Uberon	GROUP	8	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0003437		four occipital somites each side
-UBERON:0005597	lung primordium	Uberon	FIXED	2	N		L	lifetime	agent			bilateral lung primordia; cf lung bud ONE
-UBERON:0005598	trunk somite	Uberon	GROUP	~76	Y		M	lifetime	agent	EHDAA2 xref EHDAA2:0003438		about 38 pairs excluding occipital; coccygeal number varies
-UBERON:0005631	extraembryonic membrane	Uberon	GROUP	4	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0004714		amnion, chorion, yolk sac, allantois; EHDAA2 label 'extraembryonic membranes'
-UBERON:0005719	footplate apical ectodermal ridge	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000547 re-judged		AER of a named limb plate, as limb-bud AERs (EHDAA2 said FIXED 2)
-UBERON:0005721	pronephric mesoderm	Uberon	FIXED	2	N		M	lifetime	agent			bilateral, cranial intermediate mesoderm
-UBERON:0005723	floor plate spinal cord region	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0005729	pectoral appendage field	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:0005730	pelvic appendage field	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:0005732	paired limb/fin field	Uberon	GROUP	4	N		H	lifetime	agent			
-UBERON:0005733	limb field	Uberon	GROUP	4	N		H	lifetime	agent			
-UBERON:0005753	caudal part of nephrogenic cord	Uberon	FIXED	2	N		M	lifetime	agent			part of each nephrogenic cord
-UBERON:0005754	rostral part of nephrogenic cord	Uberon	FIXED	2	N		M	lifetime	agent			part of each nephrogenic cord
-UBERON:0005792	nephric ridge	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001242		EHDAA2 label 'nephric cord'
-UBERON:0005795	embryonic uterus	Uberon	ONE	1	N		M	lifetime	agent			female only
-UBERON:0005856	developing mesenchymal condensation	Uberon	TYPE		N		M	lifetime	agent			class of condensations throughout body
-UBERON:0005863	cartilaginous condensation	Uberon	TYPE		N		M	lifetime	agent			class of condensations throughout body
-UBERON:0005866	pre-cartilage condensation	Uberon	TYPE		N		M	lifetime	agent	EHDAA2 xref EHDAA2:0003150 unclassified		class of condensations throughout body
-UBERON:0005867	mandibular prominence	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001061		EHDAA2 label 'mandibular process'
-UBERON:0005868	maxillary prominence	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001070		EHDAA2 label 'maxillary process'
-UBERON:0005870	olfactory pit	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001295		
-UBERON:0005883	neural tube lateral wall mantle layer	Uberon	FIXED	2	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001261		EHDAA2 xref is spinal cord only; count unchanged
-UBERON:0005911	endo-epithelium	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005913	zone of bone organ	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0005944	axial skeleton plus cranial skeleton	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0005971	amniotic fold	Uberon	ONE	1	N		L	lifetime	agent			human amnion forms by cavitation; no folds
-UBERON:0005983	heart layer	Uberon	GROUP	~3	N		M	lifetime	agent			endocardium, myocardium, epicardium
-UBERON:0005985	coronary vessel	Uberon	TYPE		N		M	lifetime	agent			class of heart vessels
-UBERON:0006072	cervical region of vertebral column	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000238		EHDAA2 label 'cervical skeleton'
-UBERON:0006073	thoracic region of vertebral column	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0006074	lumbar region of vertebral column	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001037		EHDAA2 label 'lumbar skeleton'
-UBERON:0006075	sacral region of vertebral column	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001772		Cluster of sacral elements treated as one region; EHDAA2 label 'sacral skeleton'
-UBERON:0006076	caudal region of vertebral column	Uberon	ONE	1	N		H	lifetime	agent			coccyx
-UBERON:0006077	subdivision of vertebral column	Uberon	GROUP	5	N		M	lifetime	agent			cervical to caudal regions; trunk region overlaps
-UBERON:0006215	rhombic lip	Uberon	FIXED	2	N		L	lifetime	agent	EHDAA2 xref EHDAA2:0000231		paired cerebellar plates, joined across the roof; EHDAA2 label 'cerebellum primordium'
-UBERON:0006217	cloacal membrane	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000257		
-UBERON:0006222	future diencephalon	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000600		
-UBERON:0006235	foregut-midgut junction	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000569		EHDAA2 label 'foregut-midgut junction region'
-UBERON:0006238	future brain	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0006240	future forebrain	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000661		EHDAA2 label 'prosencephalon'
-UBERON:0006241	future spinal cord	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000674		
-UBERON:0006267	notochordal plate	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001278		
-UBERON:0006268	notochordal process	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001279		
-UBERON:0006273	otic pit	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001336		
-UBERON:0006524	alveolar system	Uberon	FIXED	2	N		M	lifetime	agent			one per lung
-UBERON:0006525	left lung alveolar system	Uberon	MEMBER	1	N		M	lifetime	agent			one specific member of the pair
-UBERON:0006526	right lung alveolar system	Uberon	MEMBER	1	N		M	lifetime	agent			one specific member of the pair
-UBERON:0006553	renal duct	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0006555	excretory tube	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0006562	pharynx	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0006595	presumptive endoderm	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0006598	presumptive structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0006601	presumptive ectoderm	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0006603	presumptive mesoderm	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0006871	embryonic footplate	Uberon	MEMBER	2	N		H	lifetime	agent			hindlimb autopod plate
-UBERON:0006872	handplate apical ectodermal ridge	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000729 re-judged		AER of a named limb plate, as limb-bud AERs (EHDAA2 said FIXED 2)
-UBERON:0006875	embryonic handplate	Uberon	MEMBER	2	N		H	lifetime	agent			forelimb autopod plate
-UBERON:0006876	vasculature of organ	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0006914	squamous epithelium	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0006965	vascular cord	Uberon	MANY		N		M	lifetime	agent			many angioblastic cords
-UBERON:0007005	cardiogenic splanchnic mesoderm	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000214		cardiogenic field continuous across midline; EHDAA2 label 'cardiogenic splanchnopleure'
-UBERON:0007010	cleaving embryo	Uberon	ONE	1	N		H	lifetime	agent			whole organism at cleavage stage
-UBERON:0007026	presumptive gut	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0007100	primary circulatory organ	Uberon	ONE	1	N		M	lifetime	agent			class, but in human only the heart
-UBERON:0007106	chorionic villus	Uberon	MANY		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004717		
-UBERON:0007108	vernix caseosa	Uberon	MANY		N		M	lifetime	agent			diffuse substance
-UBERON:0007122	pharyngeal pouch 1	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000016		EHDAA2 label '1st arch pouch endoderm'
-UBERON:0007123	pharyngeal pouch 2	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000058		EHDAA2 label '2nd arch pouch endoderm'
-UBERON:0007124	pharyngeal pouch 3	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000077		EHDAA2 label '3rd arch pouch endoderm'
-UBERON:0007125	pharyngeal pouch 4	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000091		EHDAA2 label '4th arch pharyngeal pouch endoderm'
-UBERON:0007126	pharyngeal pouch 5	Uberon	MEMBER	2	N		L	lifetime	agent			rudimentary or absent in human
-UBERON:0007127	pharyngeal pouch 6	Uberon	MEMBER	2	N		L	lifetime	agent			absent in human
-UBERON:0007135	neural keel	Uberon	ONE	1	N		L	lifetime	agent			teleost structure; not formed in human
-UBERON:0007237	1st arch mandibular component	Uberon	MEMBER	2	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000031		component of first arch, bilateral
-UBERON:0007238	1st arch maxillary component	Uberon	MEMBER	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000038		
-UBERON:0007277	presumptive hindbrain	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001630		EHDAA2 label 'rhombencephalon'
-UBERON:0007278	presumptive sinus venosus	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0007279	presumptive atrioventricular canal	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0007280	presumptive endocardium	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0007282	presumptive segmental plate	Uberon	FIXED	2	N		M	lifetime	agent			bilateral presomitic strips
-UBERON:0007284	presumptive neural plate	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0007285	presumptive paraxial mesoderm	Uberon	FIXED	2	N		L	lifetime	agent			fate-map region; may be one field
-UBERON:0007286	presumptive floor plate	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0007289	presumptive rhombomere 1	Uberon	MEMBER	1	N		M	lifetime	agent			presumptive member r1; may be bilateral
-UBERON:0007297	presumptive pronephric mesoderm	Uberon	FIXED	2	N		L	lifetime	agent			fate-map region
-UBERON:0007303	pharyngeal vasculature	Uberon	ONE	1	N		M	lifetime	agent			vessels of the pharynx as one cluster
-UBERON:0007376	outer epithelium	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0007383	enveloping layer of ectoderm	Uberon	ONE	1	N		L	lifetime	agent			teleost EVL; human analogue is periderm
-UBERON:0007499	epithelial sac	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003115 unclassified		
-UBERON:0007503	epithelial vesicle	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003119 unclassified		
-UBERON:0007524	dense mesenchyme tissue	Uberon	TYPE		N		M	lifetime	agent	EHDAA2 xref EHDAA2:0003146 unclassified		generic tissue kind
-UBERON:0007530	migrating mesenchyme population	Uberon	TYPE		N		M	lifetime	agent	EHDAA2 xref EHDAA2:0003152 unclassified		generic tissue kind
-UBERON:0007651	anatomical junction	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0007687	kidney field	Uberon	FIXED	2	N		L	lifetime	agent			one per side; vague early field
-UBERON:0007688	anlage	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003170 unclassified		
-UBERON:0007690	early pharyngeal endoderm	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001457		Continuous endodermal lining of all arches; EHDAA2 label 'early pharyngeal arch endoderm'
-UBERON:0007798	vascular system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004520		
-UBERON:0007800	proatlas	Uberon	MEMBER	1	N		L	lifetime	agent			vestigial in human; fused to occiput
-UBERON:0007811	craniocervical region	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0007844	cartilage element	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0008001	irregular bone	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0008231	dorsal thoracic segment of trunk	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0008425	mammary ridge	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0008814	pharyngeal arch system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000187		EHDAA2 label 'pharyngeal arch region'
-UBERON:0008835	hepatic diverticulum	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000740		
-UBERON:0008874	pulmonary acinus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0008896	post-hyoid pharyngeal arch	Uberon	GROUP	~8	N		M	lifetime	agent			arches 3,4,6 bilaterally; 5 rudimentary
-UBERON:0008946	lung parenchyma	Uberon	FIXED	2	N		M	lifetime	agent			one per lung
-UBERON:0008947	respiratory primordium	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004069		
-UBERON:0008987	renal parenchyma	Uberon	FIXED	2	N		M	lifetime	agent			one per kidney
-UBERON:0009117	indifferent gonad	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000716		
-UBERON:0009142	entire embryonic mesenchyme	Uberon	ONE	1	N		L	lifetime	agent	EHDAA2 xref EHDAA2:0001113 not used: scope mismatch		the totality as one cluster; EHDAA2 xref is generic mesenchyme (MANY)
-UBERON:0009145	pharyngeal region of foregut	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0009196	indifferent external genitalia	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004021		
-UBERON:0009201	nephric duct	Uberon	FIXED	2	N		M	lifetime	agent			pronephric and mesonephric duct are one duct in human
-UBERON:0009292	embryonic nasal process	Uberon	GROUP	~5	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000581		medial and lateral processes bilaterally plus intermaxillary process; EHDAA2 label 'nasal process group'
-UBERON:0009497	epithelium of foregut-midgut junction	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000573		EHDAA2 label 'foregut-midgut junction epithelium'
-UBERON:0009550	endoderm of foregut-midgut junction	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000572		EHDAA2 label 'foregut-midgut junction endoderm'
-UBERON:0009568	trunk region of vertebral column	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0009569	subdivision of trunk	Uberon	TYPE		N		M	lifetime	agent			thoracic, abdominal, pelvic and other subdivisions
-UBERON:0009580	diencephalon mantle layer	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000397		Layer of bilateral walls; treated as one tissue
-UBERON:0009581	midbrain mantle layer	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001172 re-judged		layer of the single midbrain (EHDAA2 said FIXED 2)
-UBERON:0009583	spinal cord mantle layer	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0009610	forebrain neural plate	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0009611	midbrain neural plate	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0009614	hindbrain neural plate	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0009616	presumptive midbrain	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000615		EHDAA2 label 'mesencephalon'
-UBERON:0009617	head paraxial mesoderm	Uberon	FIXED	2	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000736		Bilateral unsegmented head paraxial mesoderm; EHDAA2 label 'head paraxial mesenchyme'
-UBERON:0009618	trunk paraxial mesoderm	Uberon	FIXED	2	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0002094		Bilateral paraxial mesoderm columns; EHDAA2 label 'trunk and cervical paraxial mesoderm'
-UBERON:0009722	entire pharyngeal arch endoderm	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0004621		Continuous pharyngeal endoderm; could be arch group; EHDAA2 label 'pharyngeal arch endoderm'
-UBERON:0009742	proamniotic cavity	Uberon	ONE	1	N		L	lifetime	agent			mouse structure; human amniotic cavity forms directly
-UBERON:0009748	cephalic neural fold	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0009751	cardiac mesenchyme	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0004162		cluster of cardiac mesenchymes treated as one; EHDAA2 label 'heart mesenchyme'
-UBERON:0009854	digestive tract diverticulum	Uberon	TYPE		N		M	lifetime	agent			class of gut outgrowths (hepatic, respiratory, etc.)
-UBERON:0009856	sac	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0009871	nephrogenic zone	Uberon	FIXED	2	N		M	lifetime	agent			one per metanephros
-UBERON:0009881	anterior lateral plate mesoderm	Uberon	FIXED	2	N		M	lifetime	agent			bilateral; joins at cardiogenic area
-UBERON:0009911	lobule	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0009912	anatomical lobe	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0009955	neurogenic placode	Uberon	GROUP	~12	N		L	lifetime	agent			olfactory, otic, trigeminal, epibranchial pairs
-UBERON:0009993	primary chorionic villus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0009994	secondary chorionic villus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0009995	tertiary chorionic villus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0010000	multicellular anatomical structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0010092	future metencephalon	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000623		
-UBERON:0010096	future myelencephalon	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000640		
-UBERON:0010130	embryonic autopod plate	Uberon	GROUP	4	N		H	lifetime	agent			
-UBERON:0010131	conducting tissue of heart	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0004528		cardiac conducting tissue, one dispersed system per heart; EHDAA2 label 'conducting muscle tissue'
-UBERON:0010188	protuberance	Uberon	TYPE		N		H	lifetime	agent	EHDAA2 xref EHDAA2:0003250 unclassified		
-UBERON:0010260	umbilical blood vessel	Uberon	GROUP	4	N		M	lifetime	agent			2 arteries, 2 veins; right vein regresses
-UBERON:0010286	midbrain neural tube	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0010312	immature eye	Uberon	FIXED	2	N		H	lifetime	agent			
-UBERON:0010313	neural crest-derived structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0010314	structure with developmental contribution from neural crest	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0010316	germ layer / neural crest	Uberon	GROUP	4	N		M	lifetime	agent			three germ layers plus neural crest
-UBERON:0010323	cranial skeletal system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0010328	limb bud mesenchyme	Uberon	GROUP	4	N		H	lifetime	agent			
-UBERON:0010329	paired limb/fin bud mesenchyme	Uberon	GROUP	4	N		H	lifetime	agent			
-UBERON:0010355	ossification center	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0010356	primary ossification center	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0010357	secondary ossification center	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0010363	endochondral element	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0010368	pulmonary lobule	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0010369	secondary pulmonary lobule	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0010371	ecto-epithelium	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0010375	pancreas dorsal primordium	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001384		
-UBERON:0010376	pancreas ventral primordium	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001387		
-UBERON:0010377	mesenchyme from somatopleure	Uberon	MANY		N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001120		diffuse mesenchyme of body wall and limbs
-UBERON:0010744	sacral vertebra pre-cartilage condensation	Uberon	GROUP	5	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001774		EHDAA2 label 'sacral vertebral pre-cartilage condensation group'
-UBERON:0010745	sacral vertebra cartilage element	Uberon	GROUP	5	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001773		EHDAA2 label 'sacral vertebral cartilage condensation group'
-UBERON:0010912	subdivision of skeleton	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0010913	vertebral element	Uberon	GROUP	~33	Y		M	lifetime	agent			one per vertebra across its stages
-UBERON:0011050	thoracic vertebra 8	Uberon	MEMBER	1	N		H	lifetime	agent			
-UBERON:0011087	pharyngeal arch 7	Uberon	MEMBER	2	N		L	lifetime	agent			fish arch; absent in human
-UBERON:0011094	vertebra cartilage element	Uberon	GROUP	~33	Y		M	lifetime	agent			one per vertebra; coccygeal number varies
-UBERON:0011095	vertebra pre-cartilage condensation	Uberon	GROUP	~33	Y		M	lifetime	agent			one per vertebra; coccygeal number varies
-UBERON:0011137	axial skeletal system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0011138	postcranial axial skeletal system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0011143	upper urinary tract	Uberon	FIXED	2	N		M	lifetime	agent			one per side
-UBERON:0011159	primary subdivision of cranial skeletal system	Uberon	GROUP	~3	N		M	lifetime	agent			chondro-, splanchno-, dermatocranium
-UBERON:0011215	central nervous system cell part cluster	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0011216	organ system subdivision	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0011270	dorsal trunk	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0011300	gray matter of telencephalon	Uberon	TYPE		N		M	lifetime	agent			class of telencephalic grey matter regions
-UBERON:0011585	cell condensation	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0011638	pharyngeal arch 8	Uberon	MEMBER	2	N		L	lifetime	agent			fish arch; absent in human
-UBERON:0011676	subdivision of organism along main body axis	Uberon	TYPE		N		M	lifetime	agent			head, neck, trunk, tail subdivisions
-UBERON:0011677	trunk vertebra	Uberon	GROUP	~17	N		M	lifetime	agent			thoracic and lumbar; scope of trunk unclear
-UBERON:0011695	embryonic cardiovascular system	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000216		EHDAA2 label 'cardiovascular system'
-UBERON:0011814	non-neurogenic ectodermal placode	Uberon	TYPE		N		M	lifetime	agent			lens, mammary, hair, tooth placodes
-UBERON:0011820	atrioventricular region	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004149		
-UBERON:0011821	irregular connective tissue	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0011822	dense irregular connective tissue	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0011823	dense connective tissue	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0012274	columnar epithelium	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0012275	meso-epithelium	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0012292	embryonic cloacal fold	Uberon	FIXED	2	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004009		EHDAA2 label 'cloacal fold'
-UBERON:0012314	embryonic facial prominence	Uberon	GROUP	~9	N		M	lifetime	agent			frontonasal, maxillary, mandibular, nasal processes
-UBERON:0012361	internal anal region	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004588		
-UBERON:0012466	extraembryonic cavity	Uberon	GROUP	~4	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000472 re-judged		amniotic, chorionic, primary and secondary yolk sac cavities
-UBERON:0012467	enclosed anatomical space	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0012469	external anal region	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004589		
-UBERON:0012477	dorsal part of neck	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0013159	epithalamus mantle layer	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000449 re-judged		layer of the single epithalamus; matches its ventricular layer
-UBERON:0013160	epithalamus ventricular layer	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0000450		dorsal diencephalon, bilateral but continuous via roof
-UBERON:0013503	caudal vertebra cartilage element	Uberon	GROUP		Y		M	lifetime	agent	EHDAA2 xref EHDAA2:0000260		coccygeal vertebrae vary, about 3-5; EHDAA2 label 'coccygeal vertebral cartilage condensation group'
-UBERON:0013504	caudal vertebra pre-cartilage condensation	Uberon	GROUP		Y		M	lifetime	agent			coccygeal, 3-5
-UBERON:0013505	cervical vertebra cartilage element	Uberon	GROUP	7	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000240		EHDAA2 label 'cervical vertebral cartilage condensation group'
-UBERON:0013506	cervical vertebra pre-cartilage condensation	Uberon	GROUP	7	N		H	lifetime	agent			
-UBERON:0013507	thoracic vertebra cartilage element	Uberon	GROUP	12	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0002014		EHDAA2 label 'thoracic vertebral cartilage condensation group'
-UBERON:0013508	thoracic vertebra pre-cartilage condensation	Uberon	GROUP	12	N		H	lifetime	agent			
-UBERON:0013509	lumbar vertebra cartilage element	Uberon	GROUP	5	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0001038		EHDAA2 label 'lumbar vertebral cartilage condensation group'
-UBERON:0013510	lumbar vertebra pre-cartilage condensation	Uberon	GROUP	5	N		H	lifetime	agent			
-UBERON:0013515	subdivision of oviduct	Uberon	TYPE		N		M	lifetime	agent			uterus and uterine tubes
-UBERON:0013522	subdivision of tube	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0013701	main body axis	Uberon	ONE	1	N		M	lifetime	agent			abstract axis region of the whole body
-UBERON:0013702	body proper	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0013765	digestive system element	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0014371	future telencephalon	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0004424		
-UBERON:0014387	mesenchyme derived from neural crest	Uberon	MANY		N		H	lifetime	agent			
-UBERON:0014477	thoracic skeleton	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0002013		
-UBERON:0014903	primordial vasculature	Uberon	ONE	1	N		M	lifetime	agent			early vascular network as one cluster
-UBERON:0014940	cerebral cortex subventricular zone	Uberon	FIXED	2	N		M	lifetime	agent			one per hemisphere
-UBERON:0014950	layer of developing cerebral cortex	Uberon	GROUP	~12	N		M	lifetime	agent			about six layers per hemisphere
-UBERON:0015007	cervical vertebra endochondral element	Uberon	GROUP	7	N		H	lifetime	agent			
-UBERON:0015008	thoracic vertebra endochondral element	Uberon	GROUP	12	N		H	lifetime	agent			
-UBERON:0015009	lumbar vertebra endochondral element	Uberon	GROUP	5	N		H	lifetime	agent			
-UBERON:0015010	sacral vertebra endochondral element	Uberon	GROUP	5	N		H	lifetime	agent			
-UBERON:0015203	non-connected functional system	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0015204	glandular system	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0002223		Non-connected functional system, one per organism
-UBERON:0015212	lateral structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0015228	circulatory organ	Uberon	TYPE		N		M	lifetime	agent			class; heart and others
-UBERON:0015410	heart plus pericardium	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0015833	foregut epithelium	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0016505	Mullerian tubercle	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0016548	central nervous system gray matter layer	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0016566	pit	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0016879	future central nervous system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0016880	future nervous system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0016887	entire extraembryonic component	Uberon	ONE	1	N		H	lifetime	agent	EHDAA2 xref EHDAA2:0000003		EHDAA2 label 'human conceptus extraembryonic component'
-UBERON:0018142	caudal vertebra endochondral element	Uberon	GROUP		Y		M	lifetime	agent			coccygeal, 3-5
-UBERON:0018260	layer of muscle tissue	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0018674	heart vasculature	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0019264	gray matter of forebrain	Uberon	TYPE		N		M	lifetime	agent			class of forebrain grey matter regions
-UBERON:0022303	nervous system cell part layer	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0034705	developing neuroepithelium	Uberon	TYPE		N		M	lifetime	agent			generic tissue kind across CNS
-UBERON:0034706	proliferating neuroepithelium	Uberon	TYPE		N		M	lifetime	agent			generic tissue kind across CNS
-UBERON:0034707	differentiating neuroepithelium	Uberon	TYPE		N		M	lifetime	agent			generic tissue kind across CNS
-UBERON:0034708	cerebellum marginal layer	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001152		Cerebellar plates bilateral early; layer counted as one
-UBERON:0034709	hindbrain marginal layer	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0034710	spinal cord ventricular layer	Uberon	ONE	1	N		M	lifetime	agent	EHDAA2 xref EHDAA2:0001267 not used: scope mismatch		layer of whole spinal cord; EHDAA2 xref is the lateral-wall layer (counted 2)
-UBERON:0034711	cortical preplate	Uberon	FIXED	2	N		M	lifetime	agent			one per hemisphere
-UBERON:0034921	multi organ part structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0034923	disconnected anatomical group	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0034925	anatomical collection	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0034944	zone of organ	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0034969	epithelial layer of duct	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0035083	transverse process-bearing vertebra	Uberon	GROUP	~24	N		L	lifetime	agent			most presacral vertebrae; fish-derived concept
-UBERON:0035084	non-transverse process-bearing vertebra	Uberon	GROUP		Y		L	lifetime	agent			few or none in human
-UBERON:0035804	future mouth	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:0036066	inferior endocardial cushion	Uberon	MEMBER	1	N		H	lifetime	agent			one named member of the cushion set
-UBERON:0036067	superior endocardial cushion	Uberon	MEMBER	1	N		H	lifetime	agent			one named member of the cushion set
-UBERON:0036146	cardiopharyngeal field	Uberon	ONE	1	N		M	lifetime	agent			one continuous field across midline
-UBERON:0036215	anatomical surface region	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:0036225	respiratory system gland	Uberon	MANY		N		M	lifetime	agent			numerous submucosal glands
-UBERON:1100000	digestive tract junction	Uberon	TYPE		N		M	lifetime	agent			class of gut junctions
-UBERON:2000072	somite 1	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000073	somite 5	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000074	somite 26	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000156	somite 20	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000157	somite 30	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000725	somite 11	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000726	somite 14	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000727	somite 17	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000728	somite 2	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000730	somite 23	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000731	somite 27	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000732	somite 3	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000733	somite 7	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000829	sclerotome somite 11	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000830	sclerotome somite 14	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000831	sclerotome somite 17	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000832	sclerotome somite 2	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000833	sclerotome somite 22	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000834	sclerotome somite 25	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000835	sclerotome somite 28	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000836	sclerotome somite 30	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000837	sclerotome somite 6	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000839	sclerotome somite 9	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000851	somite 12	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000852	somite 15	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000853	somite 18	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000854	somite 21	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000855	somite 24	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000856	somite 28	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000857	somite 4	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000858	somite 8	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000952	sclerotome somite 1	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000953	sclerotome somite 12	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000954	sclerotome somite 15	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000955	sclerotome somite 18	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000956	sclerotome somite 20	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000958	sclerotome somite 23	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000959	sclerotome somite 26	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000960	sclerotome somite 29	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000961	sclerotome somite 4	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000962	sclerotome somite 7	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000974	somite 10	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000975	somite 13	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000976	somite 16	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000977	somite 19	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000978	somite 22	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000980	somite 25	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000981	somite 29	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000982	somite 6	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2000983	somite 9	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2001036	sclerotome somite 10	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2001037	sclerotome somite 13	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2001038	sclerotome somite 16	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2001039	sclerotome somite 19	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2001041	sclerotome somite 21	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2001042	sclerotome somite 24	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2001043	sclerotome somite 27	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2001044	sclerotome somite 3	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2001045	sclerotome somite 5	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2001046	sclerotome somite 8	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:2001129	pharyngeal pouches 2-6	Uberon	GROUP	~8	N		L	lifetime	agent			pouches 2-4 bilaterally; 5-6 rudimentary or absent
-UBERON:2001167	vertebral element 1	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2001168	vertebral element 2	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2001169	vertebral element 3	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2001170	vertebral element 4	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2001457	postcranial axial cartilage	Uberon	TYPE		N		M	lifetime	agent			class of vertebral and rib cartilages
-UBERON:2001582	non-Weberian precaudal vertebra	Uberon	GROUP	~29	Y		L	lifetime	agent			teleost concept; all precaudal in human
-UBERON:2001732	vertebral element 5	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2001980	vertebral element 6	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2001981	vertebral element 7	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2001982	vertebral element 8	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2002061	predorsal vertebra	Uberon	GROUP		Y		L	lifetime	agent			teleost concept; no human equivalent
-UBERON:2002149	vertebral element 9	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2002150	vertebral element 10	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2002151	vertebral element 11	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2002152	vertebral element 12	Uberon	MEMBER	1	N		M	lifetime	agent			ZFA-derived index; human correspondence by position
-UBERON:2007013	preplacodal ectoderm	Uberon	ONE	1	N		M	lifetime	agent			horseshoe-shaped field around neural plate
-UBERON:3000961	external integument structure	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:3010587	hyoid arch neural crest	Uberon	MANY		N		M	lifetime	agent			crest cell population of arch 2
-UBERON:4300105	caudal vertebra 1	Uberon	MEMBER	1	N		M	lifetime	agent			first coccygeal vertebra
-UBERON:4300223	precaudal vertebra	Uberon	GROUP	~29	Y		M	lifetime	agent			cervical to sacral vertebrae
-UBERON:4300224	precaudal vertebra endochondral element	Uberon	GROUP	~29	Y		M	lifetime	agent			cervical to sacral vertebrae
-UBERON:4300225	precaudal vertebra cartilage element	Uberon	GROUP	~29	Y		M	lifetime	agent			cervical to sacral vertebrae
-UBERON:4300226	forelimb bud mesenchyme	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:4300227	hindlimb bud mesenchyme	Uberon	MEMBER	2	N		H	lifetime	agent			
-UBERON:8450002	excretory system	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:8450003	embryonic craniocervical region	Uberon	ONE	1	N		H	lifetime	agent			
-UBERON:8600004	visceral muscle tissue	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:8600006	visceral striated muscle tissue	Uberon	TYPE		N		H	lifetime	agent			
-UBERON:8600017	bronchopulmonary segment	Uberon	GROUP	~20	Y		M	lifetime	agent			10 right, 8-10 left
-UBERON:8600027	chorionic stem villus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:8600028	chorionic mesenchymal villus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:8600029	chorionic immature intermediate villus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:8600030	chorionic terminal villus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:8600031	chorionic mature intermediate villus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:8600032	chorionic floating villus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:8600033	chorionic anchoring villus	Uberon	MANY		N		H	lifetime	agent			
-UBERON:8600038	placental disc	Uberon	ONE	1	N		H	lifetime	agent			
+id	label	source	category	n	variable	sided	confidence	curator	basis	votes	note
+UBERON:0000001	gross anatomical part	Uberon	TYPE		N		H	agent			
+UBERON:0000004	nose	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001274		
+UBERON:0000020	sense organ	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0001824 not used: scope mismatch		EHDAA2 xref is the whole sensory system; Uberon term is the generic organ class
+UBERON:0000025	tube	Uberon	TYPE		N		H	agent			
+UBERON:0000033	head	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0003106 unclassified		
+UBERON:0000055	vessel	Uberon	TYPE		N		H	agent			
+UBERON:0000058	duct	Uberon	TYPE		N		H	agent			
+UBERON:0000060	anatomical wall	Uberon	TYPE		N		H	agent			
+UBERON:0000061	anatomical structure	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003003 unclassified		
+UBERON:0000062	organ	Uberon	TYPE		N		H	agent			
+UBERON:0000063	organ subunit	Uberon	TYPE		N		H	agent			
+UBERON:0000064	organ part	Uberon	TYPE		N		H	agent			
+UBERON:0000073	regional part of nervous system	Uberon	TYPE		N		H	agent			
+UBERON:0000075	subdivision of skeletal system	Uberon	TYPE		N		H	agent			
+UBERON:0000076	external ectoderm	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001968		EHDAA2 label 'surface ectoderm'
+UBERON:0000080	mesonephros	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001130		
+UBERON:0000081	metanephros	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001137		
+UBERON:0000083	mesonephric tubule	Uberon	MANY		N		H	agent	EHDAA2 xref EHDAA2:0001134		EHDAA2 label 'mesonephros tubule'
+UBERON:0000084	ureteric bud	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0002140		
+UBERON:0000085	morula	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000005		EHDAA2 label 'morula (2-16 cells)'
+UBERON:0000087	inner cell mass	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000830		
+UBERON:0000095	cardiac neural crest	Uberon	MANY		N		M	agent			migratory crest cell population; as sibling crest terms
+UBERON:0000101	lobe of lung	Uberon	GROUP	5	N		H	agent			three right lobes and two left
+UBERON:0000116	lung saccule	Uberon	MANY		N		H	agent			
+UBERON:0000118	lung bud	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0004089		median respiratory diverticulum; bilateral if read as left/right buds
+UBERON:0000119	cell layer	Uberon	TYPE		N		H	agent			
+UBERON:0000153	anterior region of body	Uberon	ONE	1	N		M	agent			cranial half of body; abstract region
+UBERON:0000154	posterior region of body	Uberon	ONE	1	N		M	agent			caudal half of body; abstract region
+UBERON:0000158	membranous layer	Uberon	TYPE		N		H	agent			
+UBERON:0000161	orifice	Uberon	TYPE		N		H	agent			
+UBERON:0000162	cloaca	Uberon	ONE	1	N		M	agent			generic cloaca; in human only the embryonic cloaca
+UBERON:0000163	embryonic cloaca	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000256		EHDAA2 label 'cloaca'
+UBERON:0000164	primitive urogenital sinus	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004060		EHDAA2 label 'urogenital sinus'
+UBERON:0000165	mouth	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001326		EHDAA2 oral region is embryonic; Uberon persists; count unchanged
+UBERON:0000166	oral opening	Uberon	ONE	1	N		H	agent			
+UBERON:0000171	respiration organ	Uberon	TYPE		N		M	agent			organ class; in human instances are the two lungs
+UBERON:0000203	pallium	Uberon	FIXED	2	N		M	agent			dorsal telencephalon of each hemisphere
+UBERON:0000301	amniotic cavity	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000119		
+UBERON:0000305	amnion	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000116		
+UBERON:0000307	blastula	Uberon	ONE	1	N		H	agent			whole organism at blastula stage
+UBERON:0000323	late embryo	Uberon	ONE	1	N		H	agent			whole organism at late embryo stage
+UBERON:0000353	parenchyma	Uberon	TYPE		N		H	agent			
+UBERON:0000358	blastocyst	Uberon	ONE	1	N		H	agent			
+UBERON:0000383	musculature of body	Uberon	ONE	1	N		H	agent			
+UBERON:0000456	secretion of exocrine gland	Uberon	TYPE		N		H	agent			
+UBERON:0000463	organism substance	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003004 unclassified		
+UBERON:0000464	anatomical space	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003005 unclassified		
+UBERON:0000465	material anatomical entity	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003006 unclassified		
+UBERON:0000466	immaterial anatomical entity	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003007 unclassified		
+UBERON:0000467	anatomical system	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003011 unclassified		
+UBERON:0000468	multicellular organism	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0003103,EHDAA2:0003191 ambiguous		the idealised organism itself
+UBERON:0000474	female reproductive system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000506		
+UBERON:0000475	organism subdivision	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003032 unclassified		
+UBERON:0000477	anatomical cluster	Uberon	TYPE		N		H	agent			
+UBERON:0000478	extraembryonic structure	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003042 unclassified		
+UBERON:0000479	tissue	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003043 unclassified		
+UBERON:0000481	multi-tissue structure	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003055 unclassified		
+UBERON:0000483	epithelium	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003066 unclassified		
+UBERON:0000485	simple columnar epithelium	Uberon	TYPE		N		H	agent			
+UBERON:0000487	simple squamous epithelium	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003070 unclassified		
+UBERON:0000489	cavitated compound organ	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003072 unclassified		
+UBERON:0000490	unilaminar epithelium	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003073 unclassified		
+UBERON:0000915	thoracic segment of trunk	Uberon	ONE	1	N		H	agent			
+UBERON:0000916	abdomen	Uberon	ONE	1	N		H	agent			
+UBERON:0000922	embryo	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000002		EHDAA2 label 'human embryo'
+UBERON:0000923	germ layer	Uberon	GROUP	3	N		H	agent			ectoderm, mesoderm, endoderm
+UBERON:0000924	ectoderm	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000428		
+UBERON:0000925	endoderm	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000436		
+UBERON:0000926	mesoderm	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001128		
+UBERON:0000930	stomodeum	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001929		EHDAA2 label 'stomatodaeum'
+UBERON:0000931	proctodeum	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000121		EHDAA2 label 'anal pit'
+UBERON:0000948	heart	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000738		
+UBERON:0000949	endocrine system	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0002224		system-level aggregate of many glands; EHDAA2 label 'endocrine glandular system'
+UBERON:0000955	brain	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000183		
+UBERON:0000956	cerebral cortex	Uberon	FIXED	2	N		M	agent	EHDAA2 xref EHDAA2:0000234		EHDAA2 term is future cortex; Uberon persists to adult; count unchanged
+UBERON:0000957	lamina	Uberon	TYPE		N		H	agent			
+UBERON:0000974	neck	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0003108 unclassified		
+UBERON:0000990	reproductive system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001603		
+UBERON:0000991	gonad	Uberon	FIXED	2	N		H	agent			
+UBERON:0000995	uterus	Uberon	ONE	1	N		M	agent			female only; one per female organism
+UBERON:0001004	respiratory system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001604		
+UBERON:0001007	digestive system	Uberon	ONE	1	N		H	agent			
+UBERON:0001008	renal system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001601		EHDAA2 label 'urinary system'
+UBERON:0001009	circulatory system	Uberon	ONE	1	N		H	agent			
+UBERON:0001013	adipose tissue	Uberon	MANY		N		M	agent	EHDAA2 xref EHDAA2:0003120 unclassified		tissue spread through many depots
+UBERON:0001015	musculature	Uberon	TYPE		N		M	agent			generic musculature; subclasses by region
+UBERON:0001016	nervous system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001246		
+UBERON:0001017	central nervous system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000225		
+UBERON:0001032	sensory system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0003094 unclassified		
+UBERON:0001041	foregut	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000557		EHDAA2 label 'foregut region'
+UBERON:0001042	chordate pharynx	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001458		EHDAA2 label 'pharynx'
+UBERON:0001045	midgut	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001185		EHDAA2 label 'midgut region'
+UBERON:0001046	hindgut	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000779		EHDAA2 label 'hindgut region'
+UBERON:0001048	primordium	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003171 unclassified		
+UBERON:0001049	neural tube	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001254		EHDAA2 term ends CS12, Uberon persists; count unchanged
+UBERON:0001062	anatomical entity	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0002229 unclassified		
+UBERON:0001092	vertebral bone 1	Uberon	MEMBER	1	N		H	agent			atlas (C1)
+UBERON:0001093	vertebral bone 2	Uberon	MEMBER	1	N		H	agent			axis (C2)
+UBERON:0001094	sacral vertebra	Uberon	GROUP	5	N		H	agent			S1-S5, fuse into sacrum
+UBERON:0001095	caudal vertebra	Uberon	GROUP		Y		M	agent			coccygeal vertebrae, 3-5 in human
+UBERON:0001130	vertebral column	Uberon	ONE	1	N		H	agent			
+UBERON:0001133	cardiac muscle tissue	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0003142 unclassified		one tissue of a single heart
+UBERON:0001137	dorsum	Uberon	ONE	1	N		H	agent			
+UBERON:0001225	cortex of kidney	Uberon	FIXED	2	N		H	agent			one per kidney
+UBERON:0001348	brown adipose tissue	Uberon	MANY		N		M	agent			several depots; diffuse tissue
+UBERON:0001353	anal region	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000122		
+UBERON:0001434	skeletal system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0003168 unclassified		
+UBERON:0001444	subdivision of head	Uberon	TYPE		N		H	agent			
+UBERON:0001456	face	Uberon	ONE	1	N		H	agent			
+UBERON:0001474	bone element	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003082 unclassified		
+UBERON:0001555	digestive tract	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000726 not used: scope mismatch		whole alimentary tube; EHDAA2 xref is the generic gut-region group
+UBERON:0001637	artery	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003253 unclassified		
+UBERON:0001638	vein	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003254 unclassified		
+UBERON:0001690	ear	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0000423		
+UBERON:0001851	cortex	Uberon	TYPE		N		H	agent			
+UBERON:0001869	cerebral hemisphere	Uberon	FIXED	2	N		H	agent			
+UBERON:0001890	forebrain	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000556		
+UBERON:0001891	midbrain	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001162		
+UBERON:0001892	rhombomere	Uberon	GROUP	8	N		M	agent			r1-r8; seven or eight by scheme
+UBERON:0001893	telencephalon	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001982		
+UBERON:0001894	diencephalon	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000385		
+UBERON:0001895	metencephalon	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001149		
+UBERON:0001896	medulla oblongata	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001088		
+UBERON:0001897	dorsal plus ventral thalamus	Uberon	FIXED	2	N		H	agent			
+UBERON:0001899	epithalamus	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0000448		dorsal diencephalic region spanning midline
+UBERON:0001948	regional part of spinal cord	Uberon	TYPE		N		H	agent			
+UBERON:0001981	blood vessel	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003252 unclassified		
+UBERON:0001987	placenta	Uberon	ONE	1	N		H	agent			
+UBERON:0002020	gray matter	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003136 unclassified		
+UBERON:0002028	hindbrain	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000746		
+UBERON:0002036	striated muscle tissue	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003140 unclassified		
+UBERON:0002037	cerebellum	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000232		
+UBERON:0002048	lung	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001042 not used: scope mismatch		one lung, left/right subclasses; EHDAA2 xref is the two-lung system
+UBERON:0002049	vasculature	Uberon	TYPE		N		H	agent			
+UBERON:0002050	embryonic structure	Uberon	TYPE		N		H	agent			
+UBERON:0002061	truncus arteriosus	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004143		
+UBERON:0002062	endocardial cushion	Uberon	GROUP	~8	N		M	agent	EHDAA2 xref EHDAA2:0000434,EHDAA2:0004028 ambiguous		4 AV plus ~4 outflow-tract cushions; two EHDAA2 xrefs
+UBERON:0002063	sinus venosus	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001839		
+UBERON:0002066	umbilical vein	Uberon	FIXED	2	N		H	agent			left and right; right regresses early
+UBERON:0002075	viscus	Uberon	TYPE		N		H	agent			
+UBERON:0002083	ductus venosus	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000422		
+UBERON:0002085	interatrial septum	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000838		
+UBERON:0002087	atrioventricular canal	Uberon	ONE	1	N		H	agent			
+UBERON:0002090	postcranial axial skeleton	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000161		EHDAA2 axial skeleton may include skull; count unchanged
+UBERON:0002099	cardiac septum	Uberon	GROUP	~4	N		L	agent			atrial, ventricular, AV and outflow septa; or TYPE
+UBERON:0002100	trunk	Uberon	ONE	1	N		H	agent			
+UBERON:0002105	vestibulo-auditory system	Uberon	ONE	1	N		M	agent			one system spanning both ears
+UBERON:0002113	kidney	Uberon	GROUP	6	N		L	agent			pro-, meso-, metanephros x2 are its subclasses; adult kidney FIXED 2; earlier Uberon pass said FIXED 2
+UBERON:0002120	pronephros	Uberon	FIXED	2	N		M	agent	EHDAA2 xref EHDAA2:0001570		Vestigial in human; bilateral
+UBERON:0002165	endocardium	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004153		
+UBERON:0002167	right lung	Uberon	MEMBER	1	N		H	agent	EHDAA2 xref EHDAA2:0001730 re-judged		one named member of the lung pair (EHDAA2 said ONE)
+UBERON:0002168	left lung	Uberon	MEMBER	1	N		H	agent	EHDAA2 xref EHDAA2:0000943		
+UBERON:0002199	integument	Uberon	ONE	1	N		H	agent			
+UBERON:0002201	vasculature of trunk	Uberon	ONE	1	N		M	agent			vasculature of a region as one cluster
+UBERON:0002204	musculoskeletal system	Uberon	ONE	1	N		H	agent			
+UBERON:0002240	spinal cord	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001255		
+UBERON:0002241	chondrocranium	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000243		
+UBERON:0002268	olfactory organ	Uberon	ONE	1	N		M	agent			in human the nose; one per organism
+UBERON:0002298	brainstem	Uberon	ONE	1	N		H	agent			
+UBERON:0002299	alveolus of lung	Uberon	MANY		N		H	agent			
+UBERON:0002328	notochord	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001277		
+UBERON:0002329	somite	Uberon	GROUP	~84	Y		M	agent	EHDAA2 xref EHDAA2:0003436 unclassified		42-44 pairs, both sides counted
+UBERON:0002342	neural crest	Uberon	MANY		N		M	agent	EHDAA2 xref EHDAA2:0004419		neural crest as a cell population
+UBERON:0002346	neuroectoderm	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001248		EHDAA2 label 'neural ectoderm'
+UBERON:0002347	thoracic vertebra	Uberon	GROUP	12	N		H	agent			
+UBERON:0002349	myocardium	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004150		EHDAA2 label 'heart muscle'
+UBERON:0002350	conducting system of heart	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004185		EHDAA2 label 'heart muscle conducting system'
+UBERON:0002355	pelvic region of trunk	Uberon	ONE	1	N		H	agent			
+UBERON:0002384	connective tissue	Uberon	TYPE		N		H	agent			
+UBERON:0002385	muscle tissue	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003122 unclassified		
+UBERON:0002405	immune system	Uberon	ONE	1	N		M	agent			non-connected system, one per organism
+UBERON:0002412	vertebra	Uberon	GROUP	~33	Y		M	agent			coccygeal number varies
+UBERON:0002413	cervical vertebra	Uberon	GROUP	7	N		H	agent			
+UBERON:0002414	lumbar vertebra	Uberon	GROUP	5	N		H	agent			
+UBERON:0002416	integumental system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000836		
+UBERON:0002417	abdominal segment of trunk	Uberon	ONE	1	N		H	agent			
+UBERON:0002513	endochondral bone	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003083 unclassified		
+UBERON:0002523	tunica intima	Uberon	TYPE		N		M	agent			layer of every vessel; endocardium is a subclass
+UBERON:0002530	gland	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003096 unclassified		
+UBERON:0002532	epiblast (generic)	Uberon	ONE	1	N		H	agent			
+UBERON:0002539	pharyngeal arch	Uberon	GROUP	~10	N		M	agent			arches 1,2,3,4,6 bilaterally; 5 rudimentary
+UBERON:0002546	cranial placode	Uberon	GROUP	~15	N		M	agent			olfactory, lens, otic, trigeminal, epibranchial pairs, adenohypophyseal
+UBERON:0002553	anatomical cavity	Uberon	TYPE		N		H	agent			
+UBERON:0002616	regional part of brain	Uberon	TYPE		N		H	agent			
+UBERON:0003037	septum	Uberon	TYPE		N		H	agent			
+UBERON:0003050	olfactory placode	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001232		EHDAA2 label 'nasal placode'
+UBERON:0003054	roof plate	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001270		EHDAA2 xref is spinal cord roof plate only; Uberon whole tube; count unchanged
+UBERON:0003055	periderm	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001846		EHDAA2 label 'skin periderm'
+UBERON:0003056	pre-chordal neural plate	Uberon	ONE	1	N		H	agent			
+UBERON:0003057	chordal neural plate	Uberon	ONE	1	N		H	agent			
+UBERON:0003059	presomitic mesoderm	Uberon	FIXED	2	N		M	agent			bilateral unsegmented paraxial strips
+UBERON:0003060	pronephric duct	Uberon	FIXED	2	N		H	agent			
+UBERON:0003064	intermediate mesoderm	Uberon	FIXED	2	N		H	agent			
+UBERON:0003066	pharyngeal arch 2	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000050		EHDAA2 label '2nd arch'
+UBERON:0003067	dorsolateral placode	Uberon	FIXED	2	N		M	agent			in human only the otic placodes (no lateral line)
+UBERON:0003068	axial mesoderm	Uberon	ONE	1	N		H	agent			
+UBERON:0003069	otic placode	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001339		
+UBERON:0003071	eye primordium	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0004431		EHDAA2 label 'optic primordium'
+UBERON:0003072	optic cup	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001303		
+UBERON:0003073	lens placode	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0000982		
+UBERON:0003074	mesonephric duct	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001243		EHDAA2 label 'nephric duct'
+UBERON:0003075	neural plate	Uberon	ONE	1	N		H	agent			
+UBERON:0003076	posterior neural tube	Uberon	ONE	1	N		H	agent			
+UBERON:0003077	paraxial mesoderm	Uberon	FIXED	2	N		H	agent			
+UBERON:0003079	floor plate	Uberon	ONE	1	N		H	agent			
+UBERON:0003080	anterior neural tube	Uberon	ONE	1	N		H	agent			
+UBERON:0003081	lateral plate mesoderm	Uberon	FIXED	2	N		M	agent	EHDAA2 xref EHDAA2:0000919		bilateral sheets, joined cranially at cardiogenic area
+UBERON:0003084	heart primordium	Uberon	ONE	1	N		M	agent			bilateral fields fuse into one crescent
+UBERON:0003089	sclerotome	Uberon	GROUP	~84	Y		M	agent	EHDAA2 xref EHDAA2:0003439 unclassified		one per somite per side
+UBERON:0003091	thyroid primordium	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0002033		
+UBERON:0003099	cranial neural crest	Uberon	MANY		N		M	agent	EHDAA2 xref EHDAA2:0004420		Neural crest cell population in several streams; EHDAA2 label 'head neural crest'
+UBERON:0003100	female organism	Uberon	ONE	1	N		M	agent			the idealised organism if female
+UBERON:0003102	surface structure	Uberon	TYPE		N		H	agent			
+UBERON:0003103	compound organ	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003024 unclassified		
+UBERON:0003104	mesenchyme	Uberon	MANY		N		H	agent	EHDAA2 xref EHDAA2:0003145 unclassified		
+UBERON:0003114	pharyngeal arch 3	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000069		EHDAA2 label '3rd arch'
+UBERON:0003115	pharyngeal arch 4	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000086		EHDAA2 label '4th arch'
+UBERON:0003116	pharyngeal arch 5	Uberon	MEMBER	2	N		L	agent			transient or absent in human
+UBERON:0003117	pharyngeal arch 6	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0004075		EHDAA2 label '6th arch'
+UBERON:0003118	pharyngeal arch artery 1	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000007		EHDAA2 label '1st arch artery'
+UBERON:0003119	pharyngeal arch artery 2	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000051		EHDAA2 label '2nd arch artery'
+UBERON:0003120	pharyngeal arch artery 3	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000070		EHDAA2 label '3rd arch artery'
+UBERON:0003121	pharyngeal arch artery 4	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000087 not used: scope mismatch		Uberon term is bilateral; EHDAA2 xref is the left artery only
+UBERON:0003122	pharyngeal arch artery 5	Uberon	MEMBER	2	N		L	agent			rudimentary or absent in human
+UBERON:0003123	pharyngeal arch artery 6	Uberon	MEMBER	2	N		M	agent	EHDAA2 xref EHDAA2:0000102 not used: scope mismatch		Uberon term is bilateral; EHDAA2 xref is the left artery only
+UBERON:0003124	chorion membrane	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000245		EHDAA2 label 'chorion'
+UBERON:0003133	reproductive organ	Uberon	TYPE		N		H	agent			
+UBERON:0003215	alveolus	Uberon	TYPE		N		M	agent			lung, dental and glandular alveoli
+UBERON:0003220	metanephric mesenchyme	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0004062		
+UBERON:0003258	endoderm of foregut	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004568		EHDAA2 xref is early foregut endoderm; count unchanged
+UBERON:0003295	pharyngeal gland	Uberon	MANY		N		M	agent	EHDAA2 xref EHDAA2:0001461		Numerous small pharyngeal mucous glands; EHDAA2 label 'pharynx gland'
+UBERON:0003306	floor plate of neural tube	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001256		EHDAA2 xref is spinal cord floor plate only; Uberon whole tube; count unchanged
+UBERON:0003307	floor plate of midbrain	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001164		EHDAA2 label 'midbrain floor plate'
+UBERON:0003308	floor plate of telencephalon	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001983		EHDAA2 label 'telencephalon floor plate'
+UBERON:0003309	floor plate of diencephalon	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000388		EHDAA2 label 'diencephalon floor plate'
+UBERON:0003310	floor plate of metencephalon	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001158		EHDAA2 label 'pons floor plate'
+UBERON:0003311	floor plate of medulla oblongata	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001097		EHDAA2 label 'medulla oblongata floor plate'
+UBERON:0003351	pharyngeal epithelium	Uberon	ONE	1	N		H	agent			
+UBERON:0003371	pelvic appendage bud ectoderm	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0001034		EHDAA2 label 'lower limb bud ectoderm'
+UBERON:0003372	pectoral appendage bud ectoderm	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0002134		EHDAA2 label 'upper limb bud ectoderm'
+UBERON:0003373	ectoderm of footplate	Uberon	MEMBER	2	N		M	agent			ectoderm of the hindlimb autopod plate, each side
+UBERON:0003408	gland of digestive tract	Uberon	TYPE		N		H	agent			
+UBERON:0003412	pelvic appendage bud mesenchyme	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0001035		EHDAA2 label 'lower limb bud mesenchyme'
+UBERON:0003413	pectoral appendage bud mesenchyme	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0002135		EHDAA2 label 'upper limb bud mesenchyme'
+UBERON:0003458	neck bone	Uberon	TYPE		N		M	agent			cervical vertebrae, hyoid and others
+UBERON:0003463	trunk bone	Uberon	TYPE		N		H	agent			
+UBERON:0003469	respiratory system artery	Uberon	TYPE		N		H	agent			
+UBERON:0003498	heart blood vessel	Uberon	TYPE		N		H	agent			
+UBERON:0003504	respiratory system blood vessel	Uberon	TYPE		N		H	agent			
+UBERON:0003509	arterial blood vessel	Uberon	TYPE		N		H	agent			
+UBERON:0003513	trunk blood vessel	Uberon	TYPE		N		H	agent			
+UBERON:0003528	brain gray matter	Uberon	TYPE		N		M	agent			class of brain grey matter regions
+UBERON:0003601	neck cartilage	Uberon	TYPE		N		H	agent			
+UBERON:0003643	respiratory system arterial blood vessel	Uberon	TYPE		N		H	agent			
+UBERON:0003827	thoracic segment bone	Uberon	TYPE		N		H	agent			
+UBERON:0003828	abdominal segment bone	Uberon	TYPE		N		H	agent			
+UBERON:0003834	thoracic segment blood vessel	Uberon	TYPE		N		H	agent			
+UBERON:0003849	mesencephalic neural crest	Uberon	MANY		N		M	agent	EHDAA2 xref EHDAA2:0001101		Migratory neural crest cell population, bilateral streams
+UBERON:0003850	telencephalon neural crest	Uberon	MANY		N		L	agent			forebrain crest population; existence in human debated
+UBERON:0003851	diencephalon neural crest	Uberon	MANY		N		M	agent	EHDAA2 xref EHDAA2:0000603 re-judged		crest cell population, as sibling crest terms (EHDAA2 said FIXED 2)
+UBERON:0003852	rhombencephalon neural crest	Uberon	MANY		N		H	agent	EHDAA2 xref EHDAA2:0001628		EHDAA2 label 'rhombencephalic neural crest'
+UBERON:0003853	spinal cord neural crest	Uberon	MANY		N		M	agent			trunk crest cell population
+UBERON:0003854	spinal cord neural plate	Uberon	ONE	1	N		H	agent			
+UBERON:0003890	Mullerian duct	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0004048		EHDAA2 label 'early paramesonephric duct'
+UBERON:0003894	liver primordium	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000744		EHDAA2 label 'hepatic plate'
+UBERON:0003907	left atrioventricular canal	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000935		
+UBERON:0003908	right atrioventricular canal	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001719		
+UBERON:0003914	epithelial tube	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003114 unclassified		
+UBERON:0003918	kidney mesenchyme	Uberon	TYPE		N		M	agent			generic over pro-, meso-, metanephric mesenchyme; earlier Uberon pass said FIXED 2
+UBERON:0003920	venous blood vessel	Uberon	TYPE		N		H	agent			
+UBERON:0003921	pancreas primordium	Uberon	GROUP	2	N		L	agent	EHDAA2 xref EHDAA2:0001382 re-judged		dorsal and ventral primordia are its subclasses in the network
+UBERON:0003929	digestive tract epithelium	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004567		EHDAA2 label 'gut epithelium'
+UBERON:0004008	cerebellar plate	Uberon	FIXED	2	N		L	agent	EHDAA2 xref EHDAA2:0004401 not used: scope mismatch		paired alar plates of r1; EHDAA2 xref is the cerebellum roof plate
+UBERON:0004022	germinal neuroepithelium	Uberon	ONE	1	N		M	agent			proliferative layer of the neural tube
+UBERON:0004023	ganglionic eminence	Uberon	FIXED	2	N		M	agent			per hemisphere; MGE/LGE/CGE would give 6
+UBERON:0004027	chorionic plate	Uberon	ONE	1	N		H	agent			
+UBERON:0004035	cortical subplate	Uberon	FIXED	2	N		M	agent			one per hemisphere
+UBERON:0004040	cortical intermediate zone	Uberon	FIXED	2	N		M	agent			one per hemisphere
+UBERON:0004060	neural tube ventricular layer	Uberon	ONE	1	N		H	agent			
+UBERON:0004061	neural tube mantle layer	Uberon	ONE	1	N		H	agent			
+UBERON:0004062	neural tube marginal layer	Uberon	ONE	1	N		H	agent			
+UBERON:0004066	frontonasal prominence	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000578		EHDAA2 label 'frontonasal process'
+UBERON:0004111	anatomical conduit	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003080 unclassified		
+UBERON:0004117	pharyngeal pouch	Uberon	GROUP	~8	N		M	agent			pouches 1-4 bilaterally; 5 rudimentary
+UBERON:0004119	endoderm-derived structure	Uberon	TYPE		N		H	agent			
+UBERON:0004120	mesoderm-derived structure	Uberon	TYPE		N		H	agent			
+UBERON:0004121	ectoderm-derived structure	Uberon	TYPE		N		H	agent			
+UBERON:0004122	genitourinary system	Uberon	ONE	1	N		H	agent			
+UBERON:0004128	optic vesicle	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001320		
+UBERON:0004139	cardiogenic plate	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0000215		cardiac crescent continuous across midline; EHDAA2 label 'myocardial plate'
+UBERON:0004140	primary heart field	Uberon	ONE	1	N		M	agent			cardiac crescent continuous across midline
+UBERON:0004141	heart tube	Uberon	ONE	1	N		H	agent			
+UBERON:0004145	outflow tract	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001351		EHDAA2 label 'heart outflow'
+UBERON:0004151	cardiac chamber	Uberon	GROUP	~4	N		M	agent			four definitive; embryonic chambers also count
+UBERON:0004154	atrial septum primum	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001825		EHDAA2 label 'interatrial septum primum'
+UBERON:0004155	atrial septum secundum	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001827		EHDAA2 label 'interatrial septum secundum'
+UBERON:0004161	septum transversum	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001829		
+UBERON:0004175	internal genitalia	Uberon	ONE	1	N		M	agent			collection of internal organs
+UBERON:0004176	external genitalia	Uberon	ONE	1	N		M	agent			collection of external genital organs as one
+UBERON:0004185	endodermal part of digestive tract	Uberon	TYPE		N		M	agent			class of endodermal gut subdivisions
+UBERON:0004247	bone of dorsum	Uberon	TYPE		N		H	agent			
+UBERON:0004288	skeleton	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001843		
+UBERON:0004291	heart rudiment	Uberon	ONE	1	N		H	agent			
+UBERON:0004340	allantois	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001504		EHDAA2 label 'allantoic diverticulum'
+UBERON:0004341	primitive streak	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001525		
+UBERON:0004347	limb bud	Uberon	GROUP	4	N		H	agent			
+UBERON:0004356	apical ectodermal ridge	Uberon	GROUP	4	N		H	agent			one per limb bud
+UBERON:0004357	paired limb/fin bud	Uberon	GROUP	4	N		H	agent			
+UBERON:0004362	pharyngeal arch 1	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000006		EHDAA2 label '1st arch'
+UBERON:0004363	pharyngeal arch artery	Uberon	GROUP	10	N		M	agent	EHDAA2 xref EHDAA2:0000186		five pairs of arch arteries; not all coexist; EHDAA2 label 'aortic arch arteries'
+UBERON:0004451	trunk or cervical vertebra	Uberon	GROUP	24	N		H	agent			7 cervical, 12 thoracic, 5 lumbar
+UBERON:0004456	entire sense organ system	Uberon	ONE	1	N		H	agent			
+UBERON:0004493	cardiac muscle tissue of myocardium	Uberon	ONE	1	N		H	agent			
+UBERON:0004535	cardiovascular system	Uberon	ONE	1	N		H	agent			
+UBERON:0004537	blood vasculature	Uberon	ONE	1	N		H	agent			
+UBERON:0004571	systemic arterial system	Uberon	ONE	1	N		H	agent			
+UBERON:0004572	arterial system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000143		
+UBERON:0004573	systemic artery	Uberon	TYPE		N		H	agent			
+UBERON:0004582	venous system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0002171		
+UBERON:0004612	mammalian cervical vertebra 3	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004613	mammalian cervical vertebra 4	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004614	mammalian cervical vertebra 5	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004615	mammalian cervical vertebra 6	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004616	mammalian cervical vertebra 7	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004617	lumbar vertebra 1	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004618	lumbar vertebra 2	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004619	lumbar vertebra 3	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004620	lumbar vertebra 4	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004621	lumbar vertebra 5	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004622	sacral vertebra 1	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004623	sacral vertebra 2	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004624	sacral vertebra 3	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004625	sacral vertebra 4	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004626	thoracic vertebra 1	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004627	thoracic vertebra 2	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004628	thoracic vertebra 3	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004629	thoracic vertebra 4	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004630	thoracic vertebra 5	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004631	thoracic vertebra 6	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004632	thoracic vertebra 7	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004633	thoracic vertebra 9	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004634	thoracic vertebra 10	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004635	thoracic vertebra 11	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004636	thoracic vertebra 12	Uberon	MEMBER	1	N		H	agent			
+UBERON:0004706	bulbus cordis	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000197 not used: scope mismatch		whole bulbus cordis; EHDAA2 xref is only its endocardium
+UBERON:0004716	conceptus	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000001,EHDAA2:0003235 ambiguous		embryo plus extraembryonic parts
+UBERON:0004731	neuromere	Uberon	GROUP	~16	N		L	agent			count depends on prosomere/rhombomere scheme
+UBERON:0004732	segmental subdivision of nervous system	Uberon	TYPE		N		M	agent			generic over neuromeres and brain segments
+UBERON:0004733	segmental subdivision of hindbrain	Uberon	TYPE		N		L	agent			heterogeneous: met-/myelencephalon and rhombomeres
+UBERON:0004734	gastrula	Uberon	ONE	1	N		H	agent			whole organism at gastrula stage
+UBERON:0004754	foramen ovale of heart	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004142		
+UBERON:0004765	skeletal element	Uberon	TYPE		N		H	agent			
+UBERON:0004807	respiratory system epithelium	Uberon	ONE	1	N		M	agent			continuous lining of respiratory tract
+UBERON:0004819	kidney epithelium	Uberon	TYPE		N		M	agent			class of epithelia of the several kidneys; earlier Uberon pass said FIXED 2
+UBERON:0004861	right lung alveolus	Uberon	MANY		N		H	agent			
+UBERON:0004862	left lung alveolus	Uberon	MANY		N		H	agent			
+UBERON:0004872	splanchnic layer of lateral plate mesoderm	Uberon	FIXED	2	N		M	agent			as lateral plate mesoderm, bilateral
+UBERON:0004874	somatopleure	Uberon	FIXED	2	N		M	agent	EHDAA2 xref EHDAA2:0001847		left and right somatopleure; joined ventrally later
+UBERON:0004875	nephrogenic cord	Uberon	FIXED	2	N		H	agent			
+UBERON:0004876	urogenital fold	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0004022		
+UBERON:0004880	chordamesoderm	Uberon	ONE	1	N		H	agent			
+UBERON:0004921	subdivision of digestive tract	Uberon	TYPE		N		H	agent			
+UBERON:0004923	organ component layer	Uberon	TYPE		N		H	agent			
+UBERON:0005061	neural groove	Uberon	ONE	1	N		H	agent			
+UBERON:0005062	neural fold	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001249		
+UBERON:0005068	neural rod	Uberon	ONE	1	N		L	agent			teleost structure; not formed in human
+UBERON:0005080	metanephric ureteric bud	Uberon	FIXED	2	N		H	agent			
+UBERON:0005081	ureter ureteric bud	Uberon	FIXED	2	N		M	agent			ureteric bud stalk of each side
+UBERON:0005085	ectodermal placode	Uberon	TYPE		N		M	agent			cranial, mammary, hair and tooth placodes
+UBERON:0005095	kidney rudiment	Uberon	GROUP	6	N		L	agent			as kidney: developing pro-, meso-, metanephros x2; earlier Uberon pass said FIXED 2
+UBERON:0005103	mesonephric epithelium	Uberon	FIXED	2	N		H	agent			one per mesonephros
+UBERON:0005107	metanephric cap	Uberon	MANY		N		M	agent			one cap per ureteric tip; many
+UBERON:0005153	epithelial bud	Uberon	TYPE		N		H	agent			
+UBERON:0005156	reproductive structure	Uberon	TYPE		N		H	agent			
+UBERON:0005157	epithelial fold	Uberon	TYPE		N		H	agent			
+UBERON:0005162	multi cell part structure	Uberon	TYPE		N		H	agent			
+UBERON:0005172	abdomen element	Uberon	TYPE		N		H	agent			
+UBERON:0005173	abdominal segment element	Uberon	TYPE		N		H	agent			
+UBERON:0005174	dorsal region element	Uberon	TYPE		N		H	agent			
+UBERON:0005177	trunk region element	Uberon	TYPE		N		H	agent			
+UBERON:0005178	thoracic cavity element	Uberon	TYPE		N		H	agent			
+UBERON:0005179	pelvic region element	Uberon	TYPE		N		H	agent			
+UBERON:0005181	thoracic segment organ	Uberon	TYPE		N		H	agent			
+UBERON:0005253	head mesenchyme	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0000732		diffuse but one located mass
+UBERON:0005256	trunk mesenchyme	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0002092		regional mesenchyme as one located mass; EHDAA2 label 'trunk and cervical mesenchyme'
+UBERON:0005290	myelencephalon	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001207		
+UBERON:0005291	embryonic tissue	Uberon	TYPE		N		H	agent			
+UBERON:0005292	extraembryonic tissue	Uberon	TYPE		N		H	agent			
+UBERON:0005294	gonadal ridge	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0004044		
+UBERON:0005311	mammary placode	Uberon	FIXED	2	Y		M	agent			one pair persists; extra pairs sometimes form
+UBERON:0005312	primary ureteric bud	Uberon	FIXED	2	N		H	agent			
+UBERON:0005343	cortical plate	Uberon	FIXED	2	N		M	agent			one per hemisphere
+UBERON:0005401	cerebral hemisphere gray matter	Uberon	TYPE		N		M	agent			heterogeneous grey matter of each hemisphere
+UBERON:0005417	forelimb bud	Uberon	MEMBER	2	N		H	agent			
+UBERON:0005418	hindlimb bud	Uberon	MEMBER	2	N		H	agent			
+UBERON:0005419	pectoral appendage bud	Uberon	MEMBER	2	N		H	agent			
+UBERON:0005420	pelvic appendage bud	Uberon	MEMBER	2	N		H	agent			
+UBERON:0005421	pectoral appendage apical ectodermal ridge	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000138		EHDAA2 label 'upper limb bud apical ectodermal ridge'
+UBERON:0005422	pelvic appendage apical ectodermal ridge	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0003194		EHDAA2 label 'lower lmb bud apical ectodermal ridge'
+UBERON:0005423	developing anatomical structure	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003125 unclassified		
+UBERON:0005426	lens vesicle	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0000983		EHDAA2 xref is lens (broader in time); count unchanged
+UBERON:0005432	aortic sac	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004145		
+UBERON:0005434	cervical region	Uberon	ONE	1	N		H	agent			
+UBERON:0005440	ductus arteriosus	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000420		
+UBERON:0005459	left umbilical vein	Uberon	MEMBER	1	N		H	agent	EHDAA2 xref EHDAA2:0000967 re-judged		one named member of the umbilical vein pair (EHDAA2 said ONE)
+UBERON:0005471	right umbilical vein	Uberon	MEMBER	1	N		H	agent	EHDAA2 xref EHDAA2:0001761		EHDAA2 label 'umbilical vein right'
+UBERON:0005496	neural tube lateral wall	Uberon	FIXED	2	N		M	agent	EHDAA2 xref EHDAA2:0001257		EHDAA2 xref is spinal cord lateral wall only; count unchanged
+UBERON:0005497	non-neural ectoderm	Uberon	ONE	1	N		H	agent			
+UBERON:0005498	primitive heart tube	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001512		
+UBERON:0005499	rhombomere 1	Uberon	MEMBER	1	N		H	agent	EHDAA2 xref EHDAA2:0001637		EHDAA2 label 'rhombomere 01'
+UBERON:0005502	rhombomere roof plate	Uberon	GROUP	~8	N		M	agent			one per rhombomere; continuous roof
+UBERON:0005562	thymus primordium	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0002023		
+UBERON:0005564	gonad primordium	Uberon	FIXED	2	N		H	agent			
+UBERON:0005568	rhombomere 1 roof plate	Uberon	MEMBER	1	N		H	agent	EHDAA2 xref EHDAA2:0001645		EHDAA2 label 'rhombomere 01 roof plate'
+UBERON:0005594	head somite	Uberon	GROUP	8	N		M	agent	EHDAA2 xref EHDAA2:0003437		four occipital somites each side
+UBERON:0005597	lung primordium	Uberon	FIXED	2	N		L	agent			bilateral lung primordia; cf lung bud ONE
+UBERON:0005598	trunk somite	Uberon	GROUP	~76	Y		M	agent	EHDAA2 xref EHDAA2:0003438		about 38 pairs excluding occipital; coccygeal number varies
+UBERON:0005631	extraembryonic membrane	Uberon	GROUP	4	N		M	agent	EHDAA2 xref EHDAA2:0004714		amnion, chorion, yolk sac, allantois; EHDAA2 label 'extraembryonic membranes'
+UBERON:0005719	footplate apical ectodermal ridge	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000547 re-judged		AER of a named limb plate, as limb-bud AERs (EHDAA2 said FIXED 2)
+UBERON:0005721	pronephric mesoderm	Uberon	FIXED	2	N		M	agent			bilateral, cranial intermediate mesoderm
+UBERON:0005723	floor plate spinal cord region	Uberon	ONE	1	N		H	agent			
+UBERON:0005729	pectoral appendage field	Uberon	MEMBER	2	N		H	agent			
+UBERON:0005730	pelvic appendage field	Uberon	MEMBER	2	N		H	agent			
+UBERON:0005732	paired limb/fin field	Uberon	GROUP	4	N		H	agent			
+UBERON:0005733	limb field	Uberon	GROUP	4	N		H	agent			
+UBERON:0005753	caudal part of nephrogenic cord	Uberon	FIXED	2	N		M	agent			part of each nephrogenic cord
+UBERON:0005754	rostral part of nephrogenic cord	Uberon	FIXED	2	N		M	agent			part of each nephrogenic cord
+UBERON:0005792	nephric ridge	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001242		EHDAA2 label 'nephric cord'
+UBERON:0005795	embryonic uterus	Uberon	ONE	1	N		M	agent			female only
+UBERON:0005856	developing mesenchymal condensation	Uberon	TYPE		N		M	agent			class of condensations throughout body
+UBERON:0005863	cartilaginous condensation	Uberon	TYPE		N		M	agent			class of condensations throughout body
+UBERON:0005866	pre-cartilage condensation	Uberon	TYPE		N		M	agent	EHDAA2 xref EHDAA2:0003150 unclassified		class of condensations throughout body
+UBERON:0005867	mandibular prominence	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001061		EHDAA2 label 'mandibular process'
+UBERON:0005868	maxillary prominence	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001070		EHDAA2 label 'maxillary process'
+UBERON:0005870	olfactory pit	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001295		
+UBERON:0005883	neural tube lateral wall mantle layer	Uberon	FIXED	2	N		M	agent	EHDAA2 xref EHDAA2:0001261		EHDAA2 xref is spinal cord only; count unchanged
+UBERON:0005911	endo-epithelium	Uberon	TYPE		N		H	agent			
+UBERON:0005913	zone of bone organ	Uberon	TYPE		N		H	agent			
+UBERON:0005944	axial skeleton plus cranial skeleton	Uberon	ONE	1	N		H	agent			
+UBERON:0005971	amniotic fold	Uberon	ONE	1	N		L	agent			human amnion forms by cavitation; no folds
+UBERON:0005983	heart layer	Uberon	GROUP	~3	N		M	agent			endocardium, myocardium, epicardium
+UBERON:0005985	coronary vessel	Uberon	TYPE		N		M	agent			class of heart vessels
+UBERON:0006072	cervical region of vertebral column	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000238		EHDAA2 label 'cervical skeleton'
+UBERON:0006073	thoracic region of vertebral column	Uberon	ONE	1	N		H	agent			
+UBERON:0006074	lumbar region of vertebral column	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001037		EHDAA2 label 'lumbar skeleton'
+UBERON:0006075	sacral region of vertebral column	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0001772		Cluster of sacral elements treated as one region; EHDAA2 label 'sacral skeleton'
+UBERON:0006076	caudal region of vertebral column	Uberon	ONE	1	N		H	agent			coccyx
+UBERON:0006077	subdivision of vertebral column	Uberon	GROUP	5	N		M	agent			cervical to caudal regions; trunk region overlaps
+UBERON:0006215	rhombic lip	Uberon	FIXED	2	N		L	agent	EHDAA2 xref EHDAA2:0000231		paired cerebellar plates, joined across the roof; EHDAA2 label 'cerebellum primordium'
+UBERON:0006217	cloacal membrane	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000257		
+UBERON:0006222	future diencephalon	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000600		
+UBERON:0006235	foregut-midgut junction	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000569		EHDAA2 label 'foregut-midgut junction region'
+UBERON:0006238	future brain	Uberon	ONE	1	N		H	agent			
+UBERON:0006240	future forebrain	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000661		EHDAA2 label 'prosencephalon'
+UBERON:0006241	future spinal cord	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000674		
+UBERON:0006267	notochordal plate	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001278		
+UBERON:0006268	notochordal process	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001279		
+UBERON:0006273	otic pit	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0001336		
+UBERON:0006524	alveolar system	Uberon	FIXED	2	N		M	agent			one per lung
+UBERON:0006525	left lung alveolar system	Uberon	MEMBER	1	N		M	agent			one specific member of the pair
+UBERON:0006526	right lung alveolar system	Uberon	MEMBER	1	N		M	agent			one specific member of the pair
+UBERON:0006553	renal duct	Uberon	TYPE		N		H	agent			
+UBERON:0006555	excretory tube	Uberon	TYPE		N		H	agent			
+UBERON:0006562	pharynx	Uberon	ONE	1	N		H	agent			
+UBERON:0006595	presumptive endoderm	Uberon	ONE	1	N		H	agent			
+UBERON:0006598	presumptive structure	Uberon	TYPE		N		H	agent			
+UBERON:0006601	presumptive ectoderm	Uberon	ONE	1	N		H	agent			
+UBERON:0006603	presumptive mesoderm	Uberon	ONE	1	N		H	agent			
+UBERON:0006871	embryonic footplate	Uberon	MEMBER	2	N		H	agent			hindlimb autopod plate
+UBERON:0006872	handplate apical ectodermal ridge	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000729 re-judged		AER of a named limb plate, as limb-bud AERs (EHDAA2 said FIXED 2)
+UBERON:0006875	embryonic handplate	Uberon	MEMBER	2	N		H	agent			forelimb autopod plate
+UBERON:0006876	vasculature of organ	Uberon	TYPE		N		H	agent			
+UBERON:0006914	squamous epithelium	Uberon	TYPE		N		H	agent			
+UBERON:0006965	vascular cord	Uberon	MANY		N		M	agent			many angioblastic cords
+UBERON:0007005	cardiogenic splanchnic mesoderm	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0000214		cardiogenic field continuous across midline; EHDAA2 label 'cardiogenic splanchnopleure'
+UBERON:0007010	cleaving embryo	Uberon	ONE	1	N		H	agent			whole organism at cleavage stage
+UBERON:0007026	presumptive gut	Uberon	ONE	1	N		H	agent			
+UBERON:0007100	primary circulatory organ	Uberon	ONE	1	N		M	agent			class, but in human only the heart
+UBERON:0007106	chorionic villus	Uberon	MANY		N		H	agent	EHDAA2 xref EHDAA2:0004717		
+UBERON:0007108	vernix caseosa	Uberon	MANY		N		M	agent			diffuse substance
+UBERON:0007122	pharyngeal pouch 1	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000016		EHDAA2 label '1st arch pouch endoderm'
+UBERON:0007123	pharyngeal pouch 2	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000058		EHDAA2 label '2nd arch pouch endoderm'
+UBERON:0007124	pharyngeal pouch 3	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000077		EHDAA2 label '3rd arch pouch endoderm'
+UBERON:0007125	pharyngeal pouch 4	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000091		EHDAA2 label '4th arch pharyngeal pouch endoderm'
+UBERON:0007126	pharyngeal pouch 5	Uberon	MEMBER	2	N		L	agent			rudimentary or absent in human
+UBERON:0007127	pharyngeal pouch 6	Uberon	MEMBER	2	N		L	agent			absent in human
+UBERON:0007135	neural keel	Uberon	ONE	1	N		L	agent			teleost structure; not formed in human
+UBERON:0007237	1st arch mandibular component	Uberon	MEMBER	2	N		M	agent	EHDAA2 xref EHDAA2:0000031		component of first arch, bilateral
+UBERON:0007238	1st arch maxillary component	Uberon	MEMBER	2	N		H	agent	EHDAA2 xref EHDAA2:0000038		
+UBERON:0007277	presumptive hindbrain	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001630		EHDAA2 label 'rhombencephalon'
+UBERON:0007278	presumptive sinus venosus	Uberon	ONE	1	N		H	agent			
+UBERON:0007279	presumptive atrioventricular canal	Uberon	ONE	1	N		H	agent			
+UBERON:0007280	presumptive endocardium	Uberon	ONE	1	N		H	agent			
+UBERON:0007282	presumptive segmental plate	Uberon	FIXED	2	N		M	agent			bilateral presomitic strips
+UBERON:0007284	presumptive neural plate	Uberon	ONE	1	N		H	agent			
+UBERON:0007285	presumptive paraxial mesoderm	Uberon	FIXED	2	N		L	agent			fate-map region; may be one field
+UBERON:0007286	presumptive floor plate	Uberon	ONE	1	N		H	agent			
+UBERON:0007289	presumptive rhombomere 1	Uberon	MEMBER	1	N		M	agent			presumptive member r1; may be bilateral
+UBERON:0007297	presumptive pronephric mesoderm	Uberon	FIXED	2	N		L	agent			fate-map region
+UBERON:0007303	pharyngeal vasculature	Uberon	ONE	1	N		M	agent			vessels of the pharynx as one cluster
+UBERON:0007376	outer epithelium	Uberon	TYPE		N		H	agent			
+UBERON:0007383	enveloping layer of ectoderm	Uberon	ONE	1	N		L	agent			teleost EVL; human analogue is periderm
+UBERON:0007499	epithelial sac	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003115 unclassified		
+UBERON:0007503	epithelial vesicle	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003119 unclassified		
+UBERON:0007524	dense mesenchyme tissue	Uberon	TYPE		N		M	agent	EHDAA2 xref EHDAA2:0003146 unclassified		generic tissue kind
+UBERON:0007530	migrating mesenchyme population	Uberon	TYPE		N		M	agent	EHDAA2 xref EHDAA2:0003152 unclassified		generic tissue kind
+UBERON:0007651	anatomical junction	Uberon	TYPE		N		H	agent			
+UBERON:0007687	kidney field	Uberon	FIXED	2	N		L	agent			one per side; vague early field
+UBERON:0007688	anlage	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003170 unclassified		
+UBERON:0007690	early pharyngeal endoderm	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0001457		Continuous endodermal lining of all arches; EHDAA2 label 'early pharyngeal arch endoderm'
+UBERON:0007798	vascular system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004520		
+UBERON:0007800	proatlas	Uberon	MEMBER	1	N		L	agent			vestigial in human; fused to occiput
+UBERON:0007811	craniocervical region	Uberon	ONE	1	N		H	agent			
+UBERON:0007844	cartilage element	Uberon	TYPE		N		H	agent			
+UBERON:0008001	irregular bone	Uberon	TYPE		N		H	agent			
+UBERON:0008231	dorsal thoracic segment of trunk	Uberon	ONE	1	N		H	agent			
+UBERON:0008425	mammary ridge	Uberon	FIXED	2	N		H	agent			
+UBERON:0008814	pharyngeal arch system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000187		EHDAA2 label 'pharyngeal arch region'
+UBERON:0008835	hepatic diverticulum	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000740		
+UBERON:0008874	pulmonary acinus	Uberon	MANY		N		H	agent			
+UBERON:0008896	post-hyoid pharyngeal arch	Uberon	GROUP	~8	N		M	agent			arches 3,4,6 bilaterally; 5 rudimentary
+UBERON:0008946	lung parenchyma	Uberon	FIXED	2	N		M	agent			one per lung
+UBERON:0008947	respiratory primordium	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004069		
+UBERON:0008987	renal parenchyma	Uberon	FIXED	2	N		M	agent			one per kidney
+UBERON:0009117	indifferent gonad	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0000716		
+UBERON:0009142	entire embryonic mesenchyme	Uberon	ONE	1	N		L	agent	EHDAA2 xref EHDAA2:0001113 not used: scope mismatch		the totality as one cluster; EHDAA2 xref is generic mesenchyme (MANY)
+UBERON:0009145	pharyngeal region of foregut	Uberon	ONE	1	N		H	agent			
+UBERON:0009196	indifferent external genitalia	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004021		
+UBERON:0009201	nephric duct	Uberon	FIXED	2	N		M	agent			pronephric and mesonephric duct are one duct in human
+UBERON:0009292	embryonic nasal process	Uberon	GROUP	~5	N		M	agent	EHDAA2 xref EHDAA2:0000581		medial and lateral processes bilaterally plus intermaxillary process; EHDAA2 label 'nasal process group'
+UBERON:0009497	epithelium of foregut-midgut junction	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000573		EHDAA2 label 'foregut-midgut junction epithelium'
+UBERON:0009550	endoderm of foregut-midgut junction	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000572		EHDAA2 label 'foregut-midgut junction endoderm'
+UBERON:0009568	trunk region of vertebral column	Uberon	ONE	1	N		H	agent			
+UBERON:0009569	subdivision of trunk	Uberon	TYPE		N		M	agent			thoracic, abdominal, pelvic and other subdivisions
+UBERON:0009580	diencephalon mantle layer	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0000397		Layer of bilateral walls; treated as one tissue
+UBERON:0009581	midbrain mantle layer	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0001172 re-judged		layer of the single midbrain (EHDAA2 said FIXED 2)
+UBERON:0009583	spinal cord mantle layer	Uberon	ONE	1	N		H	agent			
+UBERON:0009610	forebrain neural plate	Uberon	ONE	1	N		H	agent			
+UBERON:0009611	midbrain neural plate	Uberon	ONE	1	N		H	agent			
+UBERON:0009614	hindbrain neural plate	Uberon	ONE	1	N		H	agent			
+UBERON:0009616	presumptive midbrain	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000615		EHDAA2 label 'mesencephalon'
+UBERON:0009617	head paraxial mesoderm	Uberon	FIXED	2	N		M	agent	EHDAA2 xref EHDAA2:0000736		Bilateral unsegmented head paraxial mesoderm; EHDAA2 label 'head paraxial mesenchyme'
+UBERON:0009618	trunk paraxial mesoderm	Uberon	FIXED	2	N		M	agent	EHDAA2 xref EHDAA2:0002094		Bilateral paraxial mesoderm columns; EHDAA2 label 'trunk and cervical paraxial mesoderm'
+UBERON:0009722	entire pharyngeal arch endoderm	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0004621		Continuous pharyngeal endoderm; could be arch group; EHDAA2 label 'pharyngeal arch endoderm'
+UBERON:0009742	proamniotic cavity	Uberon	ONE	1	N		L	agent			mouse structure; human amniotic cavity forms directly
+UBERON:0009748	cephalic neural fold	Uberon	FIXED	2	N		H	agent			
+UBERON:0009751	cardiac mesenchyme	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0004162		cluster of cardiac mesenchymes treated as one; EHDAA2 label 'heart mesenchyme'
+UBERON:0009854	digestive tract diverticulum	Uberon	TYPE		N		M	agent			class of gut outgrowths (hepatic, respiratory, etc.)
+UBERON:0009856	sac	Uberon	TYPE		N		H	agent			
+UBERON:0009871	nephrogenic zone	Uberon	FIXED	2	N		M	agent			one per metanephros
+UBERON:0009881	anterior lateral plate mesoderm	Uberon	FIXED	2	N		M	agent			bilateral; joins at cardiogenic area
+UBERON:0009911	lobule	Uberon	TYPE		N		H	agent			
+UBERON:0009912	anatomical lobe	Uberon	TYPE		N		H	agent			
+UBERON:0009955	neurogenic placode	Uberon	GROUP	~12	N		L	agent			olfactory, otic, trigeminal, epibranchial pairs
+UBERON:0009993	primary chorionic villus	Uberon	MANY		N		H	agent			
+UBERON:0009994	secondary chorionic villus	Uberon	MANY		N		H	agent			
+UBERON:0009995	tertiary chorionic villus	Uberon	MANY		N		H	agent			
+UBERON:0010000	multicellular anatomical structure	Uberon	TYPE		N		H	agent			
+UBERON:0010092	future metencephalon	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000623		
+UBERON:0010096	future myelencephalon	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000640		
+UBERON:0010130	embryonic autopod plate	Uberon	GROUP	4	N		H	agent			
+UBERON:0010131	conducting tissue of heart	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0004528		cardiac conducting tissue, one dispersed system per heart; EHDAA2 label 'conducting muscle tissue'
+UBERON:0010188	protuberance	Uberon	TYPE		N		H	agent	EHDAA2 xref EHDAA2:0003250 unclassified		
+UBERON:0010260	umbilical blood vessel	Uberon	GROUP	4	N		M	agent			2 arteries, 2 veins; right vein regresses
+UBERON:0010286	midbrain neural tube	Uberon	ONE	1	N		H	agent			
+UBERON:0010312	immature eye	Uberon	FIXED	2	N		H	agent			
+UBERON:0010313	neural crest-derived structure	Uberon	TYPE		N		H	agent			
+UBERON:0010314	structure with developmental contribution from neural crest	Uberon	TYPE		N		H	agent			
+UBERON:0010316	germ layer / neural crest	Uberon	GROUP	4	N		M	agent			three germ layers plus neural crest
+UBERON:0010323	cranial skeletal system	Uberon	ONE	1	N		H	agent			
+UBERON:0010328	limb bud mesenchyme	Uberon	GROUP	4	N		H	agent			
+UBERON:0010329	paired limb/fin bud mesenchyme	Uberon	GROUP	4	N		H	agent			
+UBERON:0010355	ossification center	Uberon	MANY		N		H	agent			
+UBERON:0010356	primary ossification center	Uberon	MANY		N		H	agent			
+UBERON:0010357	secondary ossification center	Uberon	MANY		N		H	agent			
+UBERON:0010363	endochondral element	Uberon	TYPE		N		H	agent			
+UBERON:0010368	pulmonary lobule	Uberon	MANY		N		H	agent			
+UBERON:0010369	secondary pulmonary lobule	Uberon	MANY		N		H	agent			
+UBERON:0010371	ecto-epithelium	Uberon	TYPE		N		H	agent			
+UBERON:0010375	pancreas dorsal primordium	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001384		
+UBERON:0010376	pancreas ventral primordium	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0001387		
+UBERON:0010377	mesenchyme from somatopleure	Uberon	MANY		N		M	agent	EHDAA2 xref EHDAA2:0001120		diffuse mesenchyme of body wall and limbs
+UBERON:0010744	sacral vertebra pre-cartilage condensation	Uberon	GROUP	5	N		H	agent	EHDAA2 xref EHDAA2:0001774		EHDAA2 label 'sacral vertebral pre-cartilage condensation group'
+UBERON:0010745	sacral vertebra cartilage element	Uberon	GROUP	5	N		H	agent	EHDAA2 xref EHDAA2:0001773		EHDAA2 label 'sacral vertebral cartilage condensation group'
+UBERON:0010912	subdivision of skeleton	Uberon	TYPE		N		H	agent			
+UBERON:0010913	vertebral element	Uberon	GROUP	~33	Y		M	agent			one per vertebra across its stages
+UBERON:0011050	thoracic vertebra 8	Uberon	MEMBER	1	N		H	agent			
+UBERON:0011087	pharyngeal arch 7	Uberon	MEMBER	2	N		L	agent			fish arch; absent in human
+UBERON:0011094	vertebra cartilage element	Uberon	GROUP	~33	Y		M	agent			one per vertebra; coccygeal number varies
+UBERON:0011095	vertebra pre-cartilage condensation	Uberon	GROUP	~33	Y		M	agent			one per vertebra; coccygeal number varies
+UBERON:0011137	axial skeletal system	Uberon	ONE	1	N		H	agent			
+UBERON:0011138	postcranial axial skeletal system	Uberon	ONE	1	N		H	agent			
+UBERON:0011143	upper urinary tract	Uberon	FIXED	2	N		M	agent			one per side
+UBERON:0011159	primary subdivision of cranial skeletal system	Uberon	GROUP	~3	N		M	agent			chondro-, splanchno-, dermatocranium
+UBERON:0011215	central nervous system cell part cluster	Uberon	TYPE		N		H	agent			
+UBERON:0011216	organ system subdivision	Uberon	TYPE		N		H	agent			
+UBERON:0011270	dorsal trunk	Uberon	ONE	1	N		H	agent			
+UBERON:0011300	gray matter of telencephalon	Uberon	TYPE		N		M	agent			class of telencephalic grey matter regions
+UBERON:0011585	cell condensation	Uberon	TYPE		N		H	agent			
+UBERON:0011638	pharyngeal arch 8	Uberon	MEMBER	2	N		L	agent			fish arch; absent in human
+UBERON:0011676	subdivision of organism along main body axis	Uberon	TYPE		N		M	agent			head, neck, trunk, tail subdivisions
+UBERON:0011677	trunk vertebra	Uberon	GROUP	~17	N		M	agent			thoracic and lumbar; scope of trunk unclear
+UBERON:0011695	embryonic cardiovascular system	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000216		EHDAA2 label 'cardiovascular system'
+UBERON:0011814	non-neurogenic ectodermal placode	Uberon	TYPE		N		M	agent			lens, mammary, hair, tooth placodes
+UBERON:0011820	atrioventricular region	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004149		
+UBERON:0011821	irregular connective tissue	Uberon	TYPE		N		H	agent			
+UBERON:0011822	dense irregular connective tissue	Uberon	TYPE		N		H	agent			
+UBERON:0011823	dense connective tissue	Uberon	TYPE		N		H	agent			
+UBERON:0012274	columnar epithelium	Uberon	TYPE		N		H	agent			
+UBERON:0012275	meso-epithelium	Uberon	TYPE		N		H	agent			
+UBERON:0012292	embryonic cloacal fold	Uberon	FIXED	2	N		H	agent	EHDAA2 xref EHDAA2:0004009		EHDAA2 label 'cloacal fold'
+UBERON:0012314	embryonic facial prominence	Uberon	GROUP	~9	N		M	agent			frontonasal, maxillary, mandibular, nasal processes
+UBERON:0012361	internal anal region	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004588		
+UBERON:0012466	extraembryonic cavity	Uberon	GROUP	~4	N		M	agent	EHDAA2 xref EHDAA2:0000472 re-judged		amniotic, chorionic, primary and secondary yolk sac cavities
+UBERON:0012467	enclosed anatomical space	Uberon	TYPE		N		H	agent			
+UBERON:0012469	external anal region	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004589		
+UBERON:0012477	dorsal part of neck	Uberon	ONE	1	N		H	agent			
+UBERON:0013159	epithalamus mantle layer	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0000449 re-judged		layer of the single epithalamus; matches its ventricular layer
+UBERON:0013160	epithalamus ventricular layer	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0000450		dorsal diencephalon, bilateral but continuous via roof
+UBERON:0013503	caudal vertebra cartilage element	Uberon	GROUP		Y		M	agent	EHDAA2 xref EHDAA2:0000260		coccygeal vertebrae vary, about 3-5; EHDAA2 label 'coccygeal vertebral cartilage condensation group'
+UBERON:0013504	caudal vertebra pre-cartilage condensation	Uberon	GROUP		Y		M	agent			coccygeal, 3-5
+UBERON:0013505	cervical vertebra cartilage element	Uberon	GROUP	7	N		H	agent	EHDAA2 xref EHDAA2:0000240		EHDAA2 label 'cervical vertebral cartilage condensation group'
+UBERON:0013506	cervical vertebra pre-cartilage condensation	Uberon	GROUP	7	N		H	agent			
+UBERON:0013507	thoracic vertebra cartilage element	Uberon	GROUP	12	N		H	agent	EHDAA2 xref EHDAA2:0002014		EHDAA2 label 'thoracic vertebral cartilage condensation group'
+UBERON:0013508	thoracic vertebra pre-cartilage condensation	Uberon	GROUP	12	N		H	agent			
+UBERON:0013509	lumbar vertebra cartilage element	Uberon	GROUP	5	N		H	agent	EHDAA2 xref EHDAA2:0001038		EHDAA2 label 'lumbar vertebral cartilage condensation group'
+UBERON:0013510	lumbar vertebra pre-cartilage condensation	Uberon	GROUP	5	N		H	agent			
+UBERON:0013515	subdivision of oviduct	Uberon	TYPE		N		M	agent			uterus and uterine tubes
+UBERON:0013522	subdivision of tube	Uberon	TYPE		N		H	agent			
+UBERON:0013701	main body axis	Uberon	ONE	1	N		M	agent			abstract axis region of the whole body
+UBERON:0013702	body proper	Uberon	ONE	1	N		H	agent			
+UBERON:0013765	digestive system element	Uberon	TYPE		N		H	agent			
+UBERON:0014371	future telencephalon	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0004424		
+UBERON:0014387	mesenchyme derived from neural crest	Uberon	MANY		N		H	agent			
+UBERON:0014477	thoracic skeleton	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0002013		
+UBERON:0014903	primordial vasculature	Uberon	ONE	1	N		M	agent			early vascular network as one cluster
+UBERON:0014940	cerebral cortex subventricular zone	Uberon	FIXED	2	N		M	agent			one per hemisphere
+UBERON:0014950	layer of developing cerebral cortex	Uberon	GROUP	~12	N		M	agent			about six layers per hemisphere
+UBERON:0015007	cervical vertebra endochondral element	Uberon	GROUP	7	N		H	agent			
+UBERON:0015008	thoracic vertebra endochondral element	Uberon	GROUP	12	N		H	agent			
+UBERON:0015009	lumbar vertebra endochondral element	Uberon	GROUP	5	N		H	agent			
+UBERON:0015010	sacral vertebra endochondral element	Uberon	GROUP	5	N		H	agent			
+UBERON:0015203	non-connected functional system	Uberon	TYPE		N		H	agent			
+UBERON:0015204	glandular system	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0002223		Non-connected functional system, one per organism
+UBERON:0015212	lateral structure	Uberon	TYPE		N		H	agent			
+UBERON:0015228	circulatory organ	Uberon	TYPE		N		M	agent			class; heart and others
+UBERON:0015410	heart plus pericardium	Uberon	ONE	1	N		H	agent			
+UBERON:0015833	foregut epithelium	Uberon	ONE	1	N		H	agent			
+UBERON:0016505	Mullerian tubercle	Uberon	ONE	1	N		H	agent			
+UBERON:0016548	central nervous system gray matter layer	Uberon	TYPE		N		H	agent			
+UBERON:0016566	pit	Uberon	TYPE		N		H	agent			
+UBERON:0016879	future central nervous system	Uberon	ONE	1	N		H	agent			
+UBERON:0016880	future nervous system	Uberon	ONE	1	N		H	agent			
+UBERON:0016887	entire extraembryonic component	Uberon	ONE	1	N		H	agent	EHDAA2 xref EHDAA2:0000003		EHDAA2 label 'human conceptus extraembryonic component'
+UBERON:0018142	caudal vertebra endochondral element	Uberon	GROUP		Y		M	agent			coccygeal, 3-5
+UBERON:0018260	layer of muscle tissue	Uberon	TYPE		N		H	agent			
+UBERON:0018674	heart vasculature	Uberon	ONE	1	N		H	agent			
+UBERON:0019264	gray matter of forebrain	Uberon	TYPE		N		M	agent			class of forebrain grey matter regions
+UBERON:0022303	nervous system cell part layer	Uberon	TYPE		N		H	agent			
+UBERON:0034705	developing neuroepithelium	Uberon	TYPE		N		M	agent			generic tissue kind across CNS
+UBERON:0034706	proliferating neuroepithelium	Uberon	TYPE		N		M	agent			generic tissue kind across CNS
+UBERON:0034707	differentiating neuroepithelium	Uberon	TYPE		N		M	agent			generic tissue kind across CNS
+UBERON:0034708	cerebellum marginal layer	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0001152		Cerebellar plates bilateral early; layer counted as one
+UBERON:0034709	hindbrain marginal layer	Uberon	ONE	1	N		H	agent			
+UBERON:0034710	spinal cord ventricular layer	Uberon	ONE	1	N		M	agent	EHDAA2 xref EHDAA2:0001267 not used: scope mismatch		layer of whole spinal cord; EHDAA2 xref is the lateral-wall layer (counted 2)
+UBERON:0034711	cortical preplate	Uberon	FIXED	2	N		M	agent			one per hemisphere
+UBERON:0034921	multi organ part structure	Uberon	TYPE		N		H	agent			
+UBERON:0034923	disconnected anatomical group	Uberon	TYPE		N		H	agent			
+UBERON:0034925	anatomical collection	Uberon	TYPE		N		H	agent			
+UBERON:0034944	zone of organ	Uberon	TYPE		N		H	agent			
+UBERON:0034969	epithelial layer of duct	Uberon	TYPE		N		H	agent			
+UBERON:0035083	transverse process-bearing vertebra	Uberon	GROUP	~24	N		L	agent			most presacral vertebrae; fish-derived concept
+UBERON:0035084	non-transverse process-bearing vertebra	Uberon	GROUP		Y		L	agent			few or none in human
+UBERON:0035804	future mouth	Uberon	ONE	1	N		H	agent			
+UBERON:0036066	inferior endocardial cushion	Uberon	MEMBER	1	N		H	agent			one named member of the cushion set
+UBERON:0036067	superior endocardial cushion	Uberon	MEMBER	1	N		H	agent			one named member of the cushion set
+UBERON:0036146	cardiopharyngeal field	Uberon	ONE	1	N		M	agent			one continuous field across midline
+UBERON:0036215	anatomical surface region	Uberon	TYPE		N		H	agent			
+UBERON:0036225	respiratory system gland	Uberon	MANY		N		M	agent			numerous submucosal glands
+UBERON:1100000	digestive tract junction	Uberon	TYPE		N		M	agent			class of gut junctions
+UBERON:2000072	somite 1	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000073	somite 5	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000074	somite 26	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000156	somite 20	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000157	somite 30	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000725	somite 11	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000726	somite 14	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000727	somite 17	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000728	somite 2	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000730	somite 23	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000731	somite 27	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000732	somite 3	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000733	somite 7	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000829	sclerotome somite 11	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000830	sclerotome somite 14	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000831	sclerotome somite 17	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000832	sclerotome somite 2	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000833	sclerotome somite 22	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000834	sclerotome somite 25	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000835	sclerotome somite 28	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000836	sclerotome somite 30	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000837	sclerotome somite 6	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000839	sclerotome somite 9	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000851	somite 12	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000852	somite 15	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000853	somite 18	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000854	somite 21	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000855	somite 24	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000856	somite 28	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000857	somite 4	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000858	somite 8	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000952	sclerotome somite 1	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000953	sclerotome somite 12	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000954	sclerotome somite 15	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000955	sclerotome somite 18	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000956	sclerotome somite 20	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000958	sclerotome somite 23	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000959	sclerotome somite 26	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000960	sclerotome somite 29	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000961	sclerotome somite 4	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000962	sclerotome somite 7	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000974	somite 10	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000975	somite 13	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000976	somite 16	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000977	somite 19	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000978	somite 22	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000980	somite 25	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000981	somite 29	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000982	somite 6	Uberon	MEMBER	2	N		H	agent			
+UBERON:2000983	somite 9	Uberon	MEMBER	2	N		H	agent			
+UBERON:2001036	sclerotome somite 10	Uberon	MEMBER	2	N		H	agent			
+UBERON:2001037	sclerotome somite 13	Uberon	MEMBER	2	N		H	agent			
+UBERON:2001038	sclerotome somite 16	Uberon	MEMBER	2	N		H	agent			
+UBERON:2001039	sclerotome somite 19	Uberon	MEMBER	2	N		H	agent			
+UBERON:2001041	sclerotome somite 21	Uberon	MEMBER	2	N		H	agent			
+UBERON:2001042	sclerotome somite 24	Uberon	MEMBER	2	N		H	agent			
+UBERON:2001043	sclerotome somite 27	Uberon	MEMBER	2	N		H	agent			
+UBERON:2001044	sclerotome somite 3	Uberon	MEMBER	2	N		H	agent			
+UBERON:2001045	sclerotome somite 5	Uberon	MEMBER	2	N		H	agent			
+UBERON:2001046	sclerotome somite 8	Uberon	MEMBER	2	N		H	agent			
+UBERON:2001129	pharyngeal pouches 2-6	Uberon	GROUP	~8	N		L	agent			pouches 2-4 bilaterally; 5-6 rudimentary or absent
+UBERON:2001167	vertebral element 1	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2001168	vertebral element 2	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2001169	vertebral element 3	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2001170	vertebral element 4	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2001457	postcranial axial cartilage	Uberon	TYPE		N		M	agent			class of vertebral and rib cartilages
+UBERON:2001582	non-Weberian precaudal vertebra	Uberon	GROUP	~29	Y		L	agent			teleost concept; all precaudal in human
+UBERON:2001732	vertebral element 5	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2001980	vertebral element 6	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2001981	vertebral element 7	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2001982	vertebral element 8	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2002061	predorsal vertebra	Uberon	GROUP		Y		L	agent			teleost concept; no human equivalent
+UBERON:2002149	vertebral element 9	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2002150	vertebral element 10	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2002151	vertebral element 11	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2002152	vertebral element 12	Uberon	MEMBER	1	N		M	agent			ZFA-derived index; human correspondence by position
+UBERON:2007013	preplacodal ectoderm	Uberon	ONE	1	N		M	agent			horseshoe-shaped field around neural plate
+UBERON:3000961	external integument structure	Uberon	TYPE		N		H	agent			
+UBERON:3010587	hyoid arch neural crest	Uberon	MANY		N		M	agent			crest cell population of arch 2
+UBERON:4300105	caudal vertebra 1	Uberon	MEMBER	1	N		M	agent			first coccygeal vertebra
+UBERON:4300223	precaudal vertebra	Uberon	GROUP	~29	Y		M	agent			cervical to sacral vertebrae
+UBERON:4300224	precaudal vertebra endochondral element	Uberon	GROUP	~29	Y		M	agent			cervical to sacral vertebrae
+UBERON:4300225	precaudal vertebra cartilage element	Uberon	GROUP	~29	Y		M	agent			cervical to sacral vertebrae
+UBERON:4300226	forelimb bud mesenchyme	Uberon	MEMBER	2	N		H	agent			
+UBERON:4300227	hindlimb bud mesenchyme	Uberon	MEMBER	2	N		H	agent			
+UBERON:8450002	excretory system	Uberon	ONE	1	N		H	agent			
+UBERON:8450003	embryonic craniocervical region	Uberon	ONE	1	N		H	agent			
+UBERON:8600004	visceral muscle tissue	Uberon	TYPE		N		H	agent			
+UBERON:8600006	visceral striated muscle tissue	Uberon	TYPE		N		H	agent			
+UBERON:8600017	bronchopulmonary segment	Uberon	GROUP	~20	Y		M	agent			10 right, 8-10 left
+UBERON:8600027	chorionic stem villus	Uberon	MANY		N		H	agent			
+UBERON:8600028	chorionic mesenchymal villus	Uberon	MANY		N		H	agent			
+UBERON:8600029	chorionic immature intermediate villus	Uberon	MANY		N		H	agent			
+UBERON:8600030	chorionic terminal villus	Uberon	MANY		N		H	agent			
+UBERON:8600031	chorionic mature intermediate villus	Uberon	MANY		N		H	agent			
+UBERON:8600032	chorionic floating villus	Uberon	MANY		N		H	agent			
+UBERON:8600033	chorionic anchoring villus	Uberon	MANY		N		H	agent			
+UBERON:8600038	placental disc	Uberon	ONE	1	N		H	agent			
