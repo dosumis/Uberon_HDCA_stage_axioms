@@ -93,9 +93,14 @@ anc(M, G) :- node(M), edge(M, "rdfs:subClassOf", G, _).
 anc(M, H) :- anc(M, G), edge(G, "rdfs:subClassOf", H, _).
 
 // inherited(w, m, w2): the copy of axiom w that inheritance gives subclass m,
-// and its key. The one place a copy's key is spelled. Computed over the
-// inputs before withholding, as node and anc are below, so that it covers
-// every copy any pass could make (see fact_key).
+// and its key. The one place a copy's key is spelled. Two sources:
+//   - the copies this pass makes: anc and bound/edge, after withholding. These
+//     include nodes and bounds that only hdca.dl and ehdaa2.dl add.
+//   - the copies any pass could make: the same over the inputs before
+//     withholding (pnode, anc_in), so a copy withheld in a later pass still has
+//     a key there (see fact_key).
+// The second alone misses HDCA tissues and EHDAA2 imports; the first alone
+// misses copies that a withheld subclass edge has removed.
 .decl pnode(x: symbol)
 pnode(X) :- seed(X).
 pnode(X) :- bound_in(X, _, _, _).
@@ -109,6 +114,8 @@ anc_in(M, H) :- anc_in(M, G), edge_in(G, "rdfs:subClassOf", H, _).
 .decl inherited(w: symbol, m: symbol, w2: symbol)
 inherited(W, M, cat(W, " | inherited by ", M)) :- anc_in(M, G), bound_in(G, _, _, W).
 inherited(W, M, cat(W, " | inherited by ", M)) :- anc_in(M, G), edge_in(G, R, _, W), struct_rel(R).
+inherited(W, M, cat(W, " | inherited by ", M)) :- anc(M, G), bound(G, _, _, W).
+inherited(W, M, cat(W, " | inherited by ", M)) :- anc(M, G), edge(G, R, _, W), struct_rel(R).
 
 fact_key(W2) :- inherited(_, _, W2).
 
