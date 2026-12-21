@@ -12,6 +12,9 @@ for f in tickets/0*.md; do
 done
 ```
 
+`internal/` holds design tickets for this repository. They are not for
+Uberon, and the loop above does not pick them up.
+
 Read them first. 001-003 are claims about what Uberon lacks, with the searches
 behind them recorded so a reviewer can repeat them.
 

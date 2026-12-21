@@ -1,0 +1,38 @@
+# Display notes for curated stage bounds -> fact_note(why, note): who asserted
+# each, so a report shows whether a sourced row or a latent one is involved.
+# The key is built exactly as in bound.rq; change both together (a mismatch
+# shows in note_unmatched.csv).
+#
+# The curator is not part of the key, so the same bound asserted by two
+# curators, or once with a curator and once without, is one fact with two
+# notes. That is deliberate: it is the same claim, and both names are shown.
+#
+#   robot query --input build/axioms.ofn --query sparql/timing/bound_note.rq fact_note.csv
+
+PREFIX owl:     <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX obo:     <http://purl.obolibrary.org/obo/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT DISTINCT ?why ?note WHERE {
+  ?ax a owl:Axiom ;
+      owl:annotatedSource ?lhs ;
+      owl:annotatedProperty rdfs:subClassOf ;
+      owl:annotatedTarget ?rhs .
+  ?lhs owl:intersectionOf/rdf:rest*/rdf:first ?struct .
+  FILTER(isIRI(?struct))
+  ?lhs owl:intersectionOf/rdf:rest*/rdf:first ?tx .
+  # One taxon per run (docs/timing-individuals.md §4).
+  ?tx owl:onProperty obo:RO_0002162 ; owl:someValuesFrom obo:NCBITaxon_9606 .
+  ?rhs owl:onProperty ?p ; owl:someValuesFrom ?s .
+  VALUES ?p { obo:RO_0002488 obo:RO_0002492 obo:RO_0002491 obo:RO_0002496 obo:RO_0002497 }
+
+  OPTIONAL { ?ax dcterms:contributor ?curator }
+  BIND(CONCAT("curator: ", COALESCE(STR(?curator), "?")) AS ?note)
+
+  BIND(REPLACE(STR(?struct), "^.*/([A-Za-z]+)_", "$1:") AS ?x)
+  BIND(REPLACE(STR(?p),      "^.*/([A-Za-z]+)_", "$1:") AS ?pred)
+  BIND(REPLACE(STR(?s),      "^.*/([A-Za-z]+)_", "$1:") AS ?stage)
+  BIND(CONCAT("axioms.tsv: ", ?x, " ", ?pred, " ", ?stage) AS ?why)
+}

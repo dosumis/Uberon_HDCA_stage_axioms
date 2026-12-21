@@ -6,6 +6,7 @@ Each directory under tests/timing/cases/ is one case:
                 stage_rel.csv, which defaults to tests/timing/stages.csv
     expected/   NAME.csv         must equal the program's NAME.csv, as a set of rows
                 NAME.subset.csv  must be contained in it
+                NAME.tsv         likewise, for the program's .tsv outputs
     macros      optional, one Soufflé -M macro per line
 
 This file runs Soufflé and compares rows. It draws no temporal conclusion of
@@ -31,8 +32,15 @@ INPUTS = {
     "stage_rel.csv": "a,rel,b,why\n",
     "seed.csv": "x\n",
     "label.csv": "id,label\n",
+    "fact_note.csv": "why,note\n",
     "individuate.tsv": "uberon_id\tuberon_label\tindividuate\tcurator\tdate\tnote\n",
     "withheld.tsv": "why\treason\tcurator\tdate\n",
+    # Read only with -M HDCA (hdca.dl).
+    "sample.csv": "library,donor,publication,tissue,stage\n",
+    "countability.tsv": "id\tlabel\tsource\tcategory\tn\tsided\tconfidence\tnote\tvotes\tcurator\n",
+    # Read only with -M EHDAA2 (ehdaa2.dl).
+    "ehdaa2_bound.csv": "e,pred,stage\n",
+    "uberon_ehdaa2.csv": "uberon,ehdaa2\n",
 }
 
 pytestmark = pytest.mark.skipif(
@@ -43,8 +51,8 @@ def run(facts: Path, out: Path, macros=()):
     """Run the program over a facts directory; return the output directory."""
     out.mkdir(parents=True, exist_ok=True)
     cmd = ["souffle", "-F", str(facts), "-D", str(out)]
-    for m in macros:
-        cmd += ["-M", m]
+    if macros:  # Soufflé takes one -M, with the macros space-separated
+        cmd += ["-M", " ".join(macros)]
     subprocess.run(cmd + [str(PROGRAM)], check=True, capture_output=True, text=True)
     return out
 

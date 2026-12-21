@@ -1,0 +1,6 @@
+why	reason	curator	date
+G starts CS13	in a conflict found by the previous pass	timing	-
+G ends CS12	in a conflict found by the previous pass	timing	-
+M subClassOf G	in a conflict found by the previous pass	timing	-
+G starts CS13 | inherited by M	in a conflict found by the previous pass	timing	-
+G ends CS12 | inherited by M	in a conflict found by the previous pass	timing	-

@@ -67,6 +67,39 @@ fspath(A, C) :- fspath(A, B), f_le(B, C).
 fspath(A, C) :- fspath(A, B), f_lt(B, C).
 fspath(A, C) :- fpath(A, B), f_lt(B, C).
 
+// Contradictions inside the stage frame alone (roadmap step 1.9). The rest of
+// this file assumes the frame is consistent; a stage ontology can be wrong on
+// its own (HsapDv CS05a, FBdv embryonic cycle 3), and no structure need be
+// involved for it to show. Support: the stage relations on strict loops --
+// an edge A <= B is on one iff B < A is entailed, an edge A < B iff B <= A.
+.decl fbad(p: Pt)
+fbad(P) :- fspath(P, P).
+.decl frame_cycle_edge(a: Pt, b: Pt, op: symbol, why: symbol)
+frame_cycle_edge(A, B, "<=", W) :- le(A, B, W), stpt(A), stpt(B), fspath(B, A).
+frame_cycle_edge(A, B, "<", W)  :- lt(A, B, W), stpt(A), stpt(B), fpath(B, A).
+
+// Excursions are sought against the *clean* frame: the frame constraints with
+// neither end on a strict loop. Against the whole frame, every structure
+// anchored across a loop would look conflicted, and the pass loop would
+// withhold its bounds for the frame's fault. The clean frame has no strict
+// loop (one would pass through a dropped point), so every excursion found is
+// real however the frame is mended, and conflicts independent of the broken
+// stages are found in the same pass. Those that need an order running through
+// the loop wait for the pass after it is withheld. With a consistent frame,
+// the clean frame is the whole frame.
+.decl cstpt(p: Pt)
+cstpt(P) :- stpt(P), !fbad(P).
+.decl cfpath(a: Pt, b: Pt)
+cfpath(A, B) :- f_le(A, B), cstpt(A), cstpt(B).
+cfpath(A, B) :- f_lt(A, B), cstpt(A), cstpt(B).
+cfpath(A, C) :- cfpath(A, B), f_le(B, C), cstpt(C).
+cfpath(A, C) :- cfpath(A, B), f_lt(B, C), cstpt(C).
+.decl cfspath(a: Pt, b: Pt)
+cfspath(A, B) :- f_lt(A, B), cstpt(A), cstpt(B).
+cfspath(A, C) :- cfspath(A, B), f_le(B, C), cstpt(C).
+cfspath(A, C) :- cfspath(A, B), f_lt(B, C), cstpt(C).
+cfspath(A, C) :- cfpath(A, B), f_lt(B, C), cstpt(C).
+
 // structural closure
 .decl s_le(a: Pt, b: Pt, why: symbol)
 s_le(A, B, W) :- le(A, B, W), spt0(A), spt0(B).
@@ -97,11 +130,11 @@ anchor_lo(X, Q, W, 1) :- lt(Q, X, W), stpt(Q), spt0(X).
 anchor_hi(Y, Q, W, 0) :- le(Y, Q, W), stpt(Q), spt0(Y).
 anchor_hi(Y, Q, W, 1) :- lt(Y, Q, W), stpt(Q), spt0(Y).
 
-// frame(A, B, strict): B is A, or the frame entails A <= B (or A < B).
+// frame(A, B, strict): B is A, or the clean frame entails A <= B (or A < B).
 .decl frame(a: Pt, b: Pt, strict: number)
-frame(Q, Q, 0) :- stpt(Q).
-frame(A, B, 0) :- fpath(A, B).
-frame(A, B, 1) :- fspath(A, B).
+frame(Q, Q, 0) :- cstpt(Q).
+frame(A, B, 0) :- cfpath(A, B).
+frame(A, B, 1) :- cfspath(A, B).
 
 // The excursion: Q1 <= X ~> Y <= Q2 <= Q1, strict somewhere.
 .decl excursion(x: Pt, y: Pt, lo_why: symbol, hi_why: symbol)
@@ -138,6 +171,7 @@ explained(P) :- xbad(P).
 .decl any_explanation()
 any_explanation() :- excursion(_, _, _, _).
 any_explanation() :- xbad(_).
+any_explanation() :- fbad(_).
 .decl unexplained(p: Pt)
 unexplained(P) :- bad(P), spt0(P), !any_explanation().
 
@@ -149,6 +183,7 @@ culprit(W) :- excursion(_, _, W, _).
 culprit(W) :- excursion(_, _, _, W).
 culprit(W) :- excursion_edge(_, _, _, _, _, W).
 culprit(W) :- cycle_edge(_, _, _, W).
+culprit(W) :- frame_cycle_edge(_, _, _, W).
 
 .decl generated(why: symbol)
 generated(W) :- culprit(W), substr(W, 0, 7) = "exists ".

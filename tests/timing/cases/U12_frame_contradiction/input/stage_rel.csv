@@ -1,0 +1,5 @@
+a,rel,b,why
+B,RO:0002087,A,B ipb A
+C2,BFO:0000050,B,C2 part_of B
+C3,RO:0002087,C2,C3 ipb C2
+C3,RO:0002087,A,C3 ipb A

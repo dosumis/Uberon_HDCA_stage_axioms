@@ -15,6 +15,7 @@
 
 // Annotated tissues are seeds: their use on human samples says they apply to human.
 node(X) :- sample(_, _, _, X, _).
+pnode(X) :- sample(_, _, _, X, _).   // and before withholding (semantics.dl: inherited)
 
 .decl annotated(tissue: symbol, stage: symbol)
 annotated(X, S) :- sample(_, _, _, X, S), stage(S).
