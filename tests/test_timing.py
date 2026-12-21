@@ -9,18 +9,21 @@ Each directory under tests/timing/cases/ is one case:
                 NAME.tsv         likewise, for the program's .tsv outputs
     macros      optional, one Soufflé -M macro per line
 
-This file runs Soufflé and compares rows. It draws no temporal conclusion of
+This file runs framework/templates/to_facts.py and Soufflé, and compares rows. It draws no temporal conclusion of
 its own -- that is the point of keeping the reasoning in Datalog.
 """
 
 import csv
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "framework" / "templates"))
+from to_facts import translate  # noqa: E402
 PROGRAM = ROOT / "datalog" / "timing.dl"
 TIMING = Path(__file__).resolve().parent / "timing"
 CASES = sorted(p for p in (TIMING / "cases").iterdir() if p.is_dir())
@@ -49,9 +52,11 @@ pytestmark = pytest.mark.skipif(
 
 
 def run(facts: Path, out: Path, macros=()):
-    """Run the program over a facts directory; return the output directory."""
+    """Translate a facts directory to node facts (to_facts.py), run the program
+    over them, and return the output directory."""
+    nodes = translate(facts, out.with_name(out.name + "-nodes"), macros)
     out.mkdir(parents=True, exist_ok=True)
-    cmd = ["souffle", "-F", str(facts), "-D", str(out)]
+    cmd = ["souffle", "-F", str(nodes), "-D", str(out)]
     if macros:  # Soufflé takes one -M, with the macros space-separated
         cmd += ["-M", " ".join(macros)]
     subprocess.run(cmd + [str(PROGRAM)], check=True, capture_output=True, text=True)
