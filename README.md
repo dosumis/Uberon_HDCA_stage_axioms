@@ -55,7 +55,7 @@ sub-stages.
 src/axioms.tsv          the only hand-edited file; schema in schema/
 src/evidence/           quoted passages behind the sourced claims, + findings
 src/taxon_stage/        table -> OWL, scoped classes, validation, measurement
-schema/                 axioms.schema.json, evidence.schema.json
+schema/                 axioms.schema.json, evidence.schema.json, countability.schema.json
 sparql/expand.ru        GCI left-hand side -> named class
 sparql/checks/          monotonicity, unexpanded-GCI
 sparql/extract.rq       materialised bounds back out as a table

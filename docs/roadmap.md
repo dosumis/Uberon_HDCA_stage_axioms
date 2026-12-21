@@ -175,17 +175,29 @@ directory together with its history.
 
 C-numbers refer to the critique's plan.
 
+**Order (revised 2026-12-21).** Split first, then change the semantics:
+
+1. Phase 1 without 1.4, in this order: 1.3, 1.7, 1.5, 1.6, 1.8. Results do not change.
+2. Phase 5, the split, against contract v0 (not frozen).
+3. 1.4, in the framework, for the pilot's terms only.
+4. Phases 2–4, in the split repositories.
+
+The split needs to know *where* the translation happens (1.3), not *what* it does (1.4).
+1.4 is a content decision, and after the split it belongs to the framework. Countability
+needs settling only for the terms a pilot uses; mature structures, present from fetal life
+on, are nearly all ONE or FIXED under any rule.
+
 ### Phase 1 — Draw the boundaries (in this repo)
 
 This phase finishes the move from model 1 to model 2 in the reasoning path (see "Two models"
-above). Results should not change, except in 1.4, which changes them by design.
+above). Results should not change. 1.4, which changes them by design, now follows the split.
 
 | step | what | source |
 |---|---|---|
 | 1.1 | Contract v0.1 and semantics v0.1 | done (drafts) |
 | 1.2 | **Keys that survive the translation.** Facts are generated from sources, so each is identified by its content, not a minted identifier: source, subject, relation, object (e.g. `Uberon\|UBERON:0000080\|BFO:0000050\|UBERON:0000163`). An expanded copy's key is the base fact's key plus the individual it was copied to. Display text, including curator, moves to a separate column, so editing it no longer breaks a withholding. A corrected curated row gets a new key, so an old withholding lapses and is reported as unmatched. No `id` column in `src/axioms.tsv` | C6 |
 | 1.3 | **Move the translation out of the reasoner.** Inheritance and a node per class move from the rules into `framework/templates/to_facts`. In this step it reproduces exactly what the rules do now, so every output matches row for row. This step is about *where* the translation happens | new |
-| 1.4 | **Make the translation faithful.** Only countable classes become individuals; groups are groups, with `member_of`; one-per-organism terms are marked. This step is about *what* the translation does, and it changes results. Needs a countability table keyed by Uberon term for the network's 778 nodes; the existing assessment covers EHDAA2 terms. Deliver a change report: each conflict and bound that appears or disappears, with its cause | C4 |
+| 1.4 | **After the split, for the pilot's terms.** **Make the translation faithful.** Only countable classes become individuals; groups are groups, with `member_of`; one-per-organism terms are marked. This step is about *what* the translation does, and it changes results. Reads `docs/countability/uberon-network.tsv` (schema: `schema/countability.schema.json`), a first pass over the network's 778 nodes, unreviewed; review only the terms the pilot uses. Deliver a change report: each conflict and bound that appears or disappears, with its cause | C4 |
 | 1.5 | Export curated bounds from the table directly, ontology relations from the ontology. Remove the dependency on `merged-full.owl` at reasoning time | new |
 | 1.6 | Map through `mapping/ro.tsv`, still with containment for part_of so results don't move | new |
 | 1.7 | Move HDCA and EHDAA2 rules out of the reasoner into `atlas/applications/` | new |
@@ -193,9 +205,7 @@ above). Results should not change, except in 1.4, which changes them by design.
 | 1.9 | Report contradictions inside the stage frame. Today they are computed but not reported; FBdv's was found only with a separate query | new |
 
 - **Done when:**
-  - apart from 1.4, the ten known conflicts and the predicted bounds reproduce from
-    contract-form inputs;
-  - 1.4's change report explains every difference;
+  - the ten known conflicts and the predicted bounds reproduce from contract-form inputs;
   - every fixture passes.
 
 ### Phase 2 — Fix the semantics
@@ -233,7 +243,7 @@ Results change in this phase, each for a stated reason.
 | 4.2 | Conflicts and containment warnings delivered to the curation agent as tasks | new |
 | 4.3 | Standardise the claim and evidence schema, reviewed against dismech's conventions. Keep quote checking against a corpus, enforced by hooks | new |
 | 4.4 | Configurable sources beyond the one staging reference, each with a verification rule | new |
-| 4.5 | Curate countability, order claims and containment tags as first-class rows | new |
+| 4.5 | Curate countability (beyond the pilot's terms), order claims and containment tags as first-class rows | new |
 | 4.6 | First targeted cycle: the 89 HDCA-relevant terms, with start and persistence bounds | HDCA plan |
 
 - **Done when:**
@@ -244,14 +254,16 @@ Results change in this phase, each for a stated reason.
 
 | step | what |
 |---|---|
-| 5.1 | Freeze contract v1, semantics v1 and schema v1 |
+| 5.1 | Tag contract v0, semantics v0.1 and schema v0; v1 is frozen after phases 2–4 |
 | 5.2 | Extract `reasoner/` and `framework/` into their own repositories, with history |
 | 5.3 | Rename this repository as the human atlas; it consumes both as pinned dependencies |
 | 5.4 | Move the Drosophila atlas onto the released framework and reasoner |
 
-- **Why not earlier:** phases 1–4 change what the sides exchange. The Drosophila atlas, started in
-  parallel, shows what the framework must hold before it is frozen.
-- **Why not later:** phase 6 is a rewrite and should happen against a frozen contract.
+- **Why now, not after phases 2–4 (revised 2026-12-21):** the boundary is the hard part, and
+  phase 1 draws it. Phases 2–4 change what the sides exchange, so the contract stays at v0
+  and the atlases pin versions until it is frozen. The Drosophila atlas shows what the
+  framework must hold before v1.
+- **Why before phase 6:** phase 6 is a rewrite and should happen against a frozen contract.
 
 ### Phase 6 — Scale, and build on it
 
@@ -343,9 +355,17 @@ model for it, and review the statements, not only the fact that they compile.
 10. The Drosophila repository is hosted on the Cellular-Semantics organisation for now; it
     can move if Clare Pilgrim prefers.
 
+### Made (2026-12-21)
+
+11. Split before the semantics changes: phase 1 without 1.4, then phase 5, then 1.4 and
+    phases 2–4 (§4).
+12. One countability assessment per term: `uberon-network.tsv` for Uberon, `classification.tsv`
+    for EHDAA2, both under `schema/countability.schema.json`. The Uberon table is unreviewed;
+    terms are reviewed when a pilot needs them. Clare Pilgrim has agreed to the Drosophila
+    pilot.
+
 ### Open
 
 | decision | needed by |
 |---|---|
-| GitHub default branch: switch from `evidence-pipeline` to `main` | now |
 | First Drosophila case: NB7-1 proposed, to confirm with Clare Pilgrim | F1 |

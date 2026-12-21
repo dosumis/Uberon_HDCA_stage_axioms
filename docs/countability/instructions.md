@@ -11,6 +11,10 @@ represented as a single individual in an idealised atlas of one embryo.
 
 ## Categories (choose exactly one)
 
+These are the definitions in `schema/countability.schema.json`, which is the reference; keep
+the two in step. Classifier output (below) is converted to the schema's columns when it is
+merged into a table.
+
 - **ONE** — exactly one per embryo. Median or unpaired structures (notochord, heart tube,
   primitive streak, stomodeum), single organs (liver, pancreas primordium), a tissue, layer or
   region of a single structure (liver mesenchyme, heart tube endocardium), unique cavities and
