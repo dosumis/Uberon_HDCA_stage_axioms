@@ -55,6 +55,14 @@ imported_pred("RO:0002497").
 bound(U, P2, S, W) :- ehdaa2_bound(E, P, S), imported_pred(P), one_to_one(U, E), hdca_relevant(U), reading(P, P2),
     W = cat("EHDAA2: ", E, " ", P, " ", S, " (as ", U, ")"), !is_withheld(W).
 
+// The keys these imports could have, for the stale-withholding check. Not
+// limited to hdca_relevant: that walks edges after withholding, so a later
+// pass would lose keys for imports withheld together with an edge. A stale
+// entry for an import outside HDCA's reach goes unreported; a false alarm on
+// every multi-pass run would be worse.
+fact_key(cat("EHDAA2: ", E, " ", P, " ", S, " (as ", U, ")")) :- ehdaa2_bound(E, P, S), imported_pred(P),
+    one_to_one(U, E).
+
 .decl ehdaa2_imported(uberon: symbol, ehdaa2: symbol)
 ehdaa2_imported(U, E) :- one_to_one(U, E), hdca_relevant(U), ehdaa2_bound(E, _, _).
 .output ehdaa2_imported(IO=file, filename="ehdaa2_imported.csv", delimiter=",", headers=true)

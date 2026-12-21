@@ -1,0 +1,3 @@
+x,rel,y,why
+M,rdfs:subClassOf,G,M subClassOf G
+G,RO:0002202,Y,G develops_from Y

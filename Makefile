@@ -96,6 +96,9 @@ $(BUILD)/hsapdv.owl:
 $(FACTS)/bound.csv: $(BUILD)/axioms.ofn sparql/timing/bound.rq
 	@mkdir -p $(FACTS)
 	$(ROBOT) query --input $< --query sparql/timing/bound.rq $@
+$(FACTS)/fact_note.csv: $(BUILD)/axioms.ofn sparql/timing/bound_note.rq
+	@mkdir -p $(FACTS)
+	$(ROBOT) query --input $< --query sparql/timing/bound_note.rq $@
 $(FACTS)/seed.csv: $(BUILD)/scoped.ofn sparql/timing/seed.rq
 	@mkdir -p $(FACTS)
 	$(ROBOT) query --input $< --query sparql/timing/seed.rq $@
@@ -114,7 +117,7 @@ $(FACTS)/%.tsv: src/timing/%.tsv
 	@mkdir -p $(FACTS)
 	cp $< $@
 
-TIMING_FACTS := $(addprefix $(FACTS)/,bound.csv seed.csv edge.csv stage_rel.csv label.csv \
+TIMING_FACTS := $(addprefix $(FACTS)/,bound.csv fact_note.csv seed.csv edge.csv stage_rel.csv label.csv \
                   individuate.tsv withheld.tsv)
 facts: $(TIMING_FACTS)         ## export timing facts from the artefacts
 
@@ -169,6 +172,12 @@ timing: $(TIMING_FACTS) $(if $(HDCA_RUN),$(HDCA_FACTS)) datalog/*.dl  ## reason 
 	  if [ $$(wc -l < $$out/frame_conflict.csv) -gt 1 ]; then \
 	    echo "WARNING: pass $$i: the stage ontology contradicts itself; its stage relations on the loop" \
 	      "are withheld; bound conflicts needing those stages wait for the next pass. See $$out/frame_conflict.csv"; fi; \
+	  if [ $$(wc -l < $$out/withheld_unmatched.csv) -gt 1 ]; then \
+	    echo "WARNING: pass $$i: withheld entries matching no fact, so their axioms may be back in" \
+	      "the run (key or source changed?). See $$out/withheld_unmatched.csv"; fi; \
+	  if [ $$(wc -l < $$out/note_unmatched.csv) -gt 1 ]; then \
+	    echo "WARNING: pass $$i: notes and facts do not join; bound.rq and bound_note.rq" \
+	      "have drifted apart. See $$out/note_unmatched.csv"; fi; \
 	  if [ $$(wc -l < $$out/unexplained.csv) -gt 1 ]; then \
 	    echo "WARNING: pass $$i has conflicts no single excursion explains; see $$out/unexplained.csv"; fi; \
 	  [ $$n -eq 0 ] && break; \

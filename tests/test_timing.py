@@ -32,6 +32,7 @@ INPUTS = {
     "stage_rel.csv": "a,rel,b,why\n",
     "seed.csv": "x\n",
     "label.csv": "id,label\n",
+    "fact_note.csv": "why,note\n",
     "individuate.tsv": "uberon_id\tuberon_label\tindividuate\tcurator\tdate\tnote\n",
     "withheld.tsv": "why\treason\tcurator\tdate\n",
 }

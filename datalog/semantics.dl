@@ -34,6 +34,22 @@
 .decl is_withheld(why: symbol)
 is_withheld(W) :- withheld(W, _, _, _).
 
+// Display notes keyed by fact (curator, etc.): not part of the key, so editing
+// them never breaks a withholding (roadmap 1.2).
+.decl fact_note(why: symbol, note: symbol)
+.input fact_note(IO=file, filename="fact_note.csv", delimiter=",", headers=true, rfc4180=true)
+
+// Every key a fact can have in this run, whether withheld or not: input facts,
+// and the copies inheritance would make (`inherited`, below). A withheld entry
+// matching none of them is stale, and is reported (report.dl:
+// withheld_unmatched). Built from the inputs before withholding: a later pass
+// withholds a base axiom and its copies together, and the copies' keys must
+// still be known then.
+.decl fact_key(why: symbol)
+fact_key(W) :- bound_in(_, _, _, W).
+fact_key(W) :- edge_in(_, _, _, W).
+fact_key(W) :- stage_rel_in(_, _, _, W).
+
 .decl bound(x: symbol, pred: symbol, stage: symbol, why: symbol)
 bound(X, P, S, W) :- bound_in(X, P, S, W), !is_withheld(W).
 
@@ -76,17 +92,36 @@ node(G) :- anc(_, G).
 anc(M, G) :- node(M), edge(M, "rdfs:subClassOf", G, _).
 anc(M, H) :- anc(M, G), edge(G, "rdfs:subClassOf", H, _).
 
+// inherited(w, m, w2): the copy of axiom w that inheritance gives subclass m,
+// and its key. The one place a copy's key is spelled. Computed over the
+// inputs before withholding, as node and anc are below, so that it covers
+// every copy any pass could make (see fact_key).
+.decl pnode(x: symbol)
+pnode(X) :- seed(X).
+pnode(X) :- bound_in(X, _, _, _).
+pnode(Y) :- pnode(X), edge_in(X, R, Y, _), struct_rel(R).
+pnode(Y) :- anc_in(_, G), edge_in(G, R, Y, _), struct_rel(R).
+pnode(G) :- anc_in(_, G).
+.decl anc_in(m: symbol, g: symbol)
+anc_in(M, G) :- pnode(M), edge_in(M, "rdfs:subClassOf", G, _).
+anc_in(M, H) :- anc_in(M, G), edge_in(G, "rdfs:subClassOf", H, _).
+
+.decl inherited(w: symbol, m: symbol, w2: symbol)
+inherited(W, M, cat(W, " | inherited by ", M)) :- anc_in(M, G), bound_in(G, _, _, W).
+inherited(W, M, cat(W, " | inherited by ", M)) :- anc_in(M, G), edge_in(G, R, _, W), struct_rel(R).
+
+fact_key(W2) :- inherited(_, _, W2).
+
 // Class axioms are inherited (§3): a bound or relation asserted on G holds
 // of every subclass M. Provenance keeps the original axiom.
 .decl bound_on(x: symbol, pred: symbol, stage: symbol, why: symbol)
 bound_on(X, P, S, W) :- bound(X, P, S, W), node(X).
-bound_on(M, P, S, W2) :- anc(M, G), bound(G, P, S, W),
-    W2 = cat(W, " | inherited by ", M), !is_withheld(W2).
+bound_on(M, P, S, W2) :- anc(M, G), bound(G, P, S, W), inherited(W, M, W2), !is_withheld(W2).
 
 .decl holds(x: symbol, rel: symbol, y: symbol, why: symbol)
 holds(X, R, Y, W) :- node(X), edge(X, R, Y, W), struct_rel(R).
-holds(M, R, Y, W2) :- anc(M, G), edge(G, R, Y, W), struct_rel(R),
-    W2 = cat(W, " | inherited by ", M), !is_withheld(W2).
+holds(M, R, Y, W2) :- anc(M, G), edge(G, R, Y, W), struct_rel(R), inherited(W, M, W2),
+    !is_withheld(W2).
 
 .decl stage(s: symbol)
 stage(S) :- stage_rel(S, _, _, _).
