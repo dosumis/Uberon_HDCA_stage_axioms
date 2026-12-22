@@ -6,6 +6,10 @@
 // imported bounds reach the reasoner as node_bound rows keyed "EHDAA2: ...".
 // This file only reports what was imported.
 
+#ifndef HDCA
+#error "EHDAA2 needs HDCA: imports are limited to HDCA-relevant terms (-M \"HDCA EHDAA2\")"
+#endif
+
 .decl ehdaa2_imported(uberon: symbol, ehdaa2: symbol)
 .input ehdaa2_imported(IO=file, filename="ehdaa2_imported.csv", delimiter=",", headers=true)
 .output ehdaa2_imported(IO=file, filename="ehdaa2_imported.csv", delimiter=",", headers=true)

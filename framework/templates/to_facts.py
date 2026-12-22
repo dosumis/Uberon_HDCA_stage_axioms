@@ -61,11 +61,18 @@ def copy_key(w, m):
     return f"{w} | inherited by {m}"
 
 
+class MissingInput(FileNotFoundError):
+    """A fact file the run needs is not in the facts directory."""
+
+
 def read(path, delimiter=","):
+    """Rows of a fact file, header dropped, as Soufflé reads it: CSV with
+    RFC 4180 quoting, TSV with none (a `"` in a TSV field is just a character)."""
     if not path.exists():
-        return []
+        raise MissingInput(f"{path}: fact file missing")
+    quoting = csv.QUOTE_NONE if delimiter == "\t" else csv.QUOTE_MINIMAL
     with path.open(newline="") as f:
-        reader = csv.reader(f, delimiter=delimiter)
+        reader = csv.reader(f, delimiter=delimiter, quoting=quoting)
         next(reader, None)
         return [tuple(r) for r in reader if r]
 
@@ -120,7 +127,8 @@ class Ehdaa2:
 
     def __init__(self, facts, macros, samples):
         self.bounds = read(facts / "ehdaa2_bound.csv")
-        xrefs = read(facts / "uberon_ehdaa2.csv")
+        # Distinct pairs, as Datalog counts them: a repeated row is one xref.
+        xrefs = set(read(facts / "uberon_ehdaa2.csv"))
         n_u, n_e = defaultdict(int), defaultdict(int)
         for u, e in xrefs:
             n_u[u] += 1
@@ -168,6 +176,8 @@ def translate(facts, out, macros=()):
     facts, out = Path(facts), Path(out)
     macros = set(macros)
     hdca = "HDCA" in macros
+    if "EHDAA2" in macros and not hdca:
+        raise ValueError("EHDAA2 needs HDCA: imports are limited to HDCA-relevant terms")
 
     bound_in = read(facts / "bound.csv")
     edge_in = read(facts / "edge.csv")
