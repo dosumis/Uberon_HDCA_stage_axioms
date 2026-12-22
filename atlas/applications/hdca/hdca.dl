@@ -1,5 +1,5 @@
 // HDCA tissue annotations against the timing network (docs/hdca-plan.md).
-// Included by timing.dl when compiled with -M HDCA.
+// Included by atlas/applications/hdca/timing.dl.
 //
 // For each annotated (tissue, stage) pair: is the tissue absent, present
 // throughout, or possibly present during the stage? And for pairs that are not
@@ -14,7 +14,7 @@
 .input sample(IO=file, filename="sample.csv", delimiter=",", headers=true, rfc4180=true)
 
 // Annotated tissues are nodes: their use on human samples says they apply to
-// human. framework/templates/to_facts.py adds them.
+// human. atlas/applications/hdca/to_facts.py adds them.
 
 .decl annotated(tissue: symbol, stage: symbol)
 annotated(X, S) :- sample(_, _, _, X, S), stage(S).

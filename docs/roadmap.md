@@ -200,7 +200,7 @@ above). Results should not change. 1.4, which changes them by design, now follow
 | 1.4 | **After the split, for the pilot's terms.** **Make the translation faithful.** Only countable classes become individuals; groups are groups, with `member_of`; one-per-organism terms are marked. This step is about *what* the translation does, and it changes results. Reads `docs/countability/uberon-network.tsv` (schema: `schema/countability.schema.json`), a first pass over the network's 778 nodes, unreviewed; review only the terms the pilot uses. Deliver a change report: each conflict and bound that appears or disappears, with its cause | C4 |
 | 1.5 | Export curated bounds from the table directly, ontology relations from the ontology. Remove the dependency on `merged-full.owl` at reasoning time | new |
 | 1.6 | Map through `mapping/ro.tsv`, still with containment for part_of so results don't move | new |
-| 1.7 | Move HDCA and EHDAA2 rules out of the reasoner into `atlas/applications/` | new |
+| 1.7 | Move HDCA and EHDAA2 rules out of the reasoner into `atlas/applications/` | done: `atlas/applications/hdca/` |
 | 1.8 | Reorganise directories as in §3. Reasoner tests run with no ontology present; framework code mentions no human-specific term | new |
 | 1.9 | Report contradictions inside the stage frame. Today they are computed but not reported; FBdv's was found only with a separate query | new |
 

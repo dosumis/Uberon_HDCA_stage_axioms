@@ -24,7 +24,7 @@ def rows(path):
 
 @pytest.fixture
 def facts(tmp_path):
-    """A complete facts directory: U19's, which has HDCA and EHDAA2 inputs."""
+    """A complete facts directory (U19's)."""
     stage_facts(U19, tmp_path / "facts")
     return tmp_path / "facts"
 
@@ -35,19 +35,6 @@ def test_missing_input_is_an_error(facts, tmp_path, name):
     (facts / name).unlink()
     with pytest.raises(MissingInput, match=name):
         translate(facts, tmp_path / "out")
-
-
-@pytest.mark.parametrize("name", ["ehdaa2_bound.csv", "uberon_ehdaa2.csv", "sample.csv"])
-def test_missing_macro_input_is_an_error_only_under_its_macro(facts, tmp_path, name):
-    (facts / name).unlink()
-    translate(facts, tmp_path / "plain")
-    with pytest.raises(MissingInput, match=name):
-        translate(facts, tmp_path / "out", ["HDCA", "EHDAA2"])
-
-
-def test_ehdaa2_needs_hdca(facts, tmp_path):
-    with pytest.raises(ValueError, match="EHDAA2 needs HDCA"):
-        translate(facts, tmp_path / "out", ["EHDAA2"])
 
 
 def test_withheld_tsv_is_read_without_quoting(facts, tmp_path):
@@ -62,8 +49,20 @@ def test_withheld_tsv_is_read_without_quoting(facts, tmp_path):
     assert rows(out / "node_bound.csv") == []
 
 
-def test_repeated_xref_is_still_one_to_one(facts, tmp_path):
-    """Datalog counted distinct pairs; a repeated row is the same cross-reference."""
-    (facts / "uberon_ehdaa2.csv").write_text("uberon,ehdaa2\nQ,E\nQ,E\n")
-    out = translate(facts, tmp_path / "out", ["HDCA", "EHDAA2"])
-    assert rows(out / "ehdaa2_imported.csv") == [["Q", "E"]]
+class Source:
+    """A bound source as an application supplies one (see translate)."""
+    def bounds(self, edges):
+        return [("G", "RO:0002488", "CS10", "src: G")] if any(r[2] == "G" for r in edges) else []
+
+    def keys(self):
+        return ["src: unused"]
+
+
+def test_source_bounds_are_inherited_and_keyed(facts, tmp_path):
+    (facts / "edge.csv").write_text("x,rel,y,why\nM,rdfs:subClassOf,G,M sub G\n")
+    (facts / "seed.csv").write_text("x\nM\n")
+    out = translate(facts, tmp_path / "out", extra_nodes={"T"}, sources=[Source()])
+    assert ["M", "RO:0002488", "CS10", "src: G | inherited by M", "src: G"] in rows(out / "node_bound.csv")
+    assert ["T"] in rows(out / "node.csv")
+    keys = {r[0] for r in rows(out / "fact_key.csv")}
+    assert {"src: G", "src: G | inherited by M", "src: unused"} <= keys

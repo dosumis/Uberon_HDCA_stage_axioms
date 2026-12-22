@@ -1,0 +1,14 @@
+// The timing reasoner with the HDCA application's rules (docs/hdca-plan.md).
+//
+//   python3 atlas/applications/hdca/to_facts.py --macros "$M" FACTS NODES
+//   souffle -M "$M" -F NODES -D OUT atlas/applications/hdca/timing.dl
+//
+// M takes the reasoner's options (datalog/timing.dl) and EHDAA2,
+// EHDAA2_INTENDED, EHDAA2_STARTS_ONLY; give to_facts.py and Soufflé the same.
+// `make hdca` runs both, in passes.
+
+#include "../../../datalog/timing.dl"
+#include "hdca.dl"
+#ifdef EHDAA2
+#include "ehdaa2.dl"
+#endif

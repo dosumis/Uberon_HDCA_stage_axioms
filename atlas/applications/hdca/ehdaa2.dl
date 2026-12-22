@@ -1,14 +1,10 @@
 // EHDAA2 stage bounds as a second source (docs/hdca-plan.md, X2).
-// Included by timing.dl when compiled with -M EHDAA2; needs -M HDCA too.
+// Included by atlas/applications/hdca/timing.dl when compiled with -M EHDAA2.
 //
 // The import itself (which terms, which reading of EHDAA2's predicates, the
-// keys) is done by framework/templates/to_facts.py, run with the same macros:
+// keys) is done by atlas/applications/hdca/to_facts.py, run with the same macros:
 // imported bounds reach the reasoner as node_bound rows keyed "EHDAA2: ...".
 // This file only reports what was imported.
-
-#ifndef HDCA
-#error "EHDAA2 needs HDCA: imports are limited to HDCA-relevant terms (-M \"HDCA EHDAA2\")"
-#endif
 
 .decl ehdaa2_imported(uberon: symbol, ehdaa2: symbol)
 .input ehdaa2_imported(IO=file, filename="ehdaa2_imported.csv", delimiter=",", headers=true)

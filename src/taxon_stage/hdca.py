@@ -1,4 +1,4 @@
-"""HDCA Tier 1 annotations -> sample.csv facts for datalog/hdca.dl.
+"""HDCA Tier 1 annotations -> sample.csv facts for atlas/applications/hdca/.
 
 I/O only: one row per library with a Uberon tissue and an HsapDv stage, as
 HDCA_metadata mapped them. Rows whose tissue or stage is unmapped are dropped
