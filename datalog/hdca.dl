@@ -13,9 +13,8 @@
 .decl sample(library: symbol, donor: symbol, publication: symbol, tissue: symbol, stage: symbol)
 .input sample(IO=file, filename="sample.csv", delimiter=",", headers=true, rfc4180=true)
 
-// Annotated tissues are seeds: their use on human samples says they apply to human.
-node(X) :- sample(_, _, _, X, _).
-pnode(X) :- sample(_, _, _, X, _).   // and before withholding (semantics.dl: inherited)
+// Annotated tissues are nodes: their use on human samples says they apply to
+// human. framework/templates/to_facts.py adds them.
 
 .decl annotated(tissue: symbol, stage: symbol)
 annotated(X, S) :- sample(_, _, _, X, S), stage(S).

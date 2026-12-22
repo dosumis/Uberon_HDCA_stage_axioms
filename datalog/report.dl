@@ -75,8 +75,7 @@ conflict_path(W1, W2, SA, Op, SB, W) :- excursion_edge(W1, W2, A, B, Op, W), sho
 // The same conflict reached through inheritance repeats once per inheriting
 // subclass. Summarise by the asserted axioms underneath.
 .decl base(why: symbol, asserted: symbol)
-base(W, W) :- bound(_, _, _, W).
-base(W2, W) :- bound(G, _, _, W), anc(M, G), inherited(W, M, W2).
+base(W, B) :- node_bound(_, _, _, W, B).
 
 .decl conflict_summary(lower: symbol, upper: symbol, copies: number)
 conflict_summary(B1, B2, N) :- conflict(_, _), base(_, B1), base(_, B2),
@@ -91,8 +90,8 @@ conflict_summary(B1, B2, N) :- conflict(_, _), base(_, B1), base(_, B2),
 // the explanation; ties are all kept.
 
 .decl base_edge(why: symbol, asserted: symbol)
-base_edge(W, W) :- edge(_, _, _, W).
-base_edge(W2, W) :- edge(G, R, _, W), struct_rel(R), anc(M, G), inherited(W, M, W2).
+base_edge(W, B) :- node_rel(_, _, _, W, B).
+base_edge(W, W) :- node_subclass(_, _, W).
 
 .decl instance_size(lower: symbol, upper: symbol, n: number)
 instance_size(W1, W2, N) :- conflict(W1, W2), N = count : { excursion_edge(W1, W2, _, _, _, _) }.
@@ -141,7 +140,9 @@ in_conflict(X) :- spt(P, X, _), explained(P).
 // Withheld entries that match no fact in this run: stale after a source or
 // key changed. Expected empty.
 .decl withheld_unmatched(why: symbol, reason: symbol)
-withheld_unmatched(W, R) :- withheld(W, R, _, _), !fact_key(W).
+withheld_unmatched(W, R) :- withheld(W, R, _, _), !is_key(W).
+.decl is_key(why: symbol)
+is_key(W) :- fact_key(W, _).
 .output withheld_unmatched(IO=file, filename="withheld_unmatched.csv", delimiter=",", headers=true, rfc4180=true)
 
 // Notes and facts that fail to meet. bound.rq and bound_note.rq spell the
@@ -149,8 +150,8 @@ withheld_unmatched(W, R) :- withheld(W, R, _, _), !fact_key(W).
 // Either direction shows here: a note for no fact, or a curated bound with no
 // note (bound_note.rq always gives one, "curator: ?" at least). Expected empty.
 .decl note_unmatched(why: symbol, problem: symbol)
-note_unmatched(W, "note for no fact") :- fact_note(W, _), !fact_key(W).
-note_unmatched(W, "curated bound with no note") :- bound_in(_, _, _, W),
+note_unmatched(W, "note for no fact") :- fact_note(W, _), !is_key(W).
+note_unmatched(W, "curated bound with no note") :- fact_key(W, W),
     substr(W, 0, 12) = "axioms.tsv: ", !has_note(W).
 .decl has_note(why: symbol)
 has_note(W) :- fact_note(W, _).

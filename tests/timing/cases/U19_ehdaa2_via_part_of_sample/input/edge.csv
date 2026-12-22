@@ -1,0 +1,3 @@
+x,rel,y,why
+P,BFO:0000050,T,P part_of T
+P,RO:0002202,Q,P develops_from Q

@@ -81,7 +81,8 @@ reach: $(BUILD)/rg-out.tsv     ## how many Uberon terms the axioms actually reac
 	PYTHONPATH=src uv run --no-project python -m taxon_stage.reach $(BUILD)/rg-out.tsv $(TABLE)
 
 # Timing of existence, relative to other structures (docs/timing-individuals.md).
-# SPARQL moves facts out of the artefacts; all reasoning is in datalog/.
+# SPARQL moves facts out of the artefacts; framework/templates/to_facts.py turns
+# them into facts about nodes (passN-nodes/); all reasoning is in datalog/.
 # Needs build/merged-full.owl from `make reach`, and souffle on PATH.
 TIMING := $(BUILD)/timing
 FACTS  := $(TIMING)/facts
@@ -163,7 +164,8 @@ timing: $(TIMING_FACTS) $(if $(HDCA_RUN),$(HDCA_FACTS)) datalog/*.dl  ## reason 
 	@set -e; i=1; facts=$(FACTS); \
 	while :; do \
 	  out=$(TIMING)/pass$$i; mkdir -p $$out; \
-	  souffle $(SOUFFLE_FLAGS) $(if $(strip $(MACROS)),-M "$(strip $(MACROS))") -F $$facts -D $$out datalog/timing.dl; \
+	  python3 framework/templates/to_facts.py --macros "$(strip $(MACROS))" $$facts $$out-nodes; \
+	  souffle $(SOUFFLE_FLAGS) $(if $(strip $(MACROS)),-M "$(strip $(MACROS))") -F $$out-nodes -D $$out datalog/timing.dl; \
 	  n=$$(( $$(wc -l < $$out/withhold_next.tsv) - 1 )); \
 	  echo "pass $$i: $$(( $$(wc -l < $$out/frame_conflict_axiom.csv) - 1 )) stage relations in frame contradictions," \
 	    "$$(( $$(wc -l < $$out/conflict.csv) - 1 )) conflicting bound pairs," \

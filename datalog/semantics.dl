@@ -15,52 +15,45 @@
 .type Pt = S {x: symbol} | E {x: symbol} | SS {x: symbol} | SE {x: symbol}
 
 // ---------------------------------------------------------------- inputs
-// All produced by sparql/timing/*.rq except individuate, which is curated.
+// Facts about nodes, from framework/templates/to_facts.py (roadmap 1.3). It
+// chooses the nodes, applies withholding and copies class axioms down to
+// subclasses; this file draws no subclass or withholding conclusion of its own.
 
-.decl bound_in(x: symbol, pred: symbol, stage: symbol, why: symbol)
-.input bound_in(IO=file, filename="bound.csv", delimiter=",", headers=true, rfc4180=true)
+// The structures reasoned over (§4).
+.decl node(x: symbol)
+.input node(IO=file, filename="node.csv", delimiter=",", headers=true, rfc4180=true)
 
-.decl edge_in(x: symbol, rel: symbol, y: symbol, why: symbol)
-.input edge_in(IO=file, filename="edge.csv", delimiter=",", headers=true, rfc4180=true)
+// Bounds and structural relations on nodes, own and inherited (§3). `base` is
+// the asserted fact a row comes from: its own key, unless it is a copy.
+.decl node_bound(x: symbol, pred: symbol, stage: symbol, why: symbol, base: symbol)
+.input node_bound(IO=file, filename="node_bound.csv", delimiter=",", headers=true, rfc4180=true)
+.decl node_rel(x: symbol, rel: symbol, y: symbol, why: symbol, base: symbol)
+.input node_rel(IO=file, filename="node_rel.csv", delimiter=",", headers=true, rfc4180=true)
 
-.decl stage_rel_in(a: symbol, rel: symbol, b: symbol, why: symbol)
-.input stage_rel_in(IO=file, filename="stage_rel.csv", delimiter=",", headers=true, rfc4180=true)
+// Asserted subClassOf from a node: the subclass's window lies within the class's.
+.decl node_subclass(x: symbol, y: symbol, why: symbol)
+.input node_subclass(IO=file, filename="node_subclass.csv", delimiter=",", headers=true, rfc4180=true)
 
-// Axioms deliberately left out of a run, each with its reason
-// (src/timing/withheld.tsv). Matched on `why`, the axiom's own identity.
+.decl stage_rel(a: symbol, rel: symbol, b: symbol, why: symbol)
+.input stage_rel(IO=file, filename="stage_rel.csv", delimiter=",", headers=true, rfc4180=true)
+
+.decl seed(x: symbol)
+.input seed(IO=file, filename="seed.csv", delimiter=",", headers=true, rfc4180=true)
+
+// Axioms left out of the run, each with its reason (src/timing/withheld.tsv).
+// to_facts.py has removed them; read here only to report stale entries.
 .decl withheld(why: symbol, reason: symbol, curator: symbol, date: symbol)
 .input withheld(IO=file, filename="withheld.tsv", delimiter="\t", headers=true)
 
-.decl is_withheld(why: symbol)
-is_withheld(W) :- withheld(W, _, _, _).
+// Every key a fact could have in any pass, whatever is withheld, with its base.
+// A withheld entry matching none is stale (report.dl: withheld_unmatched).
+.decl fact_key(why: symbol, base: symbol)
+.input fact_key(IO=file, filename="fact_key.csv", delimiter=",", headers=true, rfc4180=true)
 
 // Display notes keyed by fact (curator, etc.): not part of the key, so editing
 // them never breaks a withholding (roadmap 1.2).
 .decl fact_note(why: symbol, note: symbol)
 .input fact_note(IO=file, filename="fact_note.csv", delimiter=",", headers=true, rfc4180=true)
-
-// Every key a fact can have in this run, whether withheld or not: input facts,
-// and the copies inheritance would make (`inherited`, below). A withheld entry
-// matching none of them is stale, and is reported (report.dl:
-// withheld_unmatched). Built from the inputs before withholding: a later pass
-// withholds a base axiom and its copies together, and the copies' keys must
-// still be known then.
-.decl fact_key(why: symbol)
-fact_key(W) :- bound_in(_, _, _, W).
-fact_key(W) :- edge_in(_, _, _, W).
-fact_key(W) :- stage_rel_in(_, _, _, W).
-
-.decl bound(x: symbol, pred: symbol, stage: symbol, why: symbol)
-bound(X, P, S, W) :- bound_in(X, P, S, W), !is_withheld(W).
-
-.decl edge(x: symbol, rel: symbol, y: symbol, why: symbol)
-edge(X, R, Y, W) :- edge_in(X, R, Y, W), !is_withheld(W).
-
-.decl stage_rel(a: symbol, rel: symbol, b: symbol, why: symbol)
-stage_rel(A, R, B, W) :- stage_rel_in(A, R, B, W), !is_withheld(W).
-
-.decl seed(x: symbol)
-.input seed(IO=file, filename="seed.csv", delimiter=",", headers=true, rfc4180=true)
 
 .decl individuate(uberon_id: symbol, uberon_label: symbol, kind: symbol,
                   curator: symbol, date: symbol, note: symbol)
@@ -69,66 +62,17 @@ stage_rel(A, R, B, W) :- stage_rel_in(A, R, B, W), !is_withheld(W).
 .decl singleton(x: symbol)
 singleton(X) :- individuate(X, _, "singleton", _, _, _).
 
-// ---------------------------------------------------------------- nodes (§4)
+// ---------------------------------------------------------------- views
 
-// The relations that relate one structure's window to another's.
-.decl struct_rel(rel: symbol)
-struct_rel("RO:0002202").   // develops from
-struct_rel("RO:0002207").   // directly develops from
-struct_rel("RO:0002494").   // transformation of
-struct_rel("RO:0002495").   // immediate transformation of
-struct_rel("BFO:0000050").  // part of
+// Asserted bounds (no copies), all on nodes.
+.decl bound(x: symbol, pred: symbol, stage: symbol, why: symbol)
+bound(X, P, S, W) :- node_bound(X, P, S, W, W).
 
-.decl node(x: symbol)
-node(X) :- seed(X).
-node(X) :- bound(X, _, _, _).
-// Closed forward only: an instance of X in this taxon implies an instance of
-// any Y it is related to, so Y belongs. Nothing is pulled in backwards.
-node(Y) :- holds(_, _, Y, _).
-node(G) :- anc(_, G).
-
-// anc(M, G): M is a (reflexive-free) subclass of G.
-.decl anc(m: symbol, g: symbol)
-anc(M, G) :- node(M), edge(M, "rdfs:subClassOf", G, _).
-anc(M, H) :- anc(M, G), edge(G, "rdfs:subClassOf", H, _).
-
-// inherited(w, m, w2): the copy of axiom w that inheritance gives subclass m,
-// and its key. The one place a copy's key is spelled. Two sources:
-//   - the copies this pass makes: anc and bound/edge, after withholding. These
-//     include nodes and bounds that only hdca.dl and ehdaa2.dl add.
-//   - the copies any pass could make: the same over the inputs before
-//     withholding (pnode, anc_in), so a copy withheld in a later pass still has
-//     a key there (see fact_key).
-// The second alone misses HDCA tissues and EHDAA2 imports; the first alone
-// misses copies that a withheld subclass edge has removed.
-.decl pnode(x: symbol)
-pnode(X) :- seed(X).
-pnode(X) :- bound_in(X, _, _, _).
-pnode(Y) :- pnode(X), edge_in(X, R, Y, _), struct_rel(R).
-pnode(Y) :- anc_in(_, G), edge_in(G, R, Y, _), struct_rel(R).
-pnode(G) :- anc_in(_, G).
-.decl anc_in(m: symbol, g: symbol)
-anc_in(M, G) :- pnode(M), edge_in(M, "rdfs:subClassOf", G, _).
-anc_in(M, H) :- anc_in(M, G), edge_in(G, "rdfs:subClassOf", H, _).
-
-.decl inherited(w: symbol, m: symbol, w2: symbol)
-inherited(W, M, cat(W, " | inherited by ", M)) :- anc_in(M, G), bound_in(G, _, _, W).
-inherited(W, M, cat(W, " | inherited by ", M)) :- anc_in(M, G), edge_in(G, R, _, W), struct_rel(R).
-inherited(W, M, cat(W, " | inherited by ", M)) :- anc(M, G), bound(G, _, _, W).
-inherited(W, M, cat(W, " | inherited by ", M)) :- anc(M, G), edge(G, R, _, W), struct_rel(R).
-
-fact_key(W2) :- inherited(_, _, W2).
-
-// Class axioms are inherited (§3): a bound or relation asserted on G holds
-// of every subclass M. Provenance keeps the original axiom.
 .decl bound_on(x: symbol, pred: symbol, stage: symbol, why: symbol)
-bound_on(X, P, S, W) :- bound(X, P, S, W), node(X).
-bound_on(M, P, S, W2) :- anc(M, G), bound(G, P, S, W), inherited(W, M, W2), !is_withheld(W2).
+bound_on(X, P, S, W) :- node_bound(X, P, S, W, _).
 
 .decl holds(x: symbol, rel: symbol, y: symbol, why: symbol)
-holds(X, R, Y, W) :- node(X), edge(X, R, Y, W), struct_rel(R).
-holds(M, R, Y, W2) :- anc(M, G), edge(G, R, Y, W), struct_rel(R), inherited(W, M, W2),
-    !is_withheld(W2).
+holds(X, R, Y, W) :- node_rel(X, R, Y, W, _).
 
 .decl stage(s: symbol)
 stage(S) :- stage_rel(S, _, _, _).
@@ -214,5 +158,5 @@ le($E(X), $E(Y), W) :- holds(X, "BFO:0000050", Y, W).
 
 // X SubClassOf Y: X's window lies within Y's.  s(Y) <= s(X),  e(X) <= e(Y)
 // Asserted edges only; the closure supplies transitivity.
-le($S(Y), $S(X), W) :- node(X), edge(X, "rdfs:subClassOf", Y, W).
-le($E(X), $E(Y), W) :- node(X), edge(X, "rdfs:subClassOf", Y, W).
+le($S(Y), $S(X), W) :- node_subclass(X, Y, W).
+le($E(X), $E(Y), W) :- node_subclass(X, Y, W).

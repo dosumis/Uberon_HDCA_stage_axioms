@@ -2,9 +2,9 @@
 // (entailed <= and <) and the relations semantics.dl builds; they add nothing
 // to the reasoning.
 //
-//   souffle -F build/timing/pass2-facts -D build/timing/queries datalog/queries/examples.dl
+//   souffle -F build/timing/pass2-nodes -D build/timing/queries datalog/queries/examples.dl
 //
-// Run over the last pass's facts, so the network is consistent. Change the
+// Run over the last pass's node facts (passN-nodes, from to_facts.py), so the network is consistent. Change the
 // ask_* facts below to ask about other structures or stages.
 
 #include "../timing.dl"

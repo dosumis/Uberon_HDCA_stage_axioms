@@ -201,13 +201,19 @@ and, for curated bounds, its curator.
 
 ### 6.5 Reasoner (`datalog/`, Soufflé 2.5)
 
+The reasoner reads facts about nodes. `framework/templates/to_facts.py` makes them from the
+class-level facts above, on every pass: it applies withholding, imports EHDAA2 bounds (macro
+`EHDAA2`), chooses the node set, and copies class axioms down to subclasses with keys
+`<base> | inherited by <node>`. It writes `node`, `node_bound`, `node_rel`, `node_subclass`,
+`stage_rel`, `fact_key` and, with EHDAA2, `ehdaa2_imported` (roadmap 1.3).
+
 | file | content |
 |---|---|
-| `semantics.dl` | point type (start/end of structure, start/end of stage); inputs; withholding; node set; inheritance of class axioms to subclasses; **one rule per relation** producing `le(a, b, why)` and `lt(a, b, why)` |
+| `semantics.dl` | point type (start/end of structure, start/end of stage); node-fact inputs; **one rule per relation** producing `le(a, b, why)` and `lt(a, b, why)` |
 | `network.dl` | closure `path` (≤) and `spath` (<); conflicted points; conflict explanation as *excursions* (bound → relation path → bound, against the stage frame) and structural cycles; tightest lower and upper stage per point |
 | `report.dl` | labelled outputs; new-versus-implied bounds; conflict summary and per-axiom view; axioms to withhold next; Allen view |
 | `hdca.dl` (macro `HDCA`) | presence of annotated tissues at their stage; suggestions |
-| `ehdaa2.dl` (macro `EHDAA2`) | EHDAA2 bounds for HDCA-relevant terms via one-to-one cross-references |
+| `ehdaa2.dl` (macro `EHDAA2`) | reports which EHDAA2 terms `to_facts.py` imported |
 | `timing.dl` | includes the above |
 | `queries/*.dl` | example queries; include `timing.dl` |
 
@@ -260,7 +266,7 @@ forward: the target of any relation from a node, and every superclass of a node,
 | `contribute` | package sourced axioms | |
 | `test` | pytest | Soufflé for timing tests |
 
-The pass loop: run Soufflé; append `withhold_next.tsv` to a copy of the facts' `withheld.tsv`;
+The pass loop: run `to_facts.py` into `passN-nodes/`; run Soufflé on that; append `withhold_next.tsv` to a copy of the facts' `withheld.tsv`;
 repeat until no axioms are returned.
 
 ### 6.7 Agent tooling (`.claude/`)

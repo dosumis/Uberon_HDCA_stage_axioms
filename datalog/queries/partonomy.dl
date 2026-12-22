@@ -3,7 +3,7 @@
 // Run with MACROS=NO_H1 semantics in mind: this query does not assume a part's
 // lifetime lies within its whole's.
 //
-//   souffle -M NO_H1 -F build/timing-noh1/pass2-facts -D build/timing/queries datalog/queries/partonomy.dl
+//   souffle -M NO_H1 -F build/timing-noh1/pass2-nodes -D build/timing/queries datalog/queries/partonomy.dl
 
 #include "../timing.dl"
 
